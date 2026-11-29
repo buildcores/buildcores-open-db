@@ -9,7 +9,7 @@
     "slots": 4
   },
   "color": ["BLACK", "GREY"],
-  "lighting": [],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "4.0",
@@ -54,7 +54,6 @@
   "usb_headers": {
     "usb_2_0": 2,
     "usb_3_2_gen_1": 1,
-    "usb_3_2_gen_2": 1,
     "usb_3_2_gen_2x2": 0,
     "usb_4": 0
   },
@@ -84,8 +83,8 @@
   "raid_support": true,
   "back_connect_connectors": false,
   "bios_features": {
-    "flashback": false,
-    "clear_cmos": false
+    "flashback": true,
+    "clear_cmos": true
   },
   "audio": {
     "chipset": "Realtek",
@@ -103,12 +102,57 @@
     "2 x Wi-Fi Antenna connectors",
     "3 x Audio jacks"
   ],
+  "display_outputs": [
+    {
+      "id": "24e3efb9-28f8-4d16-9cf8-5777ddf6a222",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "c1f07ecb-6c0f-4c96-851c-1d48a48d4023",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires processor with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "72cbbeee-3bf8-4137-ac40-62e7d9705fde",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "72d2a194-da6f-4ed1-8886-2f5231b07527",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires processor with integrated graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI B850 GAMING PRO WIFI6E AM5 DDR5 ATX",
     "manufacturer": "MSI",
     "part_numbers": ["B850 GAMING PRO WIFI6E"],
     "series": "GAMING",
     "variant": "B850 PRO WIFI6E",
+    "releaseYear": 2025,
     "manufacturer_color": "Black",
     "last_manually_spec_verified_at": "2026-02-20T16:59:04.081Z"
   },

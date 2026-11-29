@@ -9,7 +9,7 @@
     "slots": 4
   },
   "color": ["BLACK", "GREEN"],
-  "lighting": [],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -26,17 +26,17 @@
     {
       "size": "2280/2260",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 5.0 x4"
     },
     {
       "size": "2280/2260",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 5.0 x4"
     },
     {
-      "size": "2280/2260",
+      "size": "2280",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 4.0 x2"
     }
   ],
   "storage_devices": {
@@ -54,7 +54,6 @@
   "usb_headers": {
     "usb_2_0": 2,
     "usb_3_2_gen_1": 1,
-    "usb_3_2_gen_2": 1,
     "usb_3_2_gen_2x2": 0,
     "usb_4": 0
   },
@@ -88,7 +87,7 @@
     "clear_cmos": true
   },
   "audio": {
-    "chipset": "Realtek",
+    "chipset": "Realtek ALC4080",
     "channels": "7.1"
   },
   "back_panel_ports": [
@@ -104,12 +103,36 @@
     "1 x Optical S/PDIF Out connector",
     "2 x Audio jacks (Line-out, Mic-in)"
   ],
+  "display_outputs": [
+    {
+      "id": "75fdf5de-5178-4c04-ac22-a620b7de65d2",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "57024de1-d2ea-491a-a567-f902961b12a5",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires AMD Ryzen processor with integrated graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI B850M MAG MORTAR WIFI AM5 DDR5 Micro ATX",
     "manufacturer": "MSI",
     "part_numbers": ["MAG B850M MORTAR WIFI", "7E61-001R", "911-7E61-001"],
     "series": "MAG",
     "variant": "B850M MORTAR WIFI",
+    "releaseYear": 2025,
     "manufacturer_color": "Black",
     "last_manually_spec_verified_at": "2026-02-25T13:46:34.211Z"
   },
@@ -117,7 +140,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/MAG-B850M-MORTAR-WIFI/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -397,7 +420,7 @@
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIA6ZPKGR8323",
+        "source_product_id": "N82E16813144715",
         "pricing_enabled": true,
         "verified": true
       },
@@ -483,7 +506,7 @@
         "channel": "us",
         "source_product_id": "16790557442",
         "pricing_enabled": true,
-        "verified": false
+        "verified": true
       }
     ]
   }
