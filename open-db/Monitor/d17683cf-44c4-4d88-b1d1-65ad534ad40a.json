@@ -6,9 +6,10 @@
     "verticalRes": 1440
   },
   "refresh_rate": 175,
+  "native_refresh_activation": "automatic",
   "panel_type": "QD-OLED",
   "response_time": 0.03,
-  "color": ["BLACK", "GREY"],
+  "color": ["BLACK"],
   "lighting": ["None"],
   "viewing_angle": "178° H x 178° V",
   "aspect_ratio": "21:9",
@@ -21,21 +22,41 @@
   "display_inputs": [
     {
       "id": "4d7d7f9a-674e-4533-84e0-5b6af9ae0892",
-      "connector": "hdmi",
-      "count": 2,
-      "version_label": "2.1",
-      "video_signal": "hdmi",
-      "transport": "native",
-      "graphics_route": "switchable"
-    },
-    {
-      "id": "04e7566a-741a-4480-b802-e365b8fca2e5",
       "connector": "displayport",
       "count": 1,
       "version_label": "1.4a",
       "video_signal": "displayport",
       "transport": "native",
-      "graphics_route": "switchable"
+      "mode_claims": [
+        {
+          "id": "b067d7c9-d6de-43e8-a187-8219c579492c",
+          "resolution": {
+            "horizontalRes": 3440,
+            "verticalRes": 1440
+          },
+          "refresh_rate": 175,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    },
+    {
+      "id": "04e7566a-741a-4480-b802-e365b8fca2e5",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "mode_claims": [
+        {
+          "id": "7b2bbee3-5dbd-406d-a653-bdf13b9ebe22",
+          "resolution": {
+            "horizontalRes": 3440,
+            "verticalRes": 1440
+          },
+          "refresh_rate": 175,
+          "claim": "maximum_at_resolution"
+        }
+      ]
     },
     {
       "id": "b8437d3e-2ca2-4ddd-ac31-161df2d45312",
@@ -43,7 +64,17 @@
       "count": 1,
       "video_signal": "displayport",
       "transport": "dp_alt_mode",
-      "graphics_route": "switchable"
+      "mode_claims": [
+        {
+          "id": "6810db7f-13be-46bc-a408-61739cae1bf4",
+          "resolution": {
+            "horizontalRes": 3440,
+            "verticalRes": 1440
+          },
+          "refresh_rate": 175,
+          "claim": "maximum_at_resolution"
+        }
+      ]
     }
   ],
   "vesa_mounting": {
@@ -64,20 +95,16 @@
   },
   "dimensions_without_stand_mm": {
     "width": 812,
-    "height": 427,
+    "height": 361,
     "depth": 130
   },
   "weight": {
     "with_stand_kg": 8.8,
     "without_stand_kg": 6.67
   },
-  "power_consumption": {
-    "typical_w": 50,
-    "manufacturer_max_w": 90
-  },
   "max_brightness": 1000,
   "hdr": "VESA DisplayHDR True Black 400",
-  "adaptive_sync": "FreeSync",
+  "adaptive_sync": "FreeSync Premium Pro",
   "metadata": {
     "name": "MSI MAG 341CQP 34\" 3440x1440 175Hz QD-OLED Curved Monitor",
     "manufacturer": "MSI",
