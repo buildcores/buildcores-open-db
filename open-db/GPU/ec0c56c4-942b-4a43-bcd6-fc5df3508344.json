@@ -14,7 +14,7 @@
   "interface": "PCIe 5.0 x8",
   "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": ["RGB"],
+  "lighting": ["ARGB"],
   "length": 248,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
@@ -34,7 +34,21 @@
       "version_label": "2.1b",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "90642b87-4edf-4f98-a9a7-6f966b0a557c",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "hdr": "supported",
+          "conditions": "Supports up to 8K 120Hz HDR and Variable Refresh Rate under HDMI 2.1b"
+        }
+      ]
     },
     {
       "id": "1c9ce6d9-529d-4d3a-9d5a-f85c85c859a8",
@@ -43,7 +57,7 @@
       "version_label": "2.1b",
       "video_signal": "displayport",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "discrete"
     }
   ],
   "metadata": {
@@ -56,11 +70,42 @@
     "manufacturer_color": "Black"
   },
   "general_product_information": {
-    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-GAMING-OC-V1/Gallery"
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-GAMING-OC-V1/Specification"
   },
   "identifiers": {
-    "version": 1,
-    "identifiers": [],
-    "retailer_listings": []
+    "version": 3,
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4711377460873",
+        "region": "it"
+      },
+      {
+        "type": "mpn",
+        "value": "G5060-8GCV1",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "GeForce RTX™ 5060 8G GAMING OC V1",
+        "region": "it"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "in",
+        "source_product_id": "B0HCPG5YJN",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0HCPG5YJN",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
   }
 }

@@ -34,7 +34,21 @@
       "version_label": "2.1b",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "60d9a78b-ec50-49dc-a271-876169fe5857",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "hdr": "supported",
+          "conditions": "Supports up to 8K 120Hz HDR and Variable Refresh Rate under HDMI 2.1b"
+        }
+      ]
     },
     {
       "id": "2f70d09f-4969-48b7-8432-819f05af38a6",
@@ -43,7 +57,7 @@
       "version_label": "2.1b",
       "video_signal": "displayport",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "discrete"
     }
   ],
   "metadata": {
@@ -56,11 +70,17 @@
     "manufacturer_color": "Black"
   },
   "general_product_information": {
-    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-GAMING-V1/Overview?_gl=1*wlp2da*_up*MQ..*_ga*MTA0MjMwMDU4My4xNzc4NjY0MTYw*_ga_2FQZ8W9D09*czE3ODA4MDQ0MDUkbzkkZzEkdDE3ODA4MTQ2ODgkajYwJGwwJGg4NDc0MzgxODI."
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-GAMING-V1/Specification"
   },
   "identifiers": {
-    "version": 1,
-    "identifiers": [],
+    "version": 2,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "G5060-8GV1",
+        "region": "all"
+      }
+    ],
     "retailer_listings": []
   }
 }

@@ -6,14 +6,26 @@
   "color": ["BLACK"],
   "lighting": ["ARGB"],
   "height": 50,
-  "cpu_sockets": ["AM5", "AM4", "LGA 1851", "LGA 1700", "LGA 1200", "LGA 115"],
+  "cpu_sockets": [
+    "AM5",
+    "AM4",
+    "LGA 1851",
+    "LGA 1700",
+    "LGA 1200",
+    "LGA 115",
+    "LGA 1151",
+    "LGA 1150",
+    "LGA 1156",
+    "LGA 1155",
+    "LGA 1151v2"
+  ],
   "water_cooled": true,
   "radiator_size": 360,
   "fanless": false,
-  "fan_size": 360,
-  "fan_quantity": 1,
+  "fan_size": 120,
+  "fan_quantity": 3,
   "metadata": {
-    "name": "Zalman ALPHA2 SE A36 BLACK",
+    "name": "Zalman ALPHA2 SE A36 360mm AIO BLACK",
     "manufacturer": "Zalman",
     "series": "ALPHA2",
     "variant": "SE",
@@ -24,8 +36,39 @@
     "manufacturer_url": "https://www.zalman.com/EN/Product/ProductDetail.do?pageIndex=1&pageSize=10&productSeq=1703&searchCategory1=4&searchCategory2=49&searchCategory3=-99&searchKey=&searchWord=&active=pro_specTab#pro_detail_tab"
   },
   "identifiers": {
-    "version": 1,
-    "identifiers": [],
-    "retailer_listings": []
+    "version": 2,
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "8800263650880",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "ALPHA2 SE A36",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "ALPHA2 SE A36 Black",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0G1CSZQJQ",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SIABW9M125041",
+        "pricing_enabled": true,
+        "verified": false
+      }
+    ]
   }
 }

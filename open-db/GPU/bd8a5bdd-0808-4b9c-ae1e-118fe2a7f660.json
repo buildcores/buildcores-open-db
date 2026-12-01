@@ -14,7 +14,7 @@
   "interface": "PCIe 5.0 x8",
   "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": ["RGB"],
+  "lighting": ["None"],
   "length": 248,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
@@ -34,7 +34,21 @@
       "version_label": "2.1b",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "c0188919-9654-4c5e-8f84-bc14d4a8cf79",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "hdr": "supported",
+          "conditions": "Up to 8K 120Hz with DSC, Gaming VRR and HDR"
+        }
+      ]
     },
     {
       "id": "07f6ec41-813d-4ae2-922b-4fa33efe3cd9",
@@ -43,7 +57,7 @@
       "version_label": "2.1b",
       "video_signal": "displayport",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "discrete"
     }
   ],
   "metadata": {
@@ -55,11 +69,17 @@
     "manufacturer_color": "Black"
   },
   "general_product_information": {
-    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-GAMING/Gallery"
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-GAMING/Specification"
   },
   "identifiers": {
-    "version": 1,
-    "identifiers": [],
+    "version": 2,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "G5060-8G",
+        "region": "all"
+      }
+    ],
     "retailer_listings": []
   }
 }
