@@ -3,18 +3,20 @@
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 7900 XTX",
   "core_count": 6144,
-  "core_base_clock": 2300,
+  "core_base_clock": 1929,
   "core_boost_clock": 2500,
   "memory": 24,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
+  "effective_memory_clock": 2500,
+  "memory_bus": 384,
   "tdp": 355,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "FreeSync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 287,
-  "total_slot_width": 3,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.5,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -25,29 +27,83 @@
   "video_outputs": {
     "hdmi_2_1": 1,
     "hdmi_2_0": 0,
-    "displayport_2_1": 2,
+    "displayport_2_1": 3,
     "displayport_2_1a": 0,
     "displayport_1_4a": 0,
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "6e08433e-5b96-4e68-ab6d-2fe1268148c0",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "71ae244d-db39-43a8-bbf5-fbea5bb6929c",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 165,
+          "claim": "maximum_at_resolution",
+          "conditions": "PowerColor advertises DisplayPort 2.1 up to 8K 165Hz"
+        }
+      ]
+    },
+    {
+      "id": "abe0e5bf-6dd7-49d3-853d-0d99c12ff0c0",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
-    "name": "PowerColor Radeon RX 7900 XTX 24GB GDDR6 Black",
+    "name": "PowerColor Radeon RX 7900 XTX 24GB GDDR6",
     "manufacturer": "PowerColor",
     "part_numbers": ["RX7900XTX 24G"],
-    "series": "Radeon RX 7900 XTX",
-    "variant": "PowerColor"
+    "series": "Default",
+    "variant": "PowerColor",
+    "releaseYear": 2022,
+    "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.powercolor.com/product-detail73.htm"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "4713436174660",
+        "region": "us"
+      },
       {
         "type": "mpn",
         "value": "RX7900XTX 24G",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "RX7900XTX24G",
+        "region": "us"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0BMWG9N16",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
   }
 }

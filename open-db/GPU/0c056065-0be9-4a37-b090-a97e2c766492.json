@@ -3,18 +3,20 @@
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 7600",
   "core_count": 2048,
-  "core_base_clock": 1720,
-  "core_boost_clock": 2745,
+  "core_base_clock": 1824,
+  "core_boost_clock": 2725,
   "memory": 8,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 18000,
-  "memory_bus": 0,
+  "effective_memory_clock": 2250,
+  "memory_bus": 128,
   "tdp": 165,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x8",
+  "frame_sync": "FreeSync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 245,
-  "total_slot_width": 3,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.5,
   "cooling": "2 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -31,18 +33,46 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "d39a6fbb-564f-4fa2-8cb1-e09b88f0cedc",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "34e58f3b-05ef-42bc-858e-f6e9285dd2b2",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "Asus DUAL OC Radeon RX 7600 8GB GDDR6 Black",
     "manufacturer": "ASUS",
     "part_numbers": ["DUAL-RX7600-O8G", "90YV0IH1-M0NA00"],
     "series": "Dual",
     "variant": "OC",
+    "releaseYear": 2023,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.asus.com/ph/motherboards-components/graphics-cards/dual/dual-rx7600-o8g/techspec/"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "4711387779392",
+        "region": "us"
+      },
       {
         "type": "mpn",
         "value": "90YV0IH1-M0NA00",
@@ -50,10 +80,23 @@
       },
       {
         "type": "mpn",
+        "value": "90YV0LD0-M0NA00",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
         "value": "DUAL-RX7600-O8G",
         "region": "all"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0DKPGQT97",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
   }
 }

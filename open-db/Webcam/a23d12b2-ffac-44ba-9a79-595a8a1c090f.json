@@ -1,5 +1,6 @@
 {
   "opendb_id": "a23d12b2-ffac-44ba-9a79-595a8a1c090f",
+  "weight": 112,
   "capture_mode_claims": [
     {
       "id": "dafb87b0-a6dd-4a25-825f-90afb811a96b",
@@ -10,14 +11,102 @@
       "frame_rate_fps": 60,
       "claim": "maximum_at_resolution",
       "conditions": "USB 3.0, MJPG only"
+    },
+    {
+      "id": "14cf88eb-9ba8-4daa-bdcd-53b7a649d62c",
+      "resolution": {
+        "horizontalRes": 3840,
+        "verticalRes": 2160
+      },
+      "frame_rate_fps": 30,
+      "claim": "supported",
+      "conditions": "USB 3.0, MJPG only"
+    },
+    {
+      "id": "3a07f7ea-0899-46b2-adf7-6521e193282d",
+      "resolution": {
+        "horizontalRes": 2560,
+        "verticalRes": 1440
+      },
+      "frame_rate_fps": 60,
+      "claim": "maximum_at_resolution",
+      "conditions": "USB 3.0, MJPG only"
+    },
+    {
+      "id": "f170aa80-a560-4a3a-a421-d217f8035014",
+      "resolution": {
+        "horizontalRes": 2560,
+        "verticalRes": 1440
+      },
+      "frame_rate_fps": 30,
+      "claim": "supported"
+    },
+    {
+      "id": "144337fb-2c6b-4d26-9bc8-a5dfdec25c7a",
+      "resolution": {
+        "horizontalRes": 1920,
+        "verticalRes": 1080
+      },
+      "frame_rate_fps": 60,
+      "claim": "maximum_at_resolution"
+    },
+    {
+      "id": "83fdc89b-1e1f-4f8a-b242-42277798b661",
+      "resolution": {
+        "horizontalRes": 1920,
+        "verticalRes": 1080
+      },
+      "frame_rate_fps": 30,
+      "claim": "supported"
+    },
+    {
+      "id": "e472c5f8-014a-4b2f-987d-81d439b68f97",
+      "resolution": {
+        "horizontalRes": 960,
+        "verticalRes": 540
+      },
+      "frame_rate_fps": 60,
+      "claim": "maximum_at_resolution"
+    },
+    {
+      "id": "beee171f-4e88-4e59-a277-feab77b0c584",
+      "resolution": {
+        "horizontalRes": 960,
+        "verticalRes": 540
+      },
+      "frame_rate_fps": 30,
+      "claim": "supported"
+    },
+    {
+      "id": "799ba9b4-3694-45a6-8c73-000a4fe75b35",
+      "resolution": {
+        "horizontalRes": 1280,
+        "verticalRes": 720
+      },
+      "frame_rate_fps": 60,
+      "claim": "maximum_at_resolution"
+    },
+    {
+      "id": "c1ab8133-2a34-479d-9672-8938f092b314",
+      "resolution": {
+        "horizontalRes": 1280,
+        "verticalRes": 720
+      },
+      "frame_rate_fps": 30,
+      "claim": "maximum_at_resolution"
     }
   ],
   "connectivity_type": ["Wired USB-C"],
+  "lighting": ["None"],
   "metadata": {
     "name": "Elgato Facecam 4K — Pine",
-    "manufacturer": "Elgato"
+    "manufacturer": "Elgato",
+    "variant": "Pine",
+    "releaseYear": 2025
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.elgato.com/ww/en/p/facecam-4k-pine"
+  },
   "identifiers": {
     "version": 2,
     "identifiers": [

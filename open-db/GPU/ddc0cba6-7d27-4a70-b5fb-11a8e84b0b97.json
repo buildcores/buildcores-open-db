@@ -4,6 +4,7 @@
   "chipset": "GeForce RTX 5080",
   "core_count": 10752,
   "core_base_clock": 2295,
+  "core_boost_clock": 2640,
   "memory": 16,
   "memory_type": "GDDR7",
   "effective_memory_clock": 1875,
@@ -11,15 +12,39 @@
   "tdp": 360,
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
-  "color": ["GREY"],
+  "color": ["GOLD"],
   "lighting": ["ARGB"],
   "length": 303.5,
   "case_expansion_slot_width": 3,
-  "total_slot_width": 3,
+  "total_slot_width": 2.5,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_12V_2x6": 1
   },
+  "video_outputs": {
+    "hdmi_2_1b": 1,
+    "displayport_2_1_b": 3
+  },
+  "display_outputs": [
+    {
+      "id": "df2cbd50-6918-4e46-82c5-5481f96efe12",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "6357e8c6-5dfd-4f7a-bd9a-3891b8ec47a4",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 20th Anniversary Edition",
     "manufacturer": "Zotac",
@@ -33,8 +58,22 @@
     "manufacturer_url": "https://www.zotac.com/product/graphics_card/zotac-gaming-geforce-rtx-5080-solid-core-oc-20th-anniversary-edition"
   },
   "identifiers": {
-    "version": 1,
-    "identifiers": [],
-    "retailer_listings": []
+    "version": 3,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "ZT-B50800J2S-10P",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "in",
+        "source_product_id": "B0HFM8MZYM",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
   }
 }

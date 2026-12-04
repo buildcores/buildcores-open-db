@@ -7,48 +7,145 @@
   "core_boost_clock": 2572,
   "memory": 16,
   "memory_type": "GDDR7",
-  "effective_memory_clock": 28000,
+  "effective_memory_clock": 1750,
   "memory_bus": 256,
   "tdp": 300,
-  "interface": "PCIe x16",
+  "interface": "PCIe 5.0 x16",
+  "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 328,
+  "case_expansion_slot_width": 3,
   "total_slot_width": 3,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 0,
     "pcie_12VHPWR": 0,
-    "pcie_12V_2x6": 0
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
-    "displayport_2_1": 3,
     "displayport_2_1a": 0,
     "displayport_1_4a": 0,
+    "displayport_2_1_b": 1,
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "5ad0d1cb-e345-4fbf-9c99-bf9378ec53cf",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "ff33edcc-0c30-42f2-98f8-cbda6ab02c57",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 165,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "hdr": "supported",
+          "conditions": "Up to 8K 12-bit HDR at 165Hz with DSC"
+        }
+      ]
+    },
+    {
+      "id": "953d2d07-4fa3-4b27-87b1-66b333e805ad",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "febc825c-3500-4c48-a08a-7f6d82e216ee",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "hdr": "supported",
+          "conditions": "Up to 8K 12-bit HDR at 120Hz with DSC"
+        }
+      ]
+    }
+  ],
   "metadata": {
-    "name": "PNY Triple Fan Plus OC GeForce RTX 5070 Ti 16GB GDDR7 Black",
+    "name": "PNY Triple Fan Plus OC GeForce RTX 5070 Ti 16GB GDDR7",
     "manufacturer": "PNY",
     "part_numbers": [],
     "series": "Default",
     "variant": "Plus OC",
+    "releaseYear": 2025,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.pny.com/geforce-rtx-5070-ti-triple-fan-plus-models?sku=VCG5071T16TFXPB1-O"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "0751492797045",
+        "region": "us"
+      },
       {
         "type": "mpn",
         "value": "VCG5071T16TFXPB1-O",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "VCG5071T16TFXPB1-O",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "751492797045",
+        "region": "us"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0F67CNC72",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6620367",
+        "pricing_enabled": true,
+        "verified": false
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814133900",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "16260461579",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
   }
 }

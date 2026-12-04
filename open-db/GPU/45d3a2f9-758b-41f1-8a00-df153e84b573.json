@@ -8,13 +8,13 @@
   "core_boost_clock": 2550,
   "memory": 16,
   "memory_type": "GDDR6X",
-  "effective_memory_clock": 2800,
+  "effective_memory_clock": 1400,
   "memory_bus": 256,
   "tdp": 320,
   "interface": "PCIe 4.0 x16",
   "frame_sync": "G-Sync",
   "color": ["BLACK", "GREY"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 322,
   "case_expansion_slot_width": 3,
   "total_slot_width": 3,
@@ -26,7 +26,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -58,7 +58,6 @@
     "name": "MSI VENTUS 3X OC GeForce RTX 4080 16 GB",
     "manufacturer": "MSI",
     "part_numbers": [],
-    "series": "VENTUS",
     "variant": "3X OC",
     "releaseYear": 2022,
     "manufacturer_color": "Black / Silver"
@@ -67,12 +66,17 @@
     "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4080-16GB-VENTUS-3X-OC"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
         "value": "0824142306352",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0824142306352",
+        "region": "us"
       },
       {
         "type": "ean",
@@ -83,6 +87,11 @@
         "type": "mpn",
         "value": "G408016V3XC",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "G408016V3XC",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -103,9 +112,21 @@
         "type": "upc",
         "value": "824142306352",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142306352",
+        "region": "us"
       }
     ],
     "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0BL5YZBBR",
+        "pricing_enabled": true,
+        "verified": false
+      },
       {
         "source": "bhphoto",
         "channel": "us",

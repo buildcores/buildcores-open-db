@@ -1,26 +1,29 @@
 {
   "opendb_id": "265ce202-d69a-4996-9e78-b17333d21b92",
+  "weight": 1440,
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 7900 XT",
   "core_count": 5376,
-  "core_base_clock": 2000,
+  "core_base_clock": 1387,
   "core_boost_clock": 2395,
   "memory": 20,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
-  "tdp": 300,
-  "interface": "PCIe x16",
+  "effective_memory_clock": 2500,
+  "memory_bus": 320,
+  "tdp": 315,
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "FreeSync",
   "color": ["BLACK", "GREY"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 312,
+  "case_expansion_slot_width": 2,
   "total_slot_width": 2,
   "cooling": "1 Fan",
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 0,
     "pcie_12VHPWR": 0,
-    "pcie_12V_2x6": 0
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
     "hdmi_2_1": 1,
@@ -35,12 +38,15 @@
     "name": "ASRock Creator Radeon RX 7900 XT 20GB GDDR6 Black / Silver",
     "manufacturer": "ASRock",
     "part_numbers": ["RX7900XT CT 20G"],
-    "series": "Default",
+    "series": "Creator",
+    "releaseYear": 2024,
     "manufacturer_color": "Black / Silver"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207900%20XT%20Creator%2020GB/#Specification"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -48,9 +54,19 @@
         "region": "all"
       },
       {
+        "type": "ean",
+        "value": "4710483947131",
+        "region": "us"
+      },
+      {
         "type": "mpn",
         "value": "RX7900XT CT 20G",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "RX7900XT CT 20G",
+        "region": "us"
       }
     ],
     "retailer_listings": [
@@ -181,6 +197,13 @@
         "verified": false
       },
       {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814930128",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
         "source": "proshop",
         "channel": "de",
         "source_product_id": "3284544",
@@ -221,6 +244,13 @@
         "source_product_id": "3247894",
         "pricing_enabled": true,
         "verified": false
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "8602772768",
+        "pricing_enabled": true,
+        "verified": true
       }
     ]
   }

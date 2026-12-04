@@ -24,13 +24,14 @@
   },
   "video_outputs": {
     "hdmi_2_1b": 1,
-    "displayport_2_1_b": 3
+    "displayport_1_4a": 1,
+    "displayport_2_1_b": 1
   },
   "display_outputs": [
     {
       "id": "97d474c8-7861-4299-846f-6f3d36b011b2",
       "connector": "hdmi",
-      "count": 1,
+      "count": 2,
       "version_label": "2.1b",
       "video_signal": "hdmi",
       "transport": "native",
@@ -39,11 +40,18 @@
     {
       "id": "5c254db3-6451-43cd-b178-d672d300c688",
       "connector": "displayport",
-      "count": 3,
+      "count": 1,
       "version_label": "2.1b",
       "video_signal": "displayport",
       "transport": "native",
       "graphics_route": "switchable"
+    },
+    {
+      "id": "a968fe37-9ca5-4579-b147-c123aea17f77",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4a",
+      "video_signal": "displayport"
     }
   ],
   "metadata": {
@@ -59,13 +67,8 @@
     "manufacturer_url": "https://www.gigabyte.com/in/Graphics-Card/GV-N5050D6-8GL"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
-      {
-        "type": "ean",
-        "value": "0889523052693",
-        "region": "all"
-      },
       {
         "type": "mpn",
         "value": "GV-N5050D6-8GL",
@@ -75,154 +78,8 @@
         "type": "mpn",
         "value": "GV-N5050OC-8GL",
         "region": "all"
-      },
-      {
-        "type": "upc",
-        "value": "889523052693",
-        "region": "all"
       }
     ],
-    "retailer_listings": [
-      {
-        "source": "amazon",
-        "channel": "au",
-        "source_product_id": "B0FG8J867N",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "be",
-        "source_product_id": "B0FG8J867N",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "ca",
-        "source_product_id": "B0FG8J867N",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "de",
-        "source_product_id": "B0FG8J867N",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "es",
-        "source_product_id": "B0FG8J867N",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "fr",
-        "source_product_id": "B0FG8J867N",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "ie",
-        "source_product_id": "B0FG8J867N",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "it",
-        "source_product_id": "B0FG8J867N",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "jp",
-        "source_product_id": "B0FG8J867N",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "nl",
-        "source_product_id": "B0FG8J867N",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "pl",
-        "source_product_id": "B0FG8J867N",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "se",
-        "source_product_id": "B0FG8J867N",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "sg",
-        "source_product_id": "B0FG8J867N",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "uk",
-        "source_product_id": "B0FG8J867N",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "us",
-        "source_product_id": "B0FG8J867N",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "bhphoto",
-        "channel": "us",
-        "source_product_id": "GIN5050OC8GL",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "ccl",
-        "channel": "uk",
-        "source_product_id": "VGA7508",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "newegg",
-        "channel": "ca",
-        "source_product_id": "N82E16814932817",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "newegg",
-        "channel": "us",
-        "source_product_id": "N82E16814932817",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "walmart",
-        "channel": "us",
-        "source_product_id": "17541618218",
-        "pricing_enabled": true,
-        "verified": true
-      }
-    ]
+    "retailer_listings": []
   }
 }

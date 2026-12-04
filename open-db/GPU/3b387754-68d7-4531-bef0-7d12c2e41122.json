@@ -7,12 +7,14 @@
   "memory": 8,
   "memory_type": "GDDR5",
   "effective_memory_clock": 8100,
-  "memory_bus": 0,
+  "memory_bus": 256,
   "tdp": 185,
-  "interface": "PCIe x16",
+  "interface": "PCIe 3.0 x16",
+  "frame_sync": "FreeSync",
   "color": ["BLACK", "WHITE"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 279,
+  "case_expansion_slot_width": 2,
   "total_slot_width": 2,
   "cooling": "2 Fans",
   "power_connectors": {
@@ -30,12 +32,34 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "a591d21b-d223-4a84-98e0-79765f141024",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.0",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "1ac180f8-f125-4177-88ea-e62240f883c0",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "XFX Black Edition Radeon RX 580 8GB GDDR5 Black / White",
     "manufacturer": "XFX",
     "part_numbers": ["RX-580P8DBRR"],
     "series": "Radeon RX 580",
-    "variant": "XFX"
+    "variant": "XFX",
+    "releaseYear": 2017,
+    "manufacturer_color": "Black / Silver"
   },
   "general_product_information": {},
   "identifiers": {

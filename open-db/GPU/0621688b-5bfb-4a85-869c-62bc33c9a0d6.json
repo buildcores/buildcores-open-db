@@ -26,8 +26,38 @@
     "hdmi_2_1a": 2,
     "displayport_1_4a": 2
   },
+  "display_outputs": [
+    {
+      "id": "1fcf5c25-1259-4205-a66b-c66519b5a7d3",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1a",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "mode_claims": [
+        {
+          "id": "628fe956-b0bc-4323-8198-e9c1ef798a24",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
+    },
+    {
+      "id": "4d257d8e-0416-4550-beb9-c827198d8a4d",
+      "connector": "displayport",
+      "count": 2,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native"
+    }
+  ],
   "metadata": {
-    "name": "MSI GeForce RTX™ 4080 16GB GAMING SLIM Black",
+    "name": "MSI GeForce RTX 4080 16GB GAMING SLIM Black",
     "manufacturer": "MSI",
     "series": "GAMING SLIM",
     "releaseYear": 2023,

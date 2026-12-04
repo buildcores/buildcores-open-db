@@ -14,7 +14,7 @@
   "interface": "PCIe 4.0 x16",
   "frame_sync": "G-Sync",
   "color": ["BLACK", "GREY"],
-  "lighting": ["RGB"],
+  "lighting": ["ARGB"],
   "length": 337,
   "case_expansion_slot_width": 3,
   "total_slot_width": 4,
@@ -26,7 +26,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -72,8 +72,13 @@
     "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4090-GAMING-TRIO-24G/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "4711377019231",
+        "region": "us"
+      },
       {
         "type": "mpn",
         "value": "G4090GT24",
@@ -93,8 +98,28 @@
         "type": "mpn",
         "value": "V510-014R",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "V510-014R",
+        "region": "us"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B09YCK1L53",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SIB4VJKE74174",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
   }
 }

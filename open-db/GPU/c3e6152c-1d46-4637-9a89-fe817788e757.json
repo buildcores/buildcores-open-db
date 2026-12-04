@@ -3,7 +3,7 @@
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 9060 XT 16 GB",
   "core_count": 2048,
-  "core_base_clock": 2220,
+  "core_base_clock": 1900,
   "core_boost_clock": 3320,
   "memory": 16,
   "memory_type": "GDDR6",
@@ -28,11 +28,30 @@
     "hdmi_2_1": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
-    "displayport_2_1a": 2,
     "displayport_1_4a": 0,
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "59b9bed8-c37c-41d7-908e-b664e84fe41c",
+      "connector": "displayport",
+      "count": 2,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "b7852cd9-1f47-4e86-8808-4af088b6c583",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "XFX Mercury OC Radeon RX 9060 XT 16GB GDDR6 Black / Silver",
     "manufacturer": "XFX",

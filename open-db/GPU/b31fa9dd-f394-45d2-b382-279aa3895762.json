@@ -1,6 +1,6 @@
 {
   "opendb_id": "b31fa9dd-f394-45d2-b382-279aa3895762",
-  "weight": 880,
+  "weight": 497,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 5050",
   "core_count": 2560,
@@ -13,8 +13,8 @@
   "tdp": 130,
   "interface": "PCIe 5.0 x8",
   "frame_sync": "G-Sync",
-  "color": ["BLACK"],
-  "lighting": ["RGB"],
+  "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
   "length": 202,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
@@ -26,7 +26,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": null,
     "displayport_2_1a": 0,
@@ -40,10 +40,22 @@
       "id": "38d9d351-8d13-4915-a77d-6dcb8faffe3a",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.1",
+      "version_label": "2.1b",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "fb3cfc1b-d138-4e8f-946d-7e708dc5b93b",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 480,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
     },
     {
       "id": "816b68fc-2f54-458c-8e04-fc20cad6debe",

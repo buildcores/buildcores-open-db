@@ -13,7 +13,7 @@
   "interface": "PCIe 5.0 x16",
   "frame_sync": "FreeSync",
   "color": ["BLACK", "GREY"],
-  "lighting": ["None"],
+  "lighting": ["ARGB"],
   "length": 288,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2.5,
@@ -28,13 +28,33 @@
     "hdmi_2_1b": 2,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
-    "displayport_2_1a": 0,
+    "displayport_2_1a": 2,
     "displayport_1_4a": 0,
     "displayport_2_1_b": 2,
     "usb_c": 0,
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "1b2d29e0-787e-43df-9664-955cb7b55922",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "f0afa9f4-8146-4131-8f76-f6fc11ceed57",
+      "connector": "displayport",
+      "count": 2,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "Gigabyte GAMING OC Radeon RX 9070 GRE 12GB GDDR6",
     "manufacturer": "Gigabyte",
@@ -44,9 +64,11 @@
     "releaseYear": 2026,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.gigabyte.com/Graphics-Card/GV-R907GREGAMING-OC-12GD"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
@@ -175,7 +197,7 @@
         "channel": "us",
         "source_product_id": "6683794",
         "pricing_enabled": true,
-        "verified": false
+        "verified": true
       },
       {
         "source": "ccl",
@@ -204,13 +226,6 @@
         "source_product_id": "N82E16814932827",
         "pricing_enabled": true,
         "verified": true
-      },
-      {
-        "source": "walmart",
-        "channel": "us",
-        "source_product_id": "20403773134",
-        "pricing_enabled": true,
-        "verified": false
       }
     ]
   }

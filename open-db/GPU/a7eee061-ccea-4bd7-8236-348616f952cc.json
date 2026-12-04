@@ -13,7 +13,7 @@
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["RGB"],
   "length": 332,
   "case_expansion_slot_width": 2,
   "total_slot_width": 3,
@@ -32,8 +32,28 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "c1be601a-af76-47f7-bfe6-b179c6ea92a3",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "5344afab-af6c-440c-b6e1-3f687519912c",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
-    "name": "Palit GeForce RTX 5080 GamingPro OC V1 ",
+    "name": "Palit GeForce RTX 5080 GamingPro OC V1",
     "manufacturer": "Palit",
     "part_numbers": ["NE75080S19T2-GB2031Y"],
     "series": "GamingPro",

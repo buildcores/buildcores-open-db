@@ -13,8 +13,8 @@
   "tdp": 320,
   "interface": "PCIe 4.0 x16",
   "frame_sync": "G-Sync",
-  "color": ["BLACK"],
-  "lighting": ["None"],
+  "color": ["BLACK", "GREY"],
+  "lighting": ["ARGB"],
   "length": 336,
   "case_expansion_slot_width": 3,
   "total_slot_width": 4,
@@ -26,7 +26,8 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1": 0,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -39,16 +40,28 @@
       "id": "14ec2028-f2d6-468e-947e-ffbc5073bbcb",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.1",
+      "version_label": "2.1a",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "ee76981f-b24b-4284-9b78-cf7cfe064a17",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
     },
     {
       "id": "d4e16612-3c87-4e89-ac12-9d5566715413",
       "connector": "displayport",
       "count": 3,
-      "version_label": "1.4",
+      "version_label": "1.4a",
       "video_signal": "displayport",
       "transport": "native",
       "graphics_route": "switchable"

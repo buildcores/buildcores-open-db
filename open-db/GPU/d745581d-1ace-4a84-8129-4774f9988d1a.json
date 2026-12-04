@@ -10,11 +10,11 @@
   "memory_type": "GDDR6X",
   "effective_memory_clock": 1313,
   "memory_bus": 384,
-  "tdp": 450,
+  "tdp": 480,
   "interface": "PCIe 4.0 x16",
   "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": ["None"],
+  "lighting": ["ARGB"],
   "length": 336,
   "case_expansion_slot_width": 3,
   "total_slot_width": 4,
@@ -26,7 +26,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -73,7 +73,7 @@
     "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4090-SUPRIM-X-24G"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -211,13 +211,6 @@
         "verified": true
       },
       {
-        "source": "amazon",
-        "channel": "us",
-        "source_product_id": "B0D3NK4WBL",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
         "source": "cenowarka",
         "channel": "pl",
         "source_product_id": "3336051",
@@ -228,6 +221,13 @@
         "source": "geizhals",
         "channel": "de",
         "source_product_id": "3336051",
+        "pricing_enabled": true,
+        "verified": false
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SIB4VJKTE1149",
         "pricing_enabled": true,
         "verified": false
       },

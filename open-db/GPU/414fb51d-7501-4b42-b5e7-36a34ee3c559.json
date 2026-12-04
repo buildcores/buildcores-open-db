@@ -3,18 +3,20 @@
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 7600",
   "core_count": 2048,
-  "core_base_clock": 1720,
+  "core_base_clock": 1876,
   "core_boost_clock": 2755,
   "memory": 8,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 18000,
-  "memory_bus": 0,
+  "effective_memory_clock": 2250,
+  "memory_bus": 128,
   "tdp": 165,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x8",
+  "frame_sync": "FreeSync",
   "color": ["BLACK", "GREY"],
-  "lighting": [],
+  "lighting": ["ARGB"],
   "length": 281,
-  "total_slot_width": 3,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.9,
   "cooling": "2 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -31,22 +33,50 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "d20845ee-36f8-4cef-b867-9a6f1c84b152",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "386bf5a9-d99d-4688-b806-4374f7962628",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "Asus ROG STRIX OC Radeon RX 7600 8GB GDDR6 Black / Silver",
     "manufacturer": "ASUS",
     "part_numbers": ["ROG-STRIX-RX7600-O8G-GAMING", "90YV0IH0-M0NA00"],
-    "series": "ROG",
-    "variant": "STRIX OC",
+    "series": "ROG STRIX",
+    "variant": "OC",
+    "releaseYear": 2023,
     "manufacturer_color": "Black / Silver"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://rog.asus.com/ph/graphics-cards/graphics-cards/rog-strix/rog-strix-rx7600-o8g-gaming/"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
         "value": "0197105181434",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0197105181434",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -59,9 +89,19 @@
         "region": "all"
       },
       {
+        "type": "mpn",
+        "value": "ROG-STRIX-RX7600-O8G-GAMING",
+        "region": "us"
+      },
+      {
         "type": "upc",
         "value": "197105181434",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "197105181434",
+        "region": "us"
       }
     ],
     "retailer_listings": [
@@ -185,6 +225,13 @@
         "verified": false
       },
       {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814126650",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
         "source": "skinflint",
         "channel": "uk",
         "source_product_id": "3336051",
@@ -196,7 +243,7 @@
         "channel": "us",
         "source_product_id": "2051409561",
         "pricing_enabled": true,
-        "verified": false
+        "verified": true
       }
     ]
   }

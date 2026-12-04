@@ -7,14 +7,16 @@
   "core_boost_clock": 2544,
   "memory": 12,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 18000,
-  "memory_bus": 0,
+  "effective_memory_clock": 2250,
+  "memory_bus": 192,
   "tdp": 245,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "FreeSync",
   "color": ["BLACK"],
-  "lighting": [],
-  "length": 280,
-  "total_slot_width": 3,
+  "lighting": ["None"],
+  "length": 283,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.5,
   "cooling": "2 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -37,11 +39,14 @@
     "part_numbers": ["RX-77TSWFTFP"],
     "series": "Speedster",
     "variant": "SWFT 210 Core",
+    "releaseYear": 2024,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.xfxforce.com/shop/xfx-speedster-swft-210-radeon-tm-rx-7700-xt-core-edition"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -49,14 +54,29 @@
         "region": "all"
       },
       {
+        "type": "ean",
+        "value": "0840191502033",
+        "region": "us"
+      },
+      {
         "type": "mpn",
         "value": "RX-77TSWFTFP",
         "region": "all"
       },
       {
+        "type": "mpn",
+        "value": "RX-77TSWFTFP",
+        "region": "us"
+      },
+      {
         "type": "upc",
         "value": "840191502033",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "840191502033",
+        "region": "us"
       }
     ],
     "retailer_listings": [
@@ -205,7 +225,7 @@
         "channel": "us",
         "source_product_id": "N82E16814150897",
         "pricing_enabled": true,
-        "verified": false
+        "verified": true
       },
       {
         "source": "proshop",
@@ -261,7 +281,7 @@
         "channel": "us",
         "source_product_id": "15743116848",
         "pricing_enabled": true,
-        "verified": false
+        "verified": true
       }
     ]
   }

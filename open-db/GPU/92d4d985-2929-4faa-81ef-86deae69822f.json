@@ -10,15 +10,18 @@
   "memory_type": "GDDR6X",
   "effective_memory_clock": 1313,
   "memory_bus": 384,
-  "tdp": 450,
+  "tdp": 480,
   "interface": "PCIe 4.0 x16",
   "frame_sync": "G-Sync",
   "color": ["GREY", "BLACK"],
-  "lighting": ["None"],
+  "lighting": ["ARGB"],
   "length": 280,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
-  "cooling": "Hybrid",
+  "cooling": "Water Cooled",
+  "radiator_size": 240,
+  "fan_size": 120,
+  "fan_quantity": 2,
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 0,
@@ -26,7 +29,8 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1": 0,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -42,7 +46,19 @@
       "version_label": "2.1a",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "ad6557b3-afdd-46b9-a5ff-b9b1919425da",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
     },
     {
       "id": "ca2684d5-6a4b-48c4-9c6e-3694bf380ee5",
@@ -72,7 +88,7 @@
     "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4090-SUPRIM-LIQUID-X-24G"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -231,13 +247,6 @@
         "verified": false
       },
       {
-        "source": "bestbuy",
-        "channel": "us",
-        "source_product_id": "6522334",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
         "source": "bhphoto",
         "channel": "us",
         "source_product_id": "MSG4090SLX24",
@@ -259,6 +268,13 @@
         "verified": false
       },
       {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SIB4VJKEZ2472",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
         "source": "overclockers",
         "channel": "uk",
         "source_product_id": "GX-38M-MS",
@@ -269,13 +285,6 @@
         "source": "skinflint",
         "channel": "uk",
         "source_product_id": "2815807",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "walmart",
-        "channel": "us",
-        "source_product_id": "1453041947",
         "pricing_enabled": true,
         "verified": false
       }

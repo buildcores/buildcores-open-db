@@ -3,45 +3,60 @@
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 9070 XT",
   "core_count": 4096,
-  "core_base_clock": 2070,
-  "core_boost_clock": 2700,
+  "core_base_clock": 2400,
+  "core_boost_clock": 3060,
   "memory": 16,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 20000,
+  "effective_memory_clock": 2518,
   "memory_bus": 256,
   "tdp": 304,
-  "interface": "PCIe x16",
+  "interface": "PCIe 5.0 x16",
+  "frame_sync": "FreeSync",
   "color": ["WHITE", "BLUE"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 342,
-  "total_slot_width": 4,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 3,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
-    "pcie_8_pin": 0,
+    "pcie_8_pin": 3,
     "pcie_12VHPWR": 0,
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
-    "displayport_2_1": 3,
-    "displayport_2_1a": 0,
+    "displayport_2_1a": 3,
     "displayport_1_4a": 0,
     "dvi_d": 0,
     "vga": 0
   },
   "metadata": {
-    "name": "Yeston Radeon RX 9070 XT Sakura White / Blue 16GB GDDR6",
+    "name": "Yeston Radeon RX 9070 XT Sakura 16GB GDDR6",
     "manufacturer": "Yeston",
     "part_numbers": ["RX9070XT-16GD6-OC-SA"],
-    "series": "Radeon RX 9070 XT",
-    "variant": "Yeston"
+    "series": "Sakura",
+    "variant": "Yeston",
+    "releaseYear": 2025,
+    "manufacturer_color": "White / Blue"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://yestonstore.com/products/yeston-sakura-atlantis-radeon-rx-9070-xt-16g-gddr6-256bit-4nm-video-cards-desktop-computer-pc-graphics-card-%E5%A4%8D%E5%88%B6"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "6950636464605",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "RX9070XT-16G D6 OC SA",
+        "region": "us"
+      },
       {
         "type": "mpn",
         "value": "RX9070XT-16GD6-OC-SA",
@@ -49,6 +64,13 @@
       }
     ],
     "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0FM34M32J",
+        "pricing_enabled": true,
+        "verified": true
+      },
       {
         "source": "newegg",
         "channel": "ca",
@@ -59,9 +81,16 @@
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "27N-0042-000J3",
+        "source_product_id": "9SIAZUEKGY3554",
         "pricing_enabled": true,
-        "verified": false
+        "verified": true
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "20815121337",
+        "pricing_enabled": true,
+        "verified": true
       }
     ]
   }

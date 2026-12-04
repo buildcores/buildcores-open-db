@@ -3,22 +3,24 @@
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 7900 XTX",
   "core_count": 6144,
-  "core_base_clock": 2300,
+  "core_base_clock": 2029,
   "core_boost_clock": 2565,
   "memory": 24,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
+  "effective_memory_clock": 2500,
+  "memory_bus": 384,
   "tdp": 355,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "FreeSync",
   "color": ["BLACK"],
-  "lighting": [],
-  "length": 338,
-  "total_slot_width": 4,
+  "lighting": ["ARGB"],
+  "length": 348,
+  "case_expansion_slot_width": 3,
+  "total_slot_width": 3.5,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
-    "pcie_8_pin": 0,
+    "pcie_8_pin": 3,
     "pcie_12VHPWR": 0,
     "pcie_12V_2x6": 0
   },
@@ -31,21 +33,61 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "a4e18a24-7cc8-476b-afa6-fb7d8286c2a4",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "63c7d2c6-fbd3-4729-85be-a63609c2362d",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 165,
+          "claim": "maximum_at_resolution",
+          "conditions": "Up to 8K 165Hz, as advertised by PowerColor"
+        }
+      ]
+    },
+    {
+      "id": "4f70b86e-bcaa-488c-9674-1edd9435a973",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
-    "name": "PowerColor Red Devil Radeon RX 7900 XTX 24GB GDDR6 Black",
+    "name": "PowerColor Red Devil Radeon RX 7900 XTX 24GB GDDR6",
     "manufacturer": "PowerColor",
     "part_numbers": ["RX 7900 XTX 24G-E", "OC", "RX7900XTX 24G-E/OC"],
     "series": "Red Devil",
+    "releaseYear": 2022,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.powercolor.com/product-detail71.htm"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
         "value": "4713436174622",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4713436174622",
+        "region": "us"
       },
       {
         "type": "ean",
@@ -66,6 +108,11 @@
         "type": "mpn",
         "value": "RX7900XTX 24G-E/OC",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "RX7900XTX 24G-E/OC",
+        "region": "us"
       }
     ],
     "retailer_listings": [
@@ -187,6 +234,13 @@
         "source_product_id": "2864131",
         "pricing_enabled": true,
         "verified": false
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814131806",
+        "pricing_enabled": true,
+        "verified": true
       },
       {
         "source": "overclockers",

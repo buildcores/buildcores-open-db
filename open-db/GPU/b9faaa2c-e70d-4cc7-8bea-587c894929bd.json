@@ -1,24 +1,27 @@
 {
   "opendb_id": "b9faaa2c-e70d-4cc7-8bea-587c894929bd",
+  "weight": 1900,
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 7900 XTX",
   "core_count": 6144,
-  "core_base_clock": 2300,
+  "core_base_clock": 2119,
   "core_boost_clock": 2680,
   "memory": 24,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
+  "effective_memory_clock": 2500,
+  "memory_bus": 384,
   "tdp": 355,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "FreeSync",
   "color": ["WHITE"],
-  "lighting": [],
+  "lighting": ["ARGB"],
   "length": 345,
+  "case_expansion_slot_width": 3,
   "total_slot_width": 3,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
-    "pcie_8_pin": 0,
+    "pcie_8_pin": 3,
     "pcie_12VHPWR": 0,
     "pcie_12V_2x6": 0
   },
@@ -31,22 +34,50 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "5d9f9515-9276-4df6-beed-fc79e1b593d7",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "fc71098d-985e-4597-aa90-5c238cf768fc",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
-    "name": "ASRock Taichi OC Radeon RX 7900 XTX 24GB GDDR6 White",
+    "name": "ASRock Taichi OC Radeon RX 7900 XTX 24GB GDDR6",
     "manufacturer": "ASRock",
     "part_numbers": ["RX7900XTX TCW 24GO", "90-GA4AZZ-00UANF"],
     "series": "Taichi",
     "variant": "OC",
+    "releaseYear": 2023,
     "manufacturer_color": "White"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207900%20XTX%20Taichi%20White%2024GB%20OC/index.asp"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
         "value": "4710483943027",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4710483943027",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -55,8 +86,18 @@
       },
       {
         "type": "mpn",
+        "value": "90-GA4AZZ-00UANF",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
         "value": "RX7900XTX TCW 24GO",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "RX7900XTX TCW 24GO",
+        "region": "us"
       }
     ],
     "retailer_listings": [
@@ -194,6 +235,13 @@
         "verified": false
       },
       {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814930090",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
         "source": "overclockers",
         "channel": "uk",
         "source_product_id": "GX-016-AK",
@@ -241,6 +289,13 @@
         "source_product_id": "2936576",
         "pricing_enabled": true,
         "verified": false
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "3183954643",
+        "pricing_enabled": true,
+        "verified": true
       }
     ]
   }

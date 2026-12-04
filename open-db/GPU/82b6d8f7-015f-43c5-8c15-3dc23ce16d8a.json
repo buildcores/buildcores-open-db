@@ -10,9 +10,9 @@
   "memory_bus": 256,
   "tdp": 185,
   "interface": "PCIe 3.0 x16",
-  "frame_sync": null,
-  "color": [],
-  "lighting": [],
+  "frame_sync": "FreeSync",
+  "color": ["BLACK"],
+  "lighting": ["None"],
   "length": 270,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
@@ -32,6 +32,34 @@
     "dvi_d": 1,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "2445cb99-9220-41c9-86e7-3d961ea54855",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.0",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "6e39681b-a51b-4bff-90ba-e5d2fb9f8d2e",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "6eae8450-bd17-4579-b665-42ce417719dd",
+      "connector": "dvi_d",
+      "count": 1,
+      "video_signal": "dvi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "Radeon RX 580",
     "manufacturer": "XFX",
@@ -39,7 +67,9 @@
     "releaseYear": 2017,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-600-500-400/radeon-rx-500-series/radeon-rx-580.html"
+  },
   "identifiers": {
     "version": 1,
     "identifiers": [

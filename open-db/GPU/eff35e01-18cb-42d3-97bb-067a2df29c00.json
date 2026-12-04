@@ -13,7 +13,7 @@
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 304,
   "case_expansion_slot_width": 2,
   "total_slot_width": 3,
@@ -25,6 +25,26 @@
     "hdmi_2_1": 1,
     "displayport_2_1_b": 3
   },
+  "display_outputs": [
+    {
+      "id": "10634951-e979-486c-a915-db5c2f58e68c",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "01778cce-80d8-450f-92e9-3c4e409ebdc9",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "Gigabyte GeForce RTX 5070 Ti EAGLE SFF 16G",
     "manufacturer": "Gigabyte",
@@ -39,14 +59,37 @@
     "manufacturer_url": "https://www.gigabyte.com/Graphics-Card/GV-N507TEAGLE-16GD/sp#sp"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "0889523048559",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "GV-N507TEAGLE OC-16GD",
+        "region": "us"
+      },
       {
         "type": "mpn",
         "value": "GV-N507TEAGLE-16GD",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "889523048559",
+        "region": "us"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0DTR7GWG6",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
   }
 }

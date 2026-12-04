@@ -1,24 +1,27 @@
 {
   "opendb_id": "b976532e-157b-4cff-b9af-860e6d0edf07",
+  "weight": 1450,
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 7700 XT",
   "core_count": 3456,
-  "core_base_clock": 1700,
+  "core_base_clock": 1784,
   "core_boost_clock": 2599,
   "memory": 12,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
+  "effective_memory_clock": 2250,
+  "memory_bus": 192,
   "tdp": 245,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "FreeSync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["ARGB"],
   "length": 328,
-  "total_slot_width": 3,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.6,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
-    "pcie_8_pin": 0,
+    "pcie_8_pin": 2,
     "pcie_12VHPWR": 0,
     "pcie_12V_2x6": 0
   },
@@ -31,22 +34,50 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "76221c01-d256-4bc0-8775-b1df4fd5faf0",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "5f10f9d9-e7c8-42d1-9100-c20e17c0081f",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "ASRock Phantom Gaming OC Radeon RX 7700 XT 12GB GDDR6 Black",
     "manufacturer": "ASRock",
     "part_numbers": [],
     "series": "Phantom Gaming",
     "variant": "OC",
+    "releaseYear": 2023,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://pg.asrock.com/Graphics-Card/AMD/Radeon%20RX%207700%20XT%20Phantom%20Gaming%2012GB%20OC/"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
         "value": "4710483943614",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4710483943614",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -57,6 +88,11 @@
         "type": "mpn",
         "value": "RX7700XT PG 12GO",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "RX7700XT PG 12GO",
+        "region": "us"
       }
     ],
     "retailer_listings": [
@@ -220,6 +256,13 @@
         "source_product_id": "3016401",
         "pricing_enabled": true,
         "verified": false
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814930107",
+        "pricing_enabled": true,
+        "verified": true
       },
       {
         "source": "skinflint",

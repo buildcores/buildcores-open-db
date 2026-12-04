@@ -4,7 +4,7 @@
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 4090",
   "core_count": 16384,
-  "core_base_clock": 2550,
+  "core_base_clock": 2235,
   "core_boost_clock": 2565,
   "memory": 24,
   "memory_type": "GDDR6X",
@@ -13,23 +13,22 @@
   "tdp": 450,
   "interface": "PCIe 4.0 x16",
   "frame_sync": "G-Sync",
-  "color": ["BLACK"],
+  "color": ["BLACK", "GREY"],
   "lighting": ["None"],
-  "length": 337,
+  "length": 332,
   "case_expansion_slot_width": 3,
   "total_slot_width": 3,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 0,
-    "pcie_12VHPWR": 0,
-    "pcie_12V_2x6": 1
+    "pcie_12VHPWR": 1
   },
   "video_outputs": {
-    "hdmi_2_1": 2,
+    "hdmi_2_1a": 2,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
-    "displayport_1_4a": 3,
+    "displayport_1_4a": 2,
     "dvi_d": 0,
     "vga": 0
   },
@@ -66,7 +65,7 @@
     "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4090-VENTUS-3X-E-24G-OC/Gallery"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -203,6 +202,13 @@
         "source": "geizhals",
         "channel": "de",
         "source_product_id": "3042387",
+        "pricing_enabled": true,
+        "verified": false
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SIB4VJKG08062",
         "pricing_enabled": true,
         "verified": false
       },

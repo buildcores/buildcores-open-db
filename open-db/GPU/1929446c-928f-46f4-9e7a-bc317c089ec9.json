@@ -17,7 +17,7 @@
   "lighting": ["ARGB"],
   "length": 337,
   "case_expansion_slot_width": 3,
-  "total_slot_width": 3,
+  "total_slot_width": 3.5,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -26,7 +26,8 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1": 0,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -39,10 +40,22 @@
       "id": "f1196798-e0fb-48ff-82b2-9b00653cdae9",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.1",
+      "version_label": "2.1a",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "c899567a-0a90-4549-91cd-675023d5cf98",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
     },
     {
       "id": "67e7dce9-34b7-4040-9840-fec4d6290131",
@@ -50,8 +63,7 @@
       "count": 3,
       "version_label": "1.4",
       "video_signal": "displayport",
-      "transport": "native",
-      "graphics_route": "switchable"
+      "transport": "native"
     }
   ],
   "metadata": {
@@ -67,8 +79,23 @@
     "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4080-16GB-GAMING-X-TRIO"
   },
   "identifiers": {
-    "version": 1,
+    "version": 3,
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "0824142306345",
+        "region": "us"
+      },
+      {
+        "type": "ean",
+        "value": "4711377027229",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "4719072965440",
+        "region": "us"
+      },
       {
         "type": "mpn",
         "value": "912-V511-007",
@@ -86,6 +113,11 @@
       },
       {
         "type": "mpn",
+        "value": "GEFORCE RTX 4080 16GB GAMING X TRIO",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
         "value": "RTX 4080 16GB GAMING X TRIO",
         "region": "all"
       },
@@ -93,8 +125,28 @@
         "type": "mpn",
         "value": "V511-005R",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142306345",
+        "region": "us"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0BL668N1X",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814137766",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
   }
 }

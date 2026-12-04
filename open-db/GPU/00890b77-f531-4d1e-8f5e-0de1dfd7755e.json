@@ -1,5 +1,6 @@
 {
   "opendb_id": "00890b77-f531-4d1e-8f5e-0de1dfd7755e",
+  "weight": 1070,
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 9070 GRE",
   "core_count": 3072,
@@ -38,6 +39,24 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "508967c9-6625-4f3a-8fb9-52f69fa616eb",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native"
+    },
+    {
+      "id": "1340088a-9b75-43ef-990b-5064d77448eb",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1a",
+      "video_signal": "displayport",
+      "transport": "native"
+    }
+  ],
   "metadata": {
     "name": "Asus Prime Radeon RX 9070 GRE EVO OC Edition 12GB GDDR6",
     "manufacturer": "ASUS",
@@ -47,9 +66,11 @@
     "releaseYear": 2026,
     "manufacturer_color": "Black / Silver"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.asus.com/motherboards-components/graphics-cards/prime/prime-rx9070gre-o12g-evo/"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
@@ -219,6 +240,13 @@
         "verified": false
       },
       {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "12950859",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
         "source": "bhphoto",
         "channel": "us",
         "source_product_id": "ASPR907GO12E",
@@ -306,13 +334,6 @@
         "source": "skinflint",
         "channel": "uk",
         "source_product_id": "3830804",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "walmart",
-        "channel": "us",
-        "source_product_id": "20366359250",
         "pricing_enabled": true,
         "verified": false
       }

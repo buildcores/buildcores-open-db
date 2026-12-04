@@ -7,7 +7,7 @@
   "core_boost_clock": 2790,
   "memory": 16,
   "memory_type": "GDDR7",
-  "effective_memory_clock": 30000,
+  "effective_memory_clock": 1875,
   "memory_bus": 256,
   "tdp": 575,
   "interface": "PCIe 5.0 x16",
@@ -25,6 +25,26 @@
     "hdmi_2_1b": 2,
     "displayport_2_1_b": 3
   },
+  "display_outputs": [
+    {
+      "id": "a30aa79b-7628-4329-a756-7c282638ed0e",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "b794e34a-e79a-4e57-a87e-a1195f3f6050",
+      "connector": "displayport",
+      "count": 2,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "ASUS ROG Astral GeForce RTX 5080 16GB GDDR7 Dhahab Core OC Edition",
     "manufacturer": "Asus",

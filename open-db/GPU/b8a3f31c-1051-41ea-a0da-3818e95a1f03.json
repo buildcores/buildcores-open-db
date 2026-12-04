@@ -14,7 +14,7 @@
   "frame_sync": "G-Sync",
   "color": ["BLACK"],
   "lighting": ["ARGB"],
-  "length": 297,
+  "length": 299.5,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
   "cooling": "3 Fans",
@@ -25,11 +25,12 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
-    "displayport_2_1": 3,
+    "displayport_2_1": 0,
     "displayport_2_1a": 0,
     "displayport_1_4a": 0,
+    "displayport_2_1_b": 3,
     "dvi_d": 0,
     "vga": 0
   },
@@ -38,19 +39,17 @@
       "id": "0fa71134-e2a3-48cd-bea4-dfaadf75c0cb",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.1",
+      "version_label": "2.1b",
       "video_signal": "hdmi",
-      "transport": "native",
-      "graphics_route": "switchable"
+      "transport": "native"
     },
     {
       "id": "f8fd7a3a-802b-4540-ba67-e8a07c1889d1",
       "connector": "displayport",
       "count": 3,
-      "version_label": "2.1",
+      "version_label": "2.1b",
       "video_signal": "displayport",
-      "transport": "native",
-      "graphics_route": "switchable"
+      "transport": "native"
     }
   ],
   "metadata": {

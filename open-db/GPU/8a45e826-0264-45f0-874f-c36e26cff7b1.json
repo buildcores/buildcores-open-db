@@ -3,7 +3,7 @@
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 9060 XT 16 GB",
   "core_count": 2048,
-  "core_base_clock": 2220,
+  "core_base_clock": 1900,
   "core_boost_clock": 3320,
   "memory": 16,
   "memory_type": "GDDR6",
@@ -27,12 +27,31 @@
   "video_outputs": {
     "hdmi_2_1": 1,
     "hdmi_2_0": 0,
-    "displayport_2_1": 0,
-    "displayport_2_1a": 2,
+    "displayport_2_1": 2,
     "displayport_1_4a": 0,
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "6288eb92-57f8-4aee-865c-25872c0bb886",
+      "connector": "displayport",
+      "count": 2,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "decd7b5a-c6c9-4ee5-bb45-d1ae0a625601",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "XFX Radeon RX 9060 XT Mercury OC 16GB GDDR6 White Edition",
     "manufacturer": "XFX",

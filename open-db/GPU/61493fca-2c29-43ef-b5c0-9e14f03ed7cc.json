@@ -1,5 +1,6 @@
 {
   "opendb_id": "61493fca-2c29-43ef-b5c0-9e14f03ed7cc",
+  "weight": 2812,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 5080",
   "core_count": 10752,
@@ -13,18 +14,53 @@
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
   "color": ["BLACK", "GREY"],
-  "lighting": [],
+  "lighting": ["ARGB"],
   "length": 280,
   "case_expansion_slot_width": 2,
   "total_slot_width": 3,
-  "cooling": "Hybrid",
+  "cooling": "Water Cooled",
+  "radiator_size": 360,
+  "fan_size": 120,
+  "fan_quantity": 3,
   "power_connectors": {
-    "pcie_8_pin": 2
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "displayport_2_1_b": 3
   },
+  "display_outputs": [
+    {
+      "id": "16e66b07-0ada-44bc-9d72-d42d53626e9e",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "85dffc3c-4c3c-4b4d-9032-d018a91745f3",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 480,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
+    },
+    {
+      "id": "646f5cb9-d805-4a60-ae1a-dce48c5b5b22",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "MSI SUPRIM LIQUID OC GeForce RTX 5080 16 GB",
     "manufacturer": "MSI",

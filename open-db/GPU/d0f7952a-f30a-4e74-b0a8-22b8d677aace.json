@@ -5,7 +5,7 @@
   "chipset": "GeForce RTX 5060 Ti",
   "core_count": 4608,
   "core_base_clock": 2407,
-  "core_boost_clock": 2692,
+  "core_boost_clock": 2572,
   "memory": 8,
   "memory_type": "GDDR7",
   "effective_memory_clock": 1750,
@@ -15,7 +15,7 @@
   "frame_sync": "G-Sync",
   "color": ["BLACK"],
   "lighting": ["ARGB"],
-  "length": 297,
+  "length": 299,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
   "cooling": "3 Fans",
@@ -28,9 +28,10 @@
   "video_outputs": {
     "hdmi_2_1": 1,
     "hdmi_2_0": 0,
-    "displayport_2_1": 3,
+    "displayport_2_1": 0,
     "displayport_2_1a": 0,
     "displayport_1_4a": 0,
+    "displayport_2_1_b": 3,
     "dvi_d": 0,
     "vga": 0
   },
@@ -39,16 +40,27 @@
       "id": "716f0a1e-6f85-45bf-aa3c-ad22f0b90077",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.1",
+      "version_label": "2.1b",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "mode_claims": [
+        {
+          "id": "d780f4ca-0e22-462f-8b1e-960bb650b5d2",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 480,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
     },
     {
       "id": "05c951da-edbe-4de5-a290-1d37dd6273a4",
       "connector": "displayport",
       "count": 3,
-      "version_label": "2.1",
+      "version_label": "2.1b",
       "video_signal": "displayport",
       "transport": "native",
       "graphics_route": "switchable"

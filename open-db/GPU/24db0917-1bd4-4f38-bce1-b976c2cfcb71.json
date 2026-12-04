@@ -7,13 +7,15 @@
   "core_boost_clock": 2491,
   "memory": 8,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
+  "effective_memory_clock": 1750,
+  "memory_bus": 128,
   "tdp": 132,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x8",
+  "frame_sync": "FreeSync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 179,
+  "case_expansion_slot_width": 2,
   "total_slot_width": 2,
   "cooling": "1 Fan",
   "power_connectors": {
@@ -31,15 +33,38 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "0a663988-35c1-411d-8b4c-982d83662842",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.0",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "024a32f4-4276-494f-89b3-c2ea1977489d",
+      "connector": "displayport",
+      "count": 2,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "ASRock Challenger ITX Radeon RX 6600 8GB GDDR6 Black",
     "manufacturer": "ASRock",
     "part_numbers": [],
     "series": "Challenger",
     "variant": "ITX",
+    "releaseYear": 2021,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%206600%20Challenger%20ITX%208GB/"
+  },
   "identifiers": {
     "version": 1,
     "identifiers": [

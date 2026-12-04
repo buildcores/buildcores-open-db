@@ -11,9 +11,9 @@
   "effective_memory_clock": 2662,
   "memory_bus": 128,
   "tdp": 180,
-  "interface": "PCIe 5.0 x16",
+  "interface": "PCIe 5.0 x8",
   "frame_sync": "G-Sync",
-  "color": ["BLACK"],
+  "color": ["BLACK", "GREY"],
   "lighting": ["ARGB"],
   "length": 300,
   "case_expansion_slot_width": 2,
@@ -22,15 +22,16 @@
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 0,
-    "pcie_12VHPWR": 1,
-    "pcie_12V_2x6": 0
+    "pcie_12VHPWR": 0,
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
-    "displayport_2_1": 3,
+    "displayport_2_1": 0,
     "displayport_2_1a": 0,
     "displayport_1_4a": 0,
+    "displayport_2_1_b": 3,
     "dvi_d": 0,
     "vga": 0
   },
@@ -39,16 +40,28 @@
       "id": "ce5f90f8-fcc8-4415-a71f-55583c9f1767",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.1",
+      "version_label": "2.1b",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "339c2a93-c144-48e8-9890-a218a6f01ec9",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 480,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
     },
     {
       "id": "a32a40be-62f2-437a-a840-60554afa8fe2",
       "connector": "displayport",
       "count": 3,
-      "version_label": "2.1",
+      "version_label": "2.1b",
       "video_signal": "displayport",
       "transport": "native",
       "graphics_route": "switchable"
@@ -58,7 +71,8 @@
     "name": "MSI GAMING TRIO GeForce RTX 5060 Ti 16GB GDDR7 Black",
     "manufacturer": "MSI",
     "part_numbers": [],
-    "series": "GAMING TRIO",
+    "series": "GAMING",
+    "variant": "TRIO",
     "releaseYear": 2025,
     "manufacturer_color": "Black"
   },

@@ -11,13 +11,13 @@
   "memory_bus": 128,
   "tdp": 130,
   "interface": "PCIe 5.0 x8",
-  "frame_sync": "G-Sync",
-  "color": ["BLACK", "GOLD"],
+  "frame_sync": "G-Sync Compatible",
+  "color": ["BLACK", "GOLD", "GREY"],
   "lighting": ["None"],
   "length": 182.5,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
-  "cooling": "2 Fans",
+  "cooling": "3 Fans",
   "power_connectors": {
     "pcie_8_pin": 1
   },
@@ -33,7 +33,19 @@
       "version_label": "2.1b",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "9027e998-3dd3-4a46-afaf-0e225461865c",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 480,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
     },
     {
       "id": "b870b3de-df7f-40fe-80e8-f667ebd5f395",

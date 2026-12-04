@@ -3,22 +3,24 @@
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 7900 XT",
   "core_count": 5376,
-  "core_base_clock": 2000,
+  "core_base_clock": 1784,
   "core_boost_clock": 2535,
   "memory": 20,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
-  "tdp": 300,
-  "interface": "PCIe x16",
+  "effective_memory_clock": 2500,
+  "memory_bus": 320,
+  "tdp": 315,
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "FreeSync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["ARGB"],
   "length": 338,
-  "total_slot_width": 4,
+  "case_expansion_slot_width": 3,
+  "total_slot_width": 3.5,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
-    "pcie_8_pin": 0,
+    "pcie_8_pin": 2,
     "pcie_12VHPWR": 0,
     "pcie_12V_2x6": 0
   },
@@ -31,16 +33,52 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "4e04a7b1-a0de-47b4-a16a-bdf1aa36befb",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "e9fbda1c-f2c9-4920-bf24-a3c826b192b3",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 165,
+          "claim": "maximum_at_resolution",
+          "conditions": "PowerColor advertises DisplayPort 2.1 up to 8K 165Hz"
+        }
+      ]
+    },
+    {
+      "id": "7c4e024b-137f-4afd-90ac-a4a11af3f383",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
-    "name": "PowerColor Red Devil Radeon RX 7900 XT 20GB GDDR6 Black",
+    "name": "PowerColor Red Devil Radeon RX 7900 XT 20GB GDDR6 OC",
     "manufacturer": "PowerColor",
     "part_numbers": ["RX7900XT 20G-E", "OC", "RX7900XT20G-EOC"],
-    "series": "Radeon RX 7900 XT",
-    "variant": "PowerColor"
+    "series": "Red Devil",
+    "variant": "OC",
+    "releaseYear": 2022,
+    "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.powercolor.com/product-detail115.htm"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -51,6 +89,11 @@
         "type": "ean",
         "value": "4713436174646",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4713436174646",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -66,6 +109,11 @@
         "type": "mpn",
         "value": "RX7900XT20G-EOC",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "RX7900XT20G-EOC",
+        "region": "us"
       }
     ],
     "retailer_listings": [
@@ -189,6 +237,13 @@
         "verified": false
       },
       {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814131809",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
         "source": "overclockers",
         "channel": "uk",
         "source_product_id": "GX-1AM-PC",
@@ -208,6 +263,13 @@
         "source_product_id": "2864131",
         "pricing_enabled": true,
         "verified": false
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "2947447961",
+        "pricing_enabled": true,
+        "verified": true
       }
     ]
   }

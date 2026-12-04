@@ -9,7 +9,7 @@
   "memory": 16,
   "memory_type": "GDDR6X",
   "effective_memory_clock": 1313,
-  "memory_bus": 192,
+  "memory_bus": 256,
   "tdp": 285,
   "interface": "PCIe 4.0 x16",
   "frame_sync": "G-Sync",
@@ -17,7 +17,7 @@
   "lighting": ["None"],
   "length": 242,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 3,
+  "total_slot_width": 2.5,
   "cooling": "2 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -26,7 +26,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -38,10 +38,22 @@
     {
       "id": "0e94ea1d-e478-4154-908e-3abe3e93b942",
       "connector": "hdmi",
-      "version_label": "2.1",
+      "version_label": "2.1a",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "b40f4f08-5d0e-48b2-b40e-76b1f97d1fb6",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
     },
     {
       "id": "3ed36022-6557-4827-9a1d-3ceab260ba4e",

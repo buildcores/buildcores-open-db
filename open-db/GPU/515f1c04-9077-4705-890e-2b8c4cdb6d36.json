@@ -7,12 +7,14 @@
   "memory": 8,
   "memory_type": "GDDR5",
   "effective_memory_clock": 8100,
-  "memory_bus": 0,
+  "memory_bus": 256,
   "tdp": 185,
-  "interface": "PCIe x16",
+  "interface": "PCIe 3.0 x16",
+  "frame_sync": "FreeSync",
   "color": ["BLACK", "RED"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 270,
+  "case_expansion_slot_width": 2,
   "total_slot_width": 2,
   "cooling": "2 Fans",
   "power_connectors": {
@@ -30,14 +32,38 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "b61e26a3-b5cd-400c-9772-7d5041c3f703",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.0",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "77c9b43e-11b2-4fb4-a17a-702befb2f85b",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "XFX GTS Radeon RX 580 8GB GDDR5 Black / Red",
     "manufacturer": "XFX",
     "part_numbers": ["RX-580P8DBD6"],
     "series": "Radeon RX 580",
-    "variant": "XFX"
+    "variant": "XFX",
+    "releaseYear": 2017,
+    "manufacturer_color": "Black / Red"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.xfxforce.com/gpus/amd-radeon-tm-rx-580-gts-black-edition-8gb-3"
+  },
   "identifiers": {
     "version": 1,
     "identifiers": [

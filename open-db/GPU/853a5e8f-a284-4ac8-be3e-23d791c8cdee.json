@@ -24,7 +24,7 @@
   },
   "video_outputs": {
     "hdmi_2_2": 0,
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -38,10 +38,21 @@
       "id": "36daccc0-809c-4ffd-a17c-464b8eb5accd",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.1",
+      "version_label": "2.1b",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "mode_claims": [
+        {
+          "id": "6c50d581-1b4a-4b71-8fc0-483f3c0a54e3",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 480,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
     },
     {
       "id": "77515346-6b8b-4dac-a315-6cc26fc87016",
@@ -57,6 +68,7 @@
     "name": "Palit GeForce RTX 5060 Ti White OC 8GB",
     "manufacturer": "Palit",
     "part_numbers": ["NE7506TU19P1-GB2062M"],
+    "series": "Default",
     "variant": "OC",
     "releaseYear": 2025,
     "manufacturer_color": "White",

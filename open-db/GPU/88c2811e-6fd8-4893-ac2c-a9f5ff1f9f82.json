@@ -7,13 +7,15 @@
   "core_boost_clock": 2452,
   "memory": 16,
   "memory_type": "GDDR7",
+  "effective_memory_clock": 1750,
   "memory_bus": 256,
   "tdp": 300,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x16",
   "frame_sync": "G-Sync",
   "color": ["GOLD", "BLACK"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 288,
+  "case_expansion_slot_width": 2,
   "total_slot_width": 3,
   "cooling": "3 Fans",
   "power_connectors": {
@@ -27,6 +29,26 @@
     "displayport_2_1": null,
     "displayport_2_1_b": 3
   },
+  "display_outputs": [
+    {
+      "id": "6961fd39-f66f-4060-8e1c-6b4e4ad1cb74",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "514763de-f843-49c6-b0c8-4d4caebd663b",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "MSI INSPIRE 3X GeForce RTX 5070 Ti 16GB GDDR7 Gold / Black",
     "manufacturer": "MSI",
@@ -37,7 +59,9 @@
     "manufacturer_color": "Black / Gold",
     "last_manually_spec_verified_at": "2025-08-31T15:17:54.960Z"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5070-Ti-16G-INSPIRE-3X/Gallery"
+  },
   "identifiers": {
     "version": 1,
     "identifiers": [

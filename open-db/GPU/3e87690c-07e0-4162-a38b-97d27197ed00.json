@@ -5,7 +5,7 @@
   "chipset": "GeForce RTX 3060 12 GB",
   "core_count": 3584,
   "core_base_clock": 1320,
-  "core_boost_clock": 1777,
+  "core_boost_clock": 1837,
   "memory": 12,
   "memory_type": "GDDR6",
   "effective_memory_clock": 1875,
@@ -34,6 +34,38 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "d4580256-419b-4c84-85f5-75f70a3fe8ca",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "8ed31451-a97c-4322-8163-0a7d3e17f8e9",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "125b5dcf-60e2-4806-933b-9adf9c2138b2",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "conditions": "MSI explicitly specifies 4K at 120Hz"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI GAMING GeForce RTX 3060 12GB Black",
     "manufacturer": "MSI",
