@@ -13,7 +13,7 @@
   "interface": "PCIe 5.0 x8",
   "frame_sync": "G-Sync",
   "color": ["WHITE"],
-  "lighting": ["None"],
+  "lighting": ["RGB"],
   "length": 262.1,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
@@ -23,7 +23,7 @@
   },
   "video_outputs": {
     "hdmi_2_2": 0,
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -37,10 +37,9 @@
       "id": "63ac5670-15d6-46ae-9a2e-46907bdf9895",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.1",
+      "version_label": "2.1b",
       "video_signal": "hdmi",
-      "transport": "native",
-      "graphics_route": "switchable"
+      "transport": "native"
     },
     {
       "id": "074e833e-f61d-40c6-b424-f756004c5f43",
@@ -48,8 +47,7 @@
       "count": 3,
       "version_label": "2.1b",
       "video_signal": "displayport",
-      "transport": "native",
-      "graphics_route": "switchable"
+      "transport": "native"
     }
   ],
   "metadata": {
