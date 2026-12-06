@@ -1,5 +1,40 @@
 {
   "opendb_id": "1d95be1f-b3a7-47ba-891d-64d843b8e4ab",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD X870E",
@@ -115,7 +150,7 @@
       "version_label": "2.1",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "discrete",
+      "graphics_route": "integrated",
       "mode_claims": [
         {
           "id": "44f74c47-272f-4856-9f9a-c785455a55b6",
@@ -132,9 +167,9 @@
       "id": "26f65066-3834-4244-874a-e80254e89b2c",
       "connector": "usb_c",
       "count": 1,
-      "version_label": "USB4",
+      "version_label": "1.4",
       "video_signal": "displayport",
-      "transport": "dp_alt_mode",
+      "transport": "usb4",
       "graphics_route": "integrated",
       "mode_claims": [
         {
@@ -143,7 +178,7 @@
             "horizontalRes": 3840,
             "verticalRes": 2160
           },
-          "refresh_rate": 120,
+          "refresh_rate": 60,
           "claim": "maximum_at_resolution"
         }
       ]
@@ -152,7 +187,7 @@
   "metadata": {
     "name": "MSI X870E PRO-P WIFI DDR5 ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO X870E-P WIFI", "911-7E70-002"],
+    "part_numbers": ["911-7E70-002", "PRO X870E-P WIFI"],
     "series": "PRO",
     "variant": "X870E-P WIFI",
     "releaseYear": 2025,
@@ -162,7 +197,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/PRO-X870E-P-WIFI/"
   },
   "identifiers": {
-    "version": 1,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
@@ -175,6 +210,11 @@
         "region": "all"
       },
       {
+        "type": "ean",
+        "value": "4711377347600",
+        "region": "us"
+      },
+      {
         "type": "mpn",
         "value": "911-7E70-002",
         "region": "all"
@@ -183,6 +223,11 @@
         "type": "mpn",
         "value": "PRO X870E-P WIFI",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "PRO X870E-P WIFI",
+        "region": "us"
       },
       {
         "type": "upc",

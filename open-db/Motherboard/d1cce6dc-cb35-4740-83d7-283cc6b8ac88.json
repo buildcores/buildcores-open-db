@@ -1,62 +1,82 @@
 {
   "opendb_id": "d1cce6dc-cb35-4740-83d7-283cc6b8ac88",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "EATX",
   "chipset": "Intel Z690",
   "memory": {
-    "max": 192,
+    "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
   "color": ["BLACK", "GREY"],
-  "lighting": [],
+  "lighting": ["None"],
   "pcie_slots": [
     {
-      "gen": "4.0",
-      "quantity": 3,
-      "lanes": 16
+      "gen": "5.0",
+      "quantity": 2,
+      "lanes": 8
+    },
+    {
+      "gen": "3.0",
+      "quantity": 1,
+      "lanes": 4
     }
   ],
   "m2_slots": [
     {
-      "size": "2260-2280",
+      "size": "2260/2280/22110",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 4.0 x4/x2"
     },
     {
-      "size": "2280",
+      "size": "2260/2280/22110",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 4.0 x4/x2"
     },
     {
-      "size": "2260-2280",
+      "size": "2260/2280/22110",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 4.0 x4/x2"
     },
     {
-      "size": "2280",
+      "size": "2260/2280/22110",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2260-2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2260-2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "SATA and PCIe 4.0 x4/x2"
     }
   ],
   "storage_devices": {
@@ -68,6 +88,10 @@
     {
       "speed": "10 Gb/s",
       "controller": "Marvell AQtion AQC113C"
+    },
+    {
+      "speed": "2.5 Gb/s",
+      "controller": "Intel"
     }
   ],
   "usb_headers": {
@@ -77,14 +101,33 @@
     "usb_3_2_gen_2x2": 1,
     "usb_4": 0
   },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 3,
+    "pump": 4
+  },
+  "rgb_headers": {
+    "argb_5v": 2,
+    "rgb_12v": 2
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 2
+  },
   "power_connectors": {
-    "cpu_power": []
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "4-pin"]
   },
   "ecc_support": false,
   "raid_support": true,
   "back_connect_connectors": false,
   "bios_features": {
-    "flashback": false,
+    "flashback": true,
     "clear_cmos": false
   },
   "audio": {
@@ -92,18 +135,72 @@
     "channels": "7.1"
   },
   "back_panel_ports": [
-    "1 x 10 Gb/s (Marvell AQtion AQC113C)                                                    1 x 2.5 Gb/s (Intel)"
+    "2 x SMA antenna connectors (2T2R)",
+    "1 x DisplayPort In port",
+    "1 x HDMI port",
+    "2 x Thunderbolt™ 4 connectors (USB Type-C® port, with USB 3.2 Gen 2 support)",
+    "6 x USB 3.2 Gen 2 Type-A ports (red)",
+    "2 x RJ-45 ports",
+    "2 x audio jacks"
+  ],
+  "display_outputs": [
+    {
+      "id": "ffb0af11-cfcd-444a-bf94-5d0ae7eafbf3",
+      "connector": "usb_c",
+      "count": 2,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "thunderbolt",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "5de5af77-cf72-42bd-86b6-3fa2a20aaaaf",
+          "resolution": {
+            "horizontalRes": 5120,
+            "verticalRes": 2880
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Single display output, 24 bpp"
+        }
+      ]
+    },
+    {
+      "id": "cc1356b0-c7d2-4715-a855-e4e492e6adef",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "da465c8f-11d3-4363-8327-ff3f7434c6ae",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 30,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires compatible Intel CPU with integrated graphics"
+        }
+      ]
+    }
   ],
   "metadata": {
     "name": "Gigabyte Z690 AERO D LGA1700 DDR5 EATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["Z690 AERO D", "Z690"],
+    "part_numbers": ["Z690", "Z690 AERO D"],
     "series": "AERO",
-    "variant": "Z690 D"
+    "variant": "Z690 D",
+    "releaseYear": 2021,
+    "manufacturer_color": "White / Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.gigabyte.com/ph/Motherboard/Z690-AERO-D-rev-1x/sp"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -242,16 +339,16 @@
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813145376R",
+        "source_product_id": "N82E16813145376",
         "pricing_enabled": true,
-        "verified": false
+        "verified": true
       },
       {
         "source": "walmart",
         "channel": "us",
         "source_product_id": "892218845",
         "pricing_enabled": true,
-        "verified": false
+        "verified": true
       }
     ]
   }

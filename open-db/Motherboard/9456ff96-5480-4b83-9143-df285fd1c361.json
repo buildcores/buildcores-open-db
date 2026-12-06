@@ -1,5 +1,40 @@
 {
   "opendb_id": "9456ff96-5480-4b83-9143-df285fd1c361",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD B650",
@@ -85,7 +120,7 @@
   "metadata": {
     "name": "MSI MPG B650 CARBON WIFI ATX AM5",
     "manufacturer": "MSI",
-    "part_numbers": ["B650 CARBON WIFI", "B650CARWIFI", "B650CARBONWIFI"],
+    "part_numbers": ["B650 CARBON WIFI", "B650CARBONWIFI", "B650CARWIFI"],
     "series": "MPG",
     "variant": "B650 CARBON WIFI",
     "releaseYear": 2023,
@@ -93,7 +128,7 @@
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -113,11 +148,6 @@
       {
         "type": "mpn",
         "value": "B650CARWIFI",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "MPG B650 CARBON WIFI",
         "region": "all"
       },
       {

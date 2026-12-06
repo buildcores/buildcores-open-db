@@ -12,7 +12,7 @@
   "tdp": 220,
   "interface": "PCIe 5.0 x16",
   "frame_sync": "FreeSync",
-  "color": ["BLACK", "BLUE"],
+  "color": ["BLACK", "GREY"],
   "lighting": ["None"],
   "length": 327,
   "case_expansion_slot_width": 2,
@@ -38,6 +38,26 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "7fa57877-2e94-4acd-ae81-0e21d2201c0a",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "ae7074f9-d1d5-486c-b193-f91a1efdfd6b",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "PowerColor Hellhound Radeon RX 9070 GRE 12GB GDDR6 OC",
     "manufacturer": "PowerColor",
@@ -47,7 +67,9 @@
     "releaseYear": 2026,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.powercolor.com/product-detail281.htm"
+  },
   "identifiers": {
     "version": 1,
     "identifiers": [

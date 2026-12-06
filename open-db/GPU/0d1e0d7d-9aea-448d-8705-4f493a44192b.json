@@ -1,5 +1,6 @@
 {
   "opendb_id": "0d1e0d7d-9aea-448d-8705-4f493a44192b",
+  "weight": 1690,
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 9070 GRE",
   "core_count": 3072,
@@ -16,7 +17,7 @@
   "lighting": ["None"],
   "length": 301,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 2,
+  "total_slot_width": 3.5,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -38,6 +39,24 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "6c9fc6da-7137-4220-9721-fbddccf9c3c8",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native"
+    },
+    {
+      "id": "a82bc30a-a3e0-496a-b1c5-fc9e8f6b529b",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native"
+    }
+  ],
   "metadata": {
     "name": "XFX Swift Radeon RX 9070 GRE Black Triple Fan Gaming Edition 12GB GDDR6",
     "manufacturer": "XFX",
@@ -47,9 +66,11 @@
     "releaseYear": 2026,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.xfxforce.com/shop/xfx-swift-amd-radeon-rx-9070gre-triple-fan-gaming-edition"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -57,9 +78,19 @@
         "region": "all"
       },
       {
+        "type": "ean",
+        "value": "0840191503351",
+        "region": "us"
+      },
+      {
         "type": "mpn",
         "value": "RX-97GRE29B7",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "RX-97GRE29B7",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -70,6 +101,11 @@
         "type": "upc",
         "value": "840191503351",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "840191503351",
+        "region": "us"
       }
     ],
     "retailer_listings": [

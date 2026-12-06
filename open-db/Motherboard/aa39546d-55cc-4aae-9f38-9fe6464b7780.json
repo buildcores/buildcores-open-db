@@ -1,5 +1,26 @@
 {
   "opendb_id": "aa39546d-55cc-4aae-9f38-9fe6464b7780",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z890",
@@ -114,7 +135,7 @@
     "manufacturer_url": "https://pg.asrock.com/mb/Intel/Z890I%20Nova%20WiFi/index.asp#Specification"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -128,17 +149,7 @@
       },
       {
         "type": "mpn",
-        "value": "90-MXBPN0-A0UAYZ",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
         "value": "Z890I Nova WiFi",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "Z890I NOVA WIFI",
         "region": "all"
       },
       {

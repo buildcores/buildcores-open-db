@@ -1,5 +1,26 @@
 {
   "opendb_id": "7af1ab9f-5a86-4ecc-ab30-ae186234356a",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel H310",
@@ -59,7 +80,7 @@
   "metadata": {
     "name": "MSI H310 H310M PRO-VD LGA1151 DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["H310M PRO-VD", "7B33-002R"],
+    "part_numbers": ["7B33-002R", "H310M PRO-VD"],
     "series": "H310",
     "variant": ""
   },

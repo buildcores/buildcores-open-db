@@ -1,5 +1,26 @@
 {
   "opendb_id": "ad5bcee3-e75b-4d35-ba42-4343c93663a9",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
@@ -195,14 +216,8 @@
     "manufacturer_url": "https://www.asrock.com/MB/Intel/B760M-HDVP/index.asp"
   },
   "identifiers": {
-    "version": 2,
-    "identifiers": [
-      {
-        "type": "mpn",
-        "value": "B760M-HDVP",
-        "region": "all"
-      }
-    ],
+    "version": 3,
+    "identifiers": [],
     "retailer_listings": []
   }
 }

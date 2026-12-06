@@ -1,5 +1,26 @@
 {
   "opendb_id": "9e5d32f6-b8ce-42f1-aa4f-28bf1a9310f7",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z690",
@@ -75,7 +96,7 @@
   "metadata": {
     "name": "MSI Z690 MEG Z690I UNIFY LGA1700 DDR5 Mini ITX",
     "manufacturer": "MSI",
-    "part_numbers": ["MEG Z690I UNIFY", "Z690IUNIFY", "MEG Z690I Unify"],
+    "part_numbers": ["MEG Z690I UNIFY", "MEG Z690I Unify", "Z690IUNIFY"],
     "series": "MEG",
     "variant": "Z690I UNIFY",
     "manufacturer_color": "Black"

@@ -1,5 +1,40 @@
 {
   "opendb_id": "e23ab563-82c6-429e-9894-5ceb7d36116a",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "ATX",
   "chipset": "Intel Z390",
@@ -80,13 +115,13 @@
   "metadata": {
     "name": "Asus Z390 ROG MAXIMUS XI FORMULA LGA1151 DDR4 ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["ROG MAXIMUS XI FORMULA", "90MB0XU0-M0EAY0", "ROG Maximus XI Formula"],
+    "part_numbers": ["90MB0XU0-M0EAY0", "ROG MAXIMUS XI FORMULA", "ROG Maximus XI Formula"],
     "series": "Z390",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -96,11 +131,6 @@
       {
         "type": "mpn",
         "value": "90MB0XU0-M0EAY0",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "Maximus XI Formula",
         "region": "all"
       },
       {

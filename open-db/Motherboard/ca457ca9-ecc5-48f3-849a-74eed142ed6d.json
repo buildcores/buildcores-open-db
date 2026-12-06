@@ -1,5 +1,40 @@
 {
   "opendb_id": "ca457ca9-ecc5-48f3-849a-74eed142ed6d",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "ATX",
   "chipset": "Intel B760",
@@ -128,21 +163,11 @@
     "manufacturer_url": "https://www.asrock.com/mb/Intel/B760%20Pro%20RSD4%20WiFi%20White/index.asp#Specification"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
         "value": "4710483947070",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "B760 Pro RS",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "D4 WiFi White",
         "region": "all"
       }
     ],

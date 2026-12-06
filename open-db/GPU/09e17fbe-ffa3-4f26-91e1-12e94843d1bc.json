@@ -3,22 +3,24 @@
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 7900 XTX",
   "core_count": 6144,
-  "core_base_clock": 2300,
+  "core_base_clock": 1929,
   "core_boost_clock": 2500,
   "memory": 24,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
+  "effective_memory_clock": 2500,
+  "memory_bus": 384,
   "tdp": 355,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "FreeSync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 287,
-  "total_slot_width": 3,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.5,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
-    "pcie_8_pin": 0,
+    "pcie_8_pin": 2,
     "pcie_12VHPWR": 0,
     "pcie_12V_2x6": 0
   },
@@ -28,19 +30,91 @@
     "displayport_2_1": 2,
     "displayport_2_1a": 0,
     "displayport_1_4a": 0,
+    "usb_c": 1,
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "2973ecc2-fca5-43e5-904b-da030e064878",
+      "connector": "displayport",
+      "count": 2,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "dea374f1-6414-44e1-a2b0-eb2b3912cd61",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "hdr": "supported",
+          "conditions": "8K HDR 60Hz is the card's stated digital maximum"
+        }
+      ]
+    },
+    {
+      "id": "2bf759ce-a345-40b2-8877-b570ca2a0069",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "547a7715-4595-4147-92d9-d781259ad142",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "HDMI 2.1 VRR; card's stated digital maximum is 8K HDR 60Hz"
+        }
+      ]
+    },
+    {
+      "id": "45ab876a-af1a-42e0-88bd-eb82cb192942",
+      "connector": "usb_c",
+      "count": 1,
+      "video_signal": "displayport",
+      "transport": "dp_alt_mode",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "0a1ce555-4c3f-482d-ba76-712a24e71674",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "USB-C display output; card's stated digital maximum is 8K HDR 60Hz"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "ASRock Radeon RX 7900 XTX 24GB GDDR6 Black",
     "manufacturer": "ASRock",
     "part_numbers": ["Radeon RX 7900 XTX 24GB", "RADEON RX7900XTX 24G"],
     "series": "Default",
+    "releaseYear": 2022,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207900%20XTX%2024GB/"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "mpn",
@@ -53,6 +127,28 @@
         "region": "all"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "12837200",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814930084",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "3031082511",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
   }
 }

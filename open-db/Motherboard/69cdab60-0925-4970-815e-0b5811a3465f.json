@@ -1,5 +1,40 @@
 {
   "opendb_id": "69cdab60-0925-4970-815e-0b5811a3465f",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD X870",
@@ -162,7 +197,7 @@
     "manufacturer_url": "https://www.asrock.com/mb/AMD/X870%20Pro-A%20WiFi/index.asp"
   },
   "identifiers": {
-    "version": 2,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
@@ -182,11 +217,6 @@
       {
         "type": "mpn",
         "value": "X870 Pro-A WiFi",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "X870 PRO-A WIFI",
         "region": "us"
       }
     ],

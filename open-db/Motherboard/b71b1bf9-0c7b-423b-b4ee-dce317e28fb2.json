@@ -1,5 +1,40 @@
 {
   "opendb_id": "b71b1bf9-0c7b-423b-b4ee-dce317e28fb2",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD B550",
@@ -180,14 +215,8 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/B550M-PRO-VDH-WIFI-CEC/Specification"
   },
   "identifiers": {
-    "version": 1,
-    "identifiers": [
-      {
-        "type": "mpn",
-        "value": "B550M PRO-VDH WIFI (CEC)",
-        "region": "all"
-      }
-    ],
+    "version": 2,
+    "identifiers": [],
     "retailer_listings": []
   }
 }

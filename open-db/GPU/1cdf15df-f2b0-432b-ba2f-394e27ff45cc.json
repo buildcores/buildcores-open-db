@@ -7,13 +7,15 @@
   "core_boost_clock": 2450,
   "memory": 16,
   "memory_type": "GDDR7",
-  "effective_memory_clock": 28000,
+  "effective_memory_clock": 1750,
   "memory_bus": 256,
   "tdp": 300,
-  "interface": "PCIe x16",
+  "interface": "PCIe 5.0 x16",
+  "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["ARGB"],
   "length": 300,
+  "case_expansion_slot_width": 2,
   "total_slot_width": 3,
   "cooling": "3 Fans",
   "power_connectors": {
@@ -31,15 +33,38 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "bcad9908-9f2c-429b-ab7e-7f94478091a1",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "9568c4bd-5b6b-4e53-8d9f-3d66069cdfbf",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "PNY GeForce RTX 5070 Ti ARGB EPIC-X RGB 16GB GDDR7 Black",
     "manufacturer": "PNY",
     "part_numbers": ["VCG5070T16TFXXPB1"],
     "series": "EPIC-X RGB",
     "variant": "ARGB",
+    "releaseYear": 2025,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.pny.com/geforce-rtx-5070-ti-models"
+  },
   "identifiers": {
     "version": 1,
     "identifiers": [

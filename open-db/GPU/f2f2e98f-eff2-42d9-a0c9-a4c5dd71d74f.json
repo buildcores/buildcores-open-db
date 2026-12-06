@@ -13,7 +13,7 @@
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
   "color": ["BLACK", "GREY"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 332,
   "case_expansion_slot_width": 3,
   "total_slot_width": 4,
@@ -34,6 +34,26 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "696e0523-606d-4751-8477-28b6211e719b",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "cec07aa3-697e-423b-9d6a-85cc781dc366",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "Zotac GAMING AMP Extreme INFINITY GeForce RTX 5070 Ti 16GB GDDR7 Black",
     "manufacturer": "Zotac",

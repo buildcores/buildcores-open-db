@@ -1,5 +1,40 @@
 {
   "opendb_id": "8b51a1d1-d699-4713-90f1-214362624a04",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "ATX",
   "chipset": "Intel Z590",
@@ -90,19 +125,14 @@
   "metadata": {
     "name": "Gigabyte Z590 UD DDR4 ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["Z590 UD", "Z590"],
+    "part_numbers": ["Z590", "Z590 UD"],
     "series": "Z590",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
-      {
-        "type": "mpn",
-        "value": "MEG X570S ACE MAX",
-        "region": "all"
-      },
       {
         "type": "mpn",
         "value": "Z590",

@@ -1,5 +1,26 @@
 {
   "opendb_id": "20c70d9c-2bba-46de-b0eb-a895b236c0f2",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Micro ATX",
   "chipset": "Intel H470",
@@ -65,7 +86,7 @@
   "metadata": {
     "name": "Gigabyte H510M H V2 DDR4 Micro ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["H510M H V2", "H510M H"],
+    "part_numbers": ["H510M H", "H510M H V2"],
     "series": "H510M",
     "variant": ""
   },

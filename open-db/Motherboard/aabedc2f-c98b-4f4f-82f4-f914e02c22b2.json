@@ -1,5 +1,26 @@
 {
   "opendb_id": "aabedc2f-c98b-4f4f-82f4-f914e02c22b2",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Mini-ITX",
   "chipset": "AMD B850",
@@ -156,7 +177,7 @@
     "manufacturer_url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-i-gaming-wifi/spec/"
   },
   "identifiers": {
-    "version": 2,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
@@ -175,26 +196,6 @@
       },
       {
         "type": "mpn",
-        "value": "‎5Z8N",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "‎5Z8N",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1K30-M0EAY0",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1K30-MVAAY0",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
         "value": "ROG STRIX B850-I GAMING WIFI",
         "region": "all"
       },
@@ -202,11 +203,6 @@
         "type": "mpn",
         "value": "ROG STRIX B850-I GAMING WIFI",
         "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "STRIX B850-I GAMING WIFI",
-        "region": "all"
       },
       {
         "type": "upc",

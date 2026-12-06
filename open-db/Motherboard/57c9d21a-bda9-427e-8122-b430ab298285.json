@@ -1,5 +1,40 @@
 {
   "opendb_id": "57c9d21a-bda9-427e-8122-b430ab298285",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD B850",
@@ -153,7 +188,7 @@
   "metadata": {
     "name": "ASUS TUF GAMING B850-E WIFI AM5 DDR5 ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["TUF GAMING B850-E WIFI", "90MB1L20-M0EAY0"],
+    "part_numbers": ["90MB1L20-M0EAY0", "TUF GAMING B850-E WIFI"],
     "series": "TUF GAMING",
     "variant": "B850-E WIFI",
     "releaseYear": 2025,
@@ -163,7 +198,7 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-e-wifi/techspec/"
   },
   "identifiers": {
-    "version": 2,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
@@ -189,11 +224,6 @@
         "type": "mpn",
         "value": "90MB1L20-M0EAY0",
         "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1L20-MVAAY0",
-        "region": "all"
       },
       {
         "type": "mpn",

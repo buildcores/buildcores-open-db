@@ -1,5 +1,26 @@
 {
   "opendb_id": "687fd0f7-9f38-4f69-b87e-80f39385ae7d",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Mini-ITX",
   "chipset": "Intel H610",
@@ -81,7 +102,7 @@
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -96,11 +117,6 @@
       {
         "type": "mpn",
         "value": "X670 AORUS ELITE AX",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "X670E AORUS MASTER",
         "region": "all"
       },
       {

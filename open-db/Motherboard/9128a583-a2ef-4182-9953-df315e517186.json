@@ -1,5 +1,26 @@
 {
   "opendb_id": "9128a583-a2ef-4182-9953-df315e517186",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z590",
@@ -65,7 +86,7 @@
   "metadata": {
     "name": "MSI Z590 MEG Z590I UNIFY DDR4 Mini ITX",
     "manufacturer": "MSI",
-    "part_numbers": ["MEG Z590I UNIFY", "Z590IUNIFY", "7D05-001R"],
+    "part_numbers": ["7D05-001R", "MEG Z590I UNIFY", "Z590IUNIFY"],
     "series": "Z590",
     "variant": ""
   },

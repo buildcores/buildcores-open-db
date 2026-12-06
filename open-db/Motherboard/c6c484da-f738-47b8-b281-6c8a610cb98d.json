@@ -1,5 +1,40 @@
 {
   "opendb_id": "c6c484da-f738-47b8-b281-6c8a610cb98d",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "ATX",
   "chipset": "Intel Z690",
@@ -115,7 +150,7 @@
     "manufacturer_url": "https://www.gigabyte.com/Motherboard/Z690-UD-DDR4-V2-rev-10/sp"
   },
   "identifiers": {
-    "version": 2,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
@@ -131,11 +166,6 @@
         "type": "mpn",
         "value": "Z690-UD-DDR4-V2-rev-10",
         "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "ZXKLXYY666",
-        "region": "us"
       }
     ],
     "retailer_listings": [

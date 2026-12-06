@@ -1,5 +1,26 @@
 {
   "opendb_id": "263c8987-9752-4064-b4a2-8ddfe547ef96",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Mini-ITX",
   "chipset": "AMD B450",
@@ -68,16 +89,11 @@
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
         "value": "0889523014639",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "B450 I AORUS PRO WIF",
         "region": "all"
       },
       {

@@ -1,5 +1,26 @@
 {
   "opendb_id": "734d4deb-9e2d-49f9-bb03-fc20ebcff656",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel H610",
@@ -93,7 +114,7 @@
   "metadata": {
     "name": "MSI H610 PRO H610M-G WIFI LGA1700 DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO H610M-G WIFI DDR4", "H610M-G DDR4", "PROH610MGD4WIFI"],
+    "part_numbers": ["H610M-G DDR4", "PRO H610M-G WIFI DDR4", "PROH610MGD4WIFI"],
     "series": "H610",
     "variant": "M-G WIFI DDR4",
     "last_manually_spec_verified_at": "2026-02-25T21:06:17.263Z"

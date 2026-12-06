@@ -1,5 +1,26 @@
 {
   "opendb_id": "8dd2bc90-5200-45d5-af7a-4b814d9051c4",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B660",
@@ -80,7 +101,7 @@
   "metadata": {
     "name": "MSI B660 PRO B660M-G LGA1700 DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO B660M-G DDR4", "7D45-001R", "911-7D45-002", "7D45-002R"],
+    "part_numbers": ["7D45-001R", "7D45-002R", "911-7D45-002", "PRO B660M-G DDR4"],
     "series": "B660",
     "variant": ""
   },

@@ -1,5 +1,26 @@
 {
   "opendb_id": "8f9f5f05-f160-47fa-b7a5-f89de49d60e0",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z390",
@@ -75,13 +96,13 @@
   "metadata": {
     "name": "Gigabyte Z390 I AORUS PRO WIFI LGA1151 DDR4 Mini ITX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["Z390 I AORUS PRO WIFI", "GA-Z390-I-AORUS-PRO-WIFI"],
+    "part_numbers": ["GA-Z390-I-AORUS-PRO-WIFI", "Z390 I AORUS PRO WIFI"],
     "series": "Z390",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -91,11 +112,6 @@
       {
         "type": "mpn",
         "value": "GA-Z390-I-AORUS-PRO-WIFI",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "Z390 I AORUS PRO WIF",
         "region": "all"
       },
       {

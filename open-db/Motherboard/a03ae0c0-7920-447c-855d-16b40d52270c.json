@@ -1,5 +1,40 @@
 {
   "opendb_id": "a03ae0c0-7920-447c-855d-16b40d52270c",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD B650",
@@ -110,7 +145,7 @@
   "metadata": {
     "name": "MSI B650 PRO-S WIFI AM5 DDR5 ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO B650-S WIFI", "7E26-003R", "B650SWIFI", "PRO B650-S WiFi"],
+    "part_numbers": ["7E26-003R", "B650SWIFI", "PRO B650-S WIFI", "PRO B650-S WiFi"],
     "series": "PRO",
     "variant": "B650-S WIFI",
     "releaseYear": 2023,
@@ -121,7 +156,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/PRO-B650-S-WIFI/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -320,7 +355,7 @@
       {
         "source": "msi",
         "channel": "us",
-        "source_product_id": "1986",
+        "source_product_id": "2729",
         "pricing_enabled": true,
         "verified": true
       },

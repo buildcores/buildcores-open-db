@@ -1,5 +1,26 @@
 {
   "opendb_id": "70b91749-bf8a-4d01-8b88-3a9c24b2cb53",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B850",
@@ -119,16 +140,11 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/expedition/ex-b850m-v7/"
   },
   "identifiers": {
-    "version": 2,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
         "value": "4711636207645",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1N5M-M0EAY0",
         "region": "us"
       },
       {

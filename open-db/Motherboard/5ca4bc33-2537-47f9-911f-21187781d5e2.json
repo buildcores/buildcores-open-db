@@ -1,5 +1,40 @@
 {
   "opendb_id": "5ca4bc33-2537-47f9-911f-21187781d5e2",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "ATX",
   "chipset": "Intel B860",
@@ -114,7 +149,7 @@
   "metadata": {
     "name": "MSI PRO B860-P LGA1851 DDR5 ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO B860-P", "7E41-002R", "911-7E41-13S"],
+    "part_numbers": ["7E41-002R", "911-7E41-13S", "PRO B860-P"],
     "series": "PRO",
     "variant": "B860-P",
     "releaseYear": 2025,
@@ -125,7 +160,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/PRO-B860-P/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -145,11 +180,6 @@
       {
         "type": "mpn",
         "value": "PRO B860-P",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "PRO B860-P WIFI",
         "region": "all"
       }
     ],

@@ -1,5 +1,26 @@
 {
   "opendb_id": "cd4680b3-79c1-48a7-9f1b-f9dff92f648c",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Mini-ITX",
   "chipset": "Intel B660",
@@ -65,7 +86,7 @@
   "metadata": {
     "name": "ASRock B660 M-ITX/ac DDR4 Mini ITX",
     "manufacturer": "ASRock",
-    "part_numbers": ["B660M-ITX", "ac", "90-MXBHG0-A0UAYZ"],
+    "part_numbers": ["90-MXBHG0-A0UAYZ", "B660M-ITX", "ac"],
     "series": "B660",
     "variant": ""
   },

@@ -1,5 +1,40 @@
 {
   "opendb_id": "a4c7a723-5cba-4a50-9909-762fbf56f30b",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "ATX",
   "chipset": "AMD X570",
@@ -93,14 +128,14 @@
   "metadata": {
     "name": "MSI X570S MPG EDGE MAX WiFi AMD AM4 ATX Motherboard",
     "manufacturer": "MSI",
-    "part_numbers": ["911-7D53-004", "7D53-001"],
+    "part_numbers": ["7D53-001", "911-7D53-004"],
     "series": "MPG",
     "variant": "X570S EDGE MAX WiFi",
     "releaseYear": 2022
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -115,11 +150,6 @@
       {
         "type": "mpn",
         "value": "911-7D53-004",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "MPG X570S EDGE MAX W",
         "region": "all"
       },
       {

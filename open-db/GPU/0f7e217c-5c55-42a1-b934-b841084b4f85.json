@@ -5,7 +5,7 @@
   "chipset": "GeForce RTX 4070 Ti",
   "core_count": 7680,
   "core_base_clock": 2310,
-  "core_boost_clock": 2745,
+  "core_boost_clock": 2790,
   "memory": 12,
   "memory_type": "GDDR6X",
   "effective_memory_clock": 1313,
@@ -14,10 +14,10 @@
   "interface": "PCIe 4.0 x16",
   "frame_sync": "G-Sync",
   "color": ["GREY", "BLACK"],
-  "lighting": ["None"],
+  "lighting": ["ARGB"],
   "length": 338,
   "case_expansion_slot_width": 3,
-  "total_slot_width": 3,
+  "total_slot_width": 3.5,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -26,7 +26,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -39,7 +39,7 @@
       "id": "fda76192-f9ba-4f8a-b2dd-5c101966ce97",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.1",
+      "version_label": "2.1a",
       "video_signal": "hdmi",
       "transport": "native",
       "graphics_route": "switchable"
@@ -48,18 +48,18 @@
       "id": "93965feb-a8f2-4e86-8e14-f88b2e0cbc0f",
       "connector": "displayport",
       "count": 3,
-      "version_label": "1.4",
+      "version_label": "1.4a",
       "video_signal": "displayport",
       "transport": "native",
       "graphics_route": "switchable"
     }
   ],
   "metadata": {
-    "name": "GeForce RTX 4070 Ti SUPRIM 12G",
+    "name": "MSI GeForce RTX 4070 Ti SUPRIM X 12G",
     "manufacturer": "MSI",
     "part_numbers": ["GeForce RTX 4070 Ti SUPRIM X 12G", "G407TSX12"],
     "series": "SUPRIM",
-    "variant": null,
+    "variant": "X",
     "releaseYear": 2023,
     "manufacturer_color": "Black / Silver"
   },
@@ -67,12 +67,17 @@
     "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4070-Ti-SUPRIM-12G/Gallery"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
         "value": "0824142306468",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0824142306468",
+        "region": "us"
       },
       {
         "type": "ean",
@@ -86,8 +91,18 @@
       },
       {
         "type": "mpn",
+        "value": "G407TSX12",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
         "value": "GeForce RTX 4070 Ti SUPRIM X 12G",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "GeForce RTX 4070 Ti SUPRIM X 12G",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -98,6 +113,11 @@
         "type": "upc",
         "value": "824142306468",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142306468",
+        "region": "us"
       }
     ],
     "retailer_listings": [
@@ -239,7 +259,7 @@
         "channel": "us",
         "source_product_id": "1652801508",
         "pricing_enabled": true,
-        "verified": false
+        "verified": true
       }
     ]
   }

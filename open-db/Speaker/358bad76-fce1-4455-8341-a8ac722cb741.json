@@ -1,12 +1,58 @@
 {
   "opendb_id": "358bad76-fce1-4455-8341-a8ac722cb741",
-  "lighting": [],
+  "speaker_product_kind": "Tabletop/Bookshelf",
+  "amplification": "Amplification Included",
+  "included_components": [
+    {
+      "id": "4fe2ccfe-9a73-42d6-80a4-ac43e5742cea",
+      "role": "Satellite",
+      "component_label": "Speaker",
+      "quantity": 2,
+      "weight_g": 340,
+      "dimensions_mm": {
+        "width": 122,
+        "height": 115,
+        "depth": 116
+      }
+    },
+    {
+      "id": "830c6e0a-52d3-4fa7-98b9-2056dfe3cd48",
+      "role": "Subwoofer",
+      "component_label": "Subowoofer",
+      "quantity": 1,
+      "weight_g": 1050,
+      "dimensions_mm": {
+        "width": 195,
+        "height": 202,
+        "depth": 150
+      }
+    }
+  ],
+  "included_audio_unit_count": 3,
+  "channel_configuration_claims": [
+    {
+      "id": "7281393b-0d28-49a4-b2b6-13c8780eb22f",
+      "channel_label": "2.1",
+      "basis": "Discrete"
+    }
+  ],
+  "operating_power_sources": [
+    {
+      "id": "71686226-d218-480d-8ae9-6acd59a7f492",
+      "source": "AC Mains/Adapter",
+      "powered_component": "Subwoofer"
+    }
+  ],
+  "lighting": ["None"],
   "metadata": {
     "name": "Creative Labs Pebble Plus 2.1 Channel 8W Desktop Speakers",
-    "manufacturer": "CREATIVE",
-    "part_numbers": ["MF0480", "51MF0480AA000"]
+    "manufacturer": "Creative Labs",
+    "part_numbers": ["MF0480", "51MF0480AA000"],
+    "series": "Pebble Plus"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://en.creative.com/p/speakers/creative-pebble-plus"
+  },
   "identifiers": {
     "version": 1,
     "identifiers": [

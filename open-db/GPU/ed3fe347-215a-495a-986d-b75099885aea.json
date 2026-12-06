@@ -3,17 +3,17 @@
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 7600",
   "core_count": 2048,
-  "core_base_clock": 2300,
-  "core_boost_clock": 2715,
+  "core_base_clock": 1772,
+  "core_boost_clock": 2695,
   "memory": 8,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 2715,
+  "effective_memory_clock": 2250,
   "memory_bus": 128,
   "tdp": 165,
   "interface": "PCIe 4.0 x8",
-  "frame_sync": "None",
-  "color": [],
-  "lighting": [],
+  "frame_sync": "FreeSync",
+  "color": ["BLACK"],
+  "lighting": ["None"],
   "length": 245,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2.5,
@@ -33,23 +33,50 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "c64ceaf9-83f3-49b5-a070-369c8fd05273",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "1b0cf538-5504-47f6-b12d-921a5c3561bd",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "ASUS Dual Radeon RX 7600 V2 OC Edition 8GB GDDR6 Graphics Card",
     "manufacturer": "ASUS",
     "part_numbers": ["DUAL-RX7600-O8G", "90YV0IH2-M0AA00"],
     "series": "Dual",
-    "variant": "OC",
+    "variant": "OC V2",
     "releaseYear": 2024,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.asus.com/motherboards-components/graphics-cards/dual/dual-rx7600-o8g-v2/techspec/"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
         "value": "0197105020450",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0197105020450",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -62,9 +89,19 @@
         "region": "all"
       },
       {
+        "type": "mpn",
+        "value": "DUAL-RX7600-O8G",
+        "region": "us"
+      },
+      {
         "type": "upc",
         "value": "197105020450",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "197105020450",
+        "region": "us"
       }
     ],
     "retailer_listings": [
@@ -211,9 +248,9 @@
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "1383878356",
+        "source_product_id": "2874358990",
         "pricing_enabled": true,
-        "verified": false
+        "verified": true
       }
     ]
   }

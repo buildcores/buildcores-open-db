@@ -11,13 +11,13 @@
   "memory_bus": 128,
   "tdp": 130,
   "interface": "PCIe 5.0 x8",
-  "frame_sync": "G-Sync",
-  "color": ["BLACK"],
+  "frame_sync": "G-Sync Compatible",
+  "color": ["BLACK", "GOLD", "GREY"],
   "lighting": ["None"],
   "length": 182.5,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
-  "cooling": "2 Fans",
+  "cooling": "3 Fans",
   "power_connectors": {
     "pcie_8_pin": 1
   },
@@ -25,6 +25,38 @@
     "hdmi_2_1b": 1,
     "displayport_2_1_b": 2
   },
+  "display_outputs": [
+    {
+      "id": "4e75877f-d496-48e1-80ae-45c13791036c",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "9027e998-3dd3-4a46-afaf-0e225461865c",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 480,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
+    },
+    {
+      "id": "b870b3de-df7f-40fe-80e8-f667ebd5f395",
+      "connector": "displayport",
+      "count": 2,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "ZOTAC GAMING GeForce RTX 5050 Low Profile",
     "manufacturer": "Zotac",

@@ -1,5 +1,26 @@
 {
   "opendb_id": "6b8bccc3-4dcc-4c04-9996-d8253468fd9e",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel H310",
@@ -65,7 +86,7 @@
   "metadata": {
     "name": "Asus H310 PRIME H310I-PLUS/CSM LGA1151 DDR4 Mini ITX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME H310I-PLUS", "CSM"],
+    "part_numbers": ["CSM", "PRIME H310I-PLUS"],
     "series": "H310",
     "variant": ""
   },

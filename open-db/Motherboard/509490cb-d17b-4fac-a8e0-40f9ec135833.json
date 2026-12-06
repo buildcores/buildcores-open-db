@@ -1,5 +1,26 @@
 {
   "opendb_id": "509490cb-d17b-4fac-a8e0-40f9ec135833",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z790",
@@ -75,7 +96,7 @@
   "metadata": {
     "name": "ASRock Z790 PG-ITX/TB4 LGA1700 DDR5 Mini ITX",
     "manufacturer": "ASRock",
-    "part_numbers": ["Z790 PG-ITX", "TB4", "90-MXBKC0-A0UAYZ", "Z790 PG-ITX/TB4"],
+    "part_numbers": ["90-MXBKC0-A0UAYZ", "TB4", "Z790 PG-ITX", "Z790 PG-ITX/TB4"],
     "series": "Z790",
     "variant": ""
   },

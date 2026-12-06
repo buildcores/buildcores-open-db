@@ -1,5 +1,26 @@
 {
   "opendb_id": "e1b56571-d8ca-4ea5-ae4e-f7b59d8a7d5a",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD A520",
@@ -151,7 +172,7 @@
   "metadata": {
     "name": "Gigabyte A520M S2H (Rev. 1.x)",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["A520M-S2H-rev-1x", "A520M S2H", "GAA52MS2H-00-G"],
+    "part_numbers": ["A520M S2H", "A520M-S2H-rev-1x", "GAA52MS2H-00-G"],
     "series": "Ultra Durable",
     "variant": "A520M S2H (Rev. 1.x)",
     "releaseYear": 2023,

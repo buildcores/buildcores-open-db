@@ -1,5 +1,26 @@
 {
   "opendb_id": "9319711a-90a2-41e7-beae-f08de94cb692",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel H110",
@@ -59,7 +80,7 @@
   "metadata": {
     "name": "Asus H110 M-A/DP DDR4 Micro ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["H110M-A", "DP"],
+    "part_numbers": ["DP", "H110M-A"],
     "series": "H110",
     "variant": ""
   },

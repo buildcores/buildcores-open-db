@@ -1,5 +1,40 @@
 {
   "opendb_id": "ce5f2d4e-1933-48db-bc8e-a267660b3731",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD B550",
@@ -158,7 +193,7 @@
   "metadata": {
     "name": "MSI PRO B550M-P",
     "manufacturer": "MSI",
-    "part_numbers": ["MPG B550I GAMING EDGE WIFI", "7C92-002R"],
+    "part_numbers": ["7C92-002R", "MPG B550I GAMING EDGE WIFI"],
     "series": "PRO",
     "variant": "B550M-P",
     "releaseYear": 2026,
@@ -168,7 +203,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/PRO-B550M-P"
   },
   "identifiers": {
-    "version": 3,
+    "version": 4,
     "identifiers": [
       {
         "type": "ean",
@@ -177,8 +212,13 @@
       },
       {
         "type": "mpn",
-        "value": "PRO B550M-P",
-        "region": "us"
+        "value": "7C92-002R",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MPG B550I GAMING EDGE WIFI",
+        "region": "all"
       },
       {
         "type": "upc",

@@ -1,5 +1,26 @@
 {
   "opendb_id": "40e2c4cb-542c-418d-8430-424063ec340c",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B650",
@@ -70,7 +91,7 @@
   "metadata": {
     "name": "MAXSUN B650M Challenger WIFI ICE AM5 DDR5 Micro ATX",
     "manufacturer": "MAXSUN",
-    "part_numbers": ["MS-CH-B650M-WIFI-ICE", "Challenger B650M WIFI ICE"],
+    "part_numbers": ["Challenger B650M WIFI ICE", "MS-CH-B650M-WIFI-ICE"],
     "series": "B650M",
     "variant": ""
   },

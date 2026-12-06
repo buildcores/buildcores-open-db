@@ -1,5 +1,26 @@
 {
   "opendb_id": "ccaa7c48-0b6f-4951-a805-6e7bf06cb48d",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Micro ATX",
   "chipset": "Intel H510",
@@ -75,7 +96,7 @@
   "metadata": {
     "name": "MSI H510 M-A PRO LGA1200 DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["H510M-A PRO", "7D22-009R"],
+    "part_numbers": ["7D22-009R", "H510M-A PRO"],
     "series": "H510",
     "variant": ""
   },

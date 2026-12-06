@@ -1,5 +1,26 @@
 {
   "opendb_id": "3c33a05f-b171-44fb-9359-9f2a043f5105",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "ATX",
   "chipset": "Intel Z690",
@@ -110,23 +131,18 @@
   "metadata": {
     "name": "Asus ROG MAXIMUS APEX Z690 DDR5 ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["ROG MAXIMUS Z690 APEX", "MAXIMUS Z690 APEX"],
+    "part_numbers": ["MAXIMUS Z690 APEX", "ROG MAXIMUS Z690 APEX"],
     "series": "ROG",
     "variant": "MAXIMUS Z690 APEX",
     "manufacturer_color": "Black"
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
         "value": "0195553468503",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB18I0-M0AAY0",
         "region": "all"
       },
       {

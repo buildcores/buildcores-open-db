@@ -13,7 +13,7 @@
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["RGB"],
   "length": 332,
   "case_expansion_slot_width": 2,
   "total_slot_width": 3,
@@ -32,6 +32,26 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "e506fa7d-13c3-4e48-8d92-5aacf9081233",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "123fed76-00f5-4af8-93c3-7254423aa6cb",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "Palit GeForce RTX 5070 GamingPro-S",
     "manufacturer": "Palit",

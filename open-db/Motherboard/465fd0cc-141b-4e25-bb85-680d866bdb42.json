@@ -1,5 +1,26 @@
 {
   "opendb_id": "465fd0cc-141b-4e25-bb85-680d866bdb42",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Micro ATX",
   "chipset": "Intel H410",
@@ -59,7 +80,7 @@
   "metadata": {
     "name": "ASRock H410 M-HVS LGA1200 DDR4 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["H410M-HVS", "90-MXBDC0-A0UAYZ"],
+    "part_numbers": ["90-MXBDC0-A0UAYZ", "H410M-HVS"],
     "series": "H410",
     "variant": ""
   },

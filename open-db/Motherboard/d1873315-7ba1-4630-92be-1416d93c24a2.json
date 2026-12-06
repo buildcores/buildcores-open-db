@@ -1,5 +1,26 @@
 {
   "opendb_id": "d1873315-7ba1-4630-92be-1416d93c24a2",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel H370",
@@ -75,24 +96,8 @@
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
-    "identifiers": [
-      {
-        "type": "mpn",
-        "value": "90-MXB6R0-A0UAYZ",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "ac",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "H370M-ITX",
-        "region": "all"
-      }
-    ],
+    "version": 2,
+    "identifiers": [],
     "retailer_listings": []
   }
 }

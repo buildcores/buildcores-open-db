@@ -3,18 +3,20 @@
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 7900 XT",
   "core_count": 5376,
-  "core_base_clock": 2000,
+  "core_base_clock": 1387,
   "core_boost_clock": 2400,
   "memory": 20,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
-  "tdp": 300,
-  "interface": "PCIe x16",
+  "effective_memory_clock": 2500,
+  "memory_bus": 320,
+  "tdp": 315,
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "FreeSync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 276,
-  "total_slot_width": 3,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.5,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -27,20 +29,64 @@
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
-    "displayport_1_4a": 2,
+    "usb_c": 1,
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "166429ea-7dc8-4b40-ba7c-868ae153c385",
+      "connector": "displayport",
+      "count": 2,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "9a4f2e7b-7d72-4d1f-b04c-a36d0e3ebb30",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "e59a63ea-4f88-4097-8049-85721752b55b",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Manufacturer specifies 8K HDR 60Hz"
+        }
+      ]
+    },
+    {
+      "id": "e959dc8e-2834-460c-8abf-b5588033487d",
+      "connector": "usb_c",
+      "count": 1,
+      "video_signal": "displayport",
+      "transport": "dp_alt_mode",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "ASRock Radeon RX 7900 XT Black 20GB GDDR6 Black",
     "manufacturer": "ASRock",
     "part_numbers": ["Radeon RX 7900 XT 20GB", "RADEON RX7900XT 20G", "90-GA43ZZ-00UANF"],
     "series": "Default",
+    "releaseYear": 2022,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207900%20XT%2020GB/"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "mpn",
@@ -58,6 +104,14 @@
         "region": "all"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814930085",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
   }
 }

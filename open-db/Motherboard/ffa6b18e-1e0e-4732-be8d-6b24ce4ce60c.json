@@ -1,5 +1,40 @@
 {
   "opendb_id": "ffa6b18e-1e0e-4732-be8d-6b24ce4ce60c",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "ATX",
   "chipset": "Intel Z790",
@@ -166,7 +201,7 @@
   "metadata": {
     "name": "MSI PRO Z790-P WIFI DDR5 ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO Z790-P WIFI", "7E06-001R", "911-7E06-010"],
+    "part_numbers": ["7E06-001R", "911-7E06-010", "PRO Z790-P WIFI"],
     "series": "PRO",
     "variant": "Z790-P WIFI",
     "releaseYear": 2023,
@@ -177,7 +212,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/PRO-Z790-P-WIFI/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -202,11 +237,6 @@
       {
         "type": "mpn",
         "value": "PRO Z790-P WIFI",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "PROZ790PWIFI",
         "region": "all"
       },
       {

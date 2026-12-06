@@ -1,5 +1,26 @@
 {
   "opendb_id": "3a929303-ad34-47ee-b6c3-11e72c664203",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD B550",
@@ -129,7 +150,7 @@
   "metadata": {
     "name": "MSI B550M-A PRO",
     "manufacturer": "MSI",
-    "part_numbers": ["B550M-A PRO", "911-7C96-006", "B550MAPRO"],
+    "part_numbers": ["911-7C96-006", "B550M-A PRO", "B550MAPRO"],
     "series": "PRO",
     "variant": "B550M-A PRO",
     "releaseYear": 2020,

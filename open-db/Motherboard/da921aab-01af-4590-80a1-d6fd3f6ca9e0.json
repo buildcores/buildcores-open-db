@@ -1,5 +1,40 @@
 {
   "opendb_id": "da921aab-01af-4590-80a1-d6fd3f6ca9e0",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
@@ -126,14 +161,8 @@
     "manufacturer_url": "https://www.asrock.com/MB/Intel/B760M-C%20R2.0/index.us.asp"
   },
   "identifiers": {
-    "version": 2,
-    "identifiers": [
-      {
-        "type": "mpn",
-        "value": "B760M-C R2.0",
-        "region": "all"
-      }
-    ],
+    "version": 3,
+    "identifiers": [],
     "retailer_listings": []
   }
 }

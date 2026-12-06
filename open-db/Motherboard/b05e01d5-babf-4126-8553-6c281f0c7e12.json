@@ -1,5 +1,40 @@
 {
   "opendb_id": "b05e01d5-babf-4126-8553-6c281f0c7e12",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "ATX",
   "chipset": "Intel Z390",
@@ -81,8 +116,8 @@
     "name": "Asus Z390-PLUS TUF GAMING (WI-FI) DDR4 ATX",
     "manufacturer": "ASUS",
     "part_numbers": [
-      "TUF Z390-PLUS GAMING (WI-FI)",
       "90MB0Z90-M0EAY0",
+      "TUF Z390-PLUS GAMING (WI-FI)",
       "TUF Z390-Plus Gaming (Wi-Fi)"
     ],
     "series": "Z390-PLUS",
@@ -90,7 +125,7 @@
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -100,11 +135,6 @@
       {
         "type": "mpn",
         "value": "90MB0Z90-M0EAY0",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "TUF Z390-Plus Gam Wi",
         "region": "all"
       },
       {

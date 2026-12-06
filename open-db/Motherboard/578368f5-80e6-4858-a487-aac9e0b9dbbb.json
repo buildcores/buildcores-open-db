@@ -1,5 +1,26 @@
 {
   "opendb_id": "578368f5-80e6-4858-a487-aac9e0b9dbbb",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "EATX",
   "chipset": "AMD X570",
@@ -94,7 +115,7 @@
   "metadata": {
     "name": "EVGA X570 Dark",
     "manufacturer": "EVGA",
-    "part_numbers": ["9B13-188-204", "121-VR-A579-KR"],
+    "part_numbers": ["121-VR-A579-KR", "9B13-188-204"],
     "series": "Dark",
     "variant": null,
     "releaseYear": 2022

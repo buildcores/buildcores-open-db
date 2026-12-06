@@ -1,5 +1,26 @@
 {
   "opendb_id": "22ffa3a5-f009-4fa5-b72b-8a57a85d08a9",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel B250",
@@ -70,7 +91,7 @@
   "metadata": {
     "name": "Asus B250 PRIME B250M-K LGA1151 DDR4 Micro ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME B250M-K", "90MB0T10-M0EAY0"],
+    "part_numbers": ["90MB0T10-M0EAY0", "PRIME B250M-K"],
     "series": "B250",
     "variant": ""
   },

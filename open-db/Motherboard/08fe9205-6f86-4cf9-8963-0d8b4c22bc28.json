@@ -1,5 +1,40 @@
 {
   "opendb_id": "08fe9205-6f86-4cf9-8963-0d8b4c22bc28",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "EATX",
   "chipset": "AMD X870E",
@@ -138,10 +173,33 @@
     "USB 10Gbps (Type-A)",
     "Optical S/PDIF-Out"
   ],
+  "display_outputs": [
+    {
+      "id": "10051149-67f2-4ea9-888a-bc44fba8b103",
+      "connector": "usb_c",
+      "count": 2,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "usb4",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "f4f047d3-fe94-4af2-9d9b-2341f5440b67",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires processor with integrated graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI MEG X870E GODLIKE X EDITION",
     "manufacturer": "MSI",
-    "part_numbers": ["MEG X870E GODLIKE X Edition", "MEG X870E GODLIKE X"],
+    "part_numbers": ["MEG X870E GODLIKE X", "MEG X870E GODLIKE X Edition"],
     "series": "MEG",
     "variant": "X870E GODLIKE X EDITION",
     "releaseYear": 2025,
@@ -152,7 +210,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/MEG-X870E-GODLIKE-X-EDITION/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -160,9 +218,19 @@
         "region": "all"
       },
       {
+        "type": "ean",
+        "value": "0824142447239",
+        "region": "us"
+      },
+      {
         "type": "mpn",
         "value": "MEG X870E GODLIKE X",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MEG X870E GODLIKE X",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -173,6 +241,11 @@
         "type": "upc",
         "value": "824142447239",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142447239",
+        "region": "us"
       }
     ],
     "retailer_listings": [

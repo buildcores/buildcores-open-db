@@ -1,5 +1,26 @@
 {
   "opendb_id": "376bafa3-7fad-4a87-b4ec-9e70de6ffbd1",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z590",
@@ -75,7 +96,7 @@
   "metadata": {
     "name": "Gigabyte Z590I VISION D DDR4 Mini ITX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["Z590I VISION D", "Z590I"],
+    "part_numbers": ["Z590I", "Z590I VISION D"],
     "series": "Z590I",
     "variant": ""
   },

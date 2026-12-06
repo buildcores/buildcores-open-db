@@ -1,5 +1,40 @@
 {
   "opendb_id": "5d9ca123-84ec-4335-b528-8d9b1e2ae1ec",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD B650",
@@ -104,7 +139,7 @@
   "metadata": {
     "name": "GIGABYTE B650E AORUS STEALTH ICE AM5 DDR5 ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["B650E AORUS STEALTH ICE", "B650E A STEALTH ICE"],
+    "part_numbers": ["B650E A STEALTH ICE", "B650E AORUS STEALTH ICE"],
     "series": "AORUS",
     "variant": "B650E STEALTH ICE",
     "releaseYear": 2024,
@@ -115,7 +150,7 @@
     "manufacturer_url": "https://www.techpowerup.com/324344/the-b650e-aorus-stealth-ice-is-gigabytes-first-motherboard-for-amd-cpus-with-its-connectors-on-the-back"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -125,11 +160,6 @@
       {
         "type": "mpn",
         "value": "B650E A STEALTH ICE",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "B650E AORUS ELITE X ICE",
         "region": "all"
       },
       {

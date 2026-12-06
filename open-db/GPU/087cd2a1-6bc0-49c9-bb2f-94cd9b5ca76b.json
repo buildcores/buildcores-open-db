@@ -7,19 +7,21 @@
   "core_boost_clock": 2452,
   "memory": 16,
   "memory_type": "GDDR7",
-  "effective_memory_clock": 28000,
+  "effective_memory_clock": 1750,
   "memory_bus": 256,
   "tdp": 300,
-  "interface": "PCIe x16",
+  "interface": "PCIe 5.0 x16",
+  "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["ARGB"],
   "length": 328,
+  "case_expansion_slot_width": 2,
   "total_slot_width": 3,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 0,
-    "pcie_12VHPWR": 0,
+    "pcie_12VHPWR": 1,
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
@@ -31,6 +33,26 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "8d568c59-bc42-4de4-a67d-a1feca3efe17",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "40549c04-0516-45b4-8c3f-3cb91850c308",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "PNY GeForce RTX 5070 Ti EPIC-X RGB Triple Fan Plus 16GB GDDR7 Black",
     "manufacturer": "PNY",
@@ -39,7 +61,9 @@
     "variant": "Plus",
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.pny.com/geforce-rtx-5070-ti-triple-fan-plus-models?sku=VCG5071T16TFXXPB1"
+  },
   "identifiers": {
     "version": 1,
     "identifiers": [

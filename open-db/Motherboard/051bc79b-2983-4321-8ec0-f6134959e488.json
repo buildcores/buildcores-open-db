@@ -1,5 +1,26 @@
 {
   "opendb_id": "051bc79b-2983-4321-8ec0-f6134959e488",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z590",
@@ -71,11 +92,11 @@
     "name": "ASRock Z590 Phantom Gaming-ITX/TB4 DDR4 Mini ITX",
     "manufacturer": "ASRock",
     "part_numbers": [
-      "Z590 Phantom Gaming-ITX",
-      "TB4",
       "90-MXBFG0-A0UAYZ",
-      "Z590PHANTOMGAMING-IT",
-      "Z590 PHANTOM GAMING-ITX/TB4"
+      "TB4",
+      "Z590 PHANTOM GAMING-ITX/TB4",
+      "Z590 Phantom Gaming-ITX",
+      "Z590PHANTOMGAMING-IT"
     ],
     "series": "Z590",
     "variant": ""

@@ -1,5 +1,26 @@
 {
   "opendb_id": "303429d5-887f-4cf2-84a6-fd6c96e40d0c",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD A620",
@@ -97,7 +118,7 @@
   "metadata": {
     "name": "MSI PRO A620M-E AM5 DDR5 Micro-ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO A620M-E", "7E28-001R", "911-7E28-001"],
+    "part_numbers": ["7E28-001R", "911-7E28-001", "PRO A620M-E"],
     "series": "PRO",
     "variant": "A620M-E",
     "releaseYear": 2023,

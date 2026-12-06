@@ -1,5 +1,26 @@
 {
   "opendb_id": "0540cfb3-d4cd-4470-a51d-2949990058c9",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z590",
@@ -90,16 +111,11 @@
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
         "value": "4710483933868",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "MAG Z590 TOMAHAWK WI",
         "region": "all"
       },
       {

@@ -10,11 +10,11 @@
   "effective_memory_clock": 1750,
   "memory_bus": 128,
   "tdp": 145,
-  "interface": "PCIe 5.0 x16",
+  "interface": "PCIe 5.0 x8",
   "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": [],
-  "length": 292,
+  "lighting": ["None"],
+  "length": 291.9,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
   "cooling": "3 Fans",
@@ -25,7 +25,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -34,11 +34,31 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "06b0f703-03b8-4451-bf7e-25dbbaea8214",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "2c51e332-28aa-420f-8044-42268ab195e0",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "Palit Infinity 3 GeForce RTX 5060 8GB GDDR7",
     "manufacturer": "Palit",
     "part_numbers": ["NE75060019P1-GB2063S"],
-    "variant": "Infinity 3",
+    "series": "Infinity 3",
     "releaseYear": 2025,
     "manufacturer_color": "Black",
     "last_manually_spec_verified_at": "2025-12-02T00:25:22.309Z"
@@ -47,14 +67,32 @@
     "manufacturer_url": "https://www.palit.com/palit/vgapro.php?id=5595&lang=en&pn=NE75060019P1-GB2063S&tab=ga"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "4710562245325",
+        "region": "uk"
+      },
       {
         "type": "mpn",
         "value": "NE75060019P1-GB2063S",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "NE75060019P1-GB2063S",
+        "region": "uk"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0F9SLF6GV",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
   }
 }

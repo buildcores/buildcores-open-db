@@ -1,5 +1,26 @@
 {
   "opendb_id": "f89b6668-f314-4561-b0ce-c8c8cdaec4c7",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel H170",
@@ -54,7 +75,7 @@
   "metadata": {
     "name": "ASRock H170 H170M-ITX/DL DDR4 Mini ITX",
     "manufacturer": "ASRock",
-    "part_numbers": ["H170M-ITX", "DL"],
+    "part_numbers": ["DL", "H170M-ITX"],
     "series": "H170",
     "variant": ""
   },

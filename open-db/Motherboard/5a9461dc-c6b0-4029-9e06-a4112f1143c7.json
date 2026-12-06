@@ -1,5 +1,26 @@
 {
   "opendb_id": "5a9461dc-c6b0-4029-9e06-a4112f1143c7",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z370",
@@ -65,7 +86,7 @@
   "metadata": {
     "name": "ASRock Z370 M-ITX/ac LGA1151 DDR4 Mini ITX",
     "manufacturer": "ASRock",
-    "part_numbers": ["Z370M-ITX", "ac", "90-MXB620-A0UAYZ"],
+    "part_numbers": ["90-MXB620-A0UAYZ", "Z370M-ITX", "ac"],
     "series": "Z370",
     "variant": ""
   },

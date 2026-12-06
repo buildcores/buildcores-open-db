@@ -3,22 +3,24 @@
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 7900 GRE",
   "core_count": 5120,
-  "core_base_clock": 1270,
+  "core_base_clock": 1681,
   "core_boost_clock": 2391,
   "memory": 16,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 18000,
-  "memory_bus": 0,
+  "effective_memory_clock": 2250,
+  "memory_bus": 256,
   "tdp": 295,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "FreeSync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["ARGB"],
   "length": 320,
+  "case_expansion_slot_width": 3,
   "total_slot_width": 3,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
-    "pcie_8_pin": 0,
+    "pcie_8_pin": 2,
     "pcie_12VHPWR": 0,
     "pcie_12V_2x6": 0
   },
@@ -31,17 +33,40 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "d4d5901d-c214-407f-b1cc-a188103d0204",
+      "connector": "displayport",
+      "count": 2,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "aaf7e667-438c-4ef3-8eb3-43e3f17e7527",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "Sapphire NITRO+ Radeon RX 7900 GRE 16GB GDDR6 Black",
     "manufacturer": "Sapphire",
     "part_numbers": ["11325-02-20G", "11325-05-20G"],
     "series": "NITRO+",
     "variant": "Sapphire",
+    "releaseYear": 2024,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.sapphiretech.com/en/consumer/nitro-radeon-rx-7900-gre-16g-gddr6"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -49,9 +74,19 @@
         "region": "all"
       },
       {
+        "type": "ean",
+        "value": "0840777090503",
+        "region": "us"
+      },
+      {
         "type": "mpn",
         "value": "11325-02-20G",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "11325-02-20G",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -62,6 +97,11 @@
         "type": "upc",
         "value": "840777090503",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "840777090503",
+        "region": "us"
       }
     ],
     "retailer_listings": [
@@ -167,6 +207,13 @@
         "source": "amazon",
         "channel": "us",
         "source_product_id": "B0CVQYVYSP",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814202441",
         "pricing_enabled": true,
         "verified": true
       },

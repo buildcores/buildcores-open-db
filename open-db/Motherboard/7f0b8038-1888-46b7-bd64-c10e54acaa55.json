@@ -1,5 +1,26 @@
 {
   "opendb_id": "7f0b8038-1888-46b7-bd64-c10e54acaa55",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z490",
@@ -81,7 +102,7 @@
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -91,11 +112,6 @@
       {
         "type": "mpn",
         "value": "ROG Strix Z490-I Gaming",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "STRIX Z490-I GAMING",
         "region": "all"
       },
       {

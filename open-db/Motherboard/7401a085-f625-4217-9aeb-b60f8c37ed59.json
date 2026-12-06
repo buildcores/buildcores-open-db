@@ -1,5 +1,26 @@
 {
   "opendb_id": "7401a085-f625-4217-9aeb-b60f8c37ed59",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
@@ -80,7 +101,7 @@
   "metadata": {
     "name": "MSI B760 PRO B760M-G DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO B760M-G DDR4", "7D90-001R"],
+    "part_numbers": ["7D90-001R", "PRO B760M-G DDR4"],
     "series": "PRO",
     "variant": "B760M-G",
     "manufacturer_color": "Black"

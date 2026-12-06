@@ -1,5 +1,26 @@
 {
   "opendb_id": "2f24162a-844c-43ae-a7ac-8d2fe94bac52",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Mini-ITX",
   "chipset": "Intel B760",
@@ -65,7 +86,7 @@
   "metadata": {
     "name": "MSI B760I MPG EDGE WIFI DDR5 Mini ITX",
     "manufacturer": "MSI",
-    "part_numbers": ["MPG B760I EDGE WIFI", "7D40-005R", "9B13-144-596"],
+    "part_numbers": ["7D40-005R", "9B13-144-596", "MPG B760I EDGE WIFI"],
     "series": "B760I",
     "variant": ""
   },

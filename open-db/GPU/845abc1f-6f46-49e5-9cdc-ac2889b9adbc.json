@@ -1,5 +1,6 @@
 {
   "opendb_id": "845abc1f-6f46-49e5-9cdc-ac2889b9adbc",
+  "weight": 548,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 5060",
   "core_count": 3840,
@@ -25,6 +26,40 @@
     "hdmi_2_1b": 1,
     "displayport_2_1_b": 3
   },
+  "display_outputs": [
+    {
+      "id": "0d662171-4aa0-4dfe-bcb5-14f394f55cc7",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "9ae428cf-42d6-4546-8921-a11bf78ef304",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "hdr": "supported",
+          "conditions": "Up to 8K 120Hz with DSC, Gaming VRR and HDR"
+        }
+      ]
+    },
+    {
+      "id": "95ab17ab-77bb-4c28-a206-0e6ef460a361",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "MSI GeForce RTX 5060 8G VENTUS 2X V1",
     "manufacturer": "MSI",
@@ -35,11 +70,17 @@
     "manufacturer_color": "Black"
   },
   "general_product_information": {
-    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-VENTUS-2X-V1/Overview?_gl=1*5evol6*_up*MQ..*_ga*MTA0MjMwMDU4My4xNzc4NjY0MTYw*_ga_2FQZ8W9D09*czE3ODA4MDQ0MDUkbzkkZzEkdDE3ODA4MTM1MjkkajgkbDAkaDg0NzQzODE4Mg.."
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-VENTUS-2X-V1/Specification"
   },
   "identifiers": {
-    "version": 1,
-    "identifiers": [],
+    "version": 2,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "G5060-8V2V1",
+        "region": "all"
+      }
+    ],
     "retailer_listings": []
   }
 }

@@ -1,5 +1,26 @@
 {
   "opendb_id": "51f33daf-1fa3-4477-b6f9-0d7fcd1a4151",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Micro ATX",
   "chipset": "Intel H510",
@@ -75,7 +96,7 @@
   "metadata": {
     "name": "Biostar H510 MH/E 2.0 DDR4 Micro ATX",
     "manufacturer": "Biostar",
-    "part_numbers": ["H510MH", "E 2.0"],
+    "part_numbers": ["E 2.0", "H510MH"],
     "series": "H510",
     "variant": ""
   },

@@ -1,5 +1,26 @@
 {
   "opendb_id": "faff4cdf-b168-4390-bba1-ca527713271f",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "Micro ATX",
   "chipset": "Intel B860",
@@ -80,7 +101,7 @@
   "metadata": {
     "name": "Asus B860 PRIME B860M-K DDR5 Micro ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME B860M-K", "90MB1JT0-M0EAY0"],
+    "part_numbers": ["90MB1JT0-M0EAY0", "PRIME B860M-K"],
     "series": "PRIME",
     "variant": "B860M-K",
     "manufacturer_color": "Black / Silver"

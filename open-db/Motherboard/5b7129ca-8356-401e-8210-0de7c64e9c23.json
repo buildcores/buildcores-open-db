@@ -1,5 +1,40 @@
 {
   "opendb_id": "5b7129ca-8356-401e-8210-0de7c64e9c23",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "ATX",
   "chipset": "Intel Z490",
@@ -80,13 +115,13 @@
   "metadata": {
     "name": "Asus Z490-E ROG STRIX GAMING DDR4 ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["ROG STRIX Z490-E GAMING", "90MB12P0-M0EAY0", "ROG Strix Z490-E Gaming"],
+    "part_numbers": ["90MB12P0-M0EAY0", "ROG STRIX Z490-E GAMING", "ROG Strix Z490-E Gaming"],
     "series": "Z490-E",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -106,11 +141,6 @@
       {
         "type": "mpn",
         "value": "ROG STRIX Z490-E GAMING",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "STRIX Z490-E GAMING",
         "region": "all"
       },
       {

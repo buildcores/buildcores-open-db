@@ -1,5 +1,26 @@
 {
   "opendb_id": "6cd78bf5-59c7-45ce-885e-cb9b2cff300f",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z390",
@@ -74,14 +95,14 @@
   "metadata": {
     "name": "MPG Z390I GAMING EDGE AC",
     "manufacturer": "MSI",
-    "part_numbers": ["MPG Z390I Gaming Edge AC", "MPG Z390I GAMING EDGE AC"],
+    "part_numbers": ["MPG Z390I GAMING EDGE AC", "MPG Z390I Gaming Edge AC"],
     "series": "MPG",
     "variant": null,
     "releaseYear": 2018
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -96,11 +117,6 @@
       {
         "type": "mpn",
         "value": "MPG Z390I GAMING EDGE AC",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "Z390I GAMING EDGE AC",
         "region": "all"
       },
       {

@@ -1,5 +1,26 @@
 {
   "opendb_id": "995a0061-d972-45c2-adab-57ae2aaee790",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel B365",
@@ -70,7 +91,7 @@
   "metadata": {
     "name": "ASRock B365 M-HDV DDR4 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["B365M-HDV", "90-MXB9R0-A0UAYZ"],
+    "part_numbers": ["90-MXB9R0-A0UAYZ", "B365M-HDV"],
     "series": "B365",
     "variant": ""
   },

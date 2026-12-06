@@ -1,5 +1,26 @@
 {
   "opendb_id": "18805bf8-49ae-4eb6-8018-d3483ae06a46",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Mini-ITX",
   "chipset": "AMD B450",
@@ -72,7 +93,7 @@
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -82,11 +103,6 @@
       {
         "type": "mpn",
         "value": "90MB0Z50-M0EAY0",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "ROG STRIX B450-I GAM",
         "region": "all"
       },
       {

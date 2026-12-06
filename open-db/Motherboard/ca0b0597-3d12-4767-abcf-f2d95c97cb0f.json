@@ -1,5 +1,26 @@
 {
   "opendb_id": "ca0b0597-3d12-4767-abcf-f2d95c97cb0f",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Mini-ITX",
   "chipset": "AMD B550",
@@ -65,7 +86,7 @@
   "metadata": {
     "name": "ASRock B550 B550M-ITX/ac AM4 DDR4 Mini ITX",
     "manufacturer": "ASRock",
-    "part_numbers": ["B550M-ITX", "ac", "90-MXBDH0-A0UAYZ", "B550M-ITX/AC"],
+    "part_numbers": ["90-MXBDH0-A0UAYZ", "B550M-ITX", "B550M-ITX/AC", "ac"],
     "series": "B550",
     "variant": ""
   },

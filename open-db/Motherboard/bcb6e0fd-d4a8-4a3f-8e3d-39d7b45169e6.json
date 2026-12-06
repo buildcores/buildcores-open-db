@@ -1,5 +1,26 @@
 {
   "opendb_id": "bcb6e0fd-d4a8-4a3f-8e3d-39d7b45169e6",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD A520",
@@ -71,10 +92,10 @@
     "name": "Asus AMD A520 PRO A520M-C II/CSM AM4 DDR4 Micro ATX",
     "manufacturer": "ASUS",
     "part_numbers": [
-      "PRO A520M-C II",
-      "CSM",
       "90MB18F0-M0AAYC",
       "90MB18F0-M0EAYC",
+      "CSM",
+      "PRO A520M-C II",
       "PRO A520M-C II-CSM",
       "PRO A520M-C II/CSM"
     ],

@@ -1,5 +1,26 @@
 {
   "opendb_id": "711e8069-a8bd-4b05-a069-aa23a62e1c72",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD B550",
@@ -70,7 +91,7 @@
   "metadata": {
     "name": "ASRock B550 M-HDV AM4 DDR4 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["B550M-HDV", "90-MXBDJ0-A0UAYZ"],
+    "part_numbers": ["90-MXBDJ0-A0UAYZ", "B550M-HDV"],
     "series": "B550",
     "variant": ""
   },

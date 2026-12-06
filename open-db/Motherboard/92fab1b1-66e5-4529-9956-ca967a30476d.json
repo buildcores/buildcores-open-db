@@ -1,5 +1,26 @@
 {
   "opendb_id": "92fab1b1-66e5-4529-9956-ca967a30476d",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Micro ATX",
   "chipset": "Intel B560",
@@ -70,7 +91,7 @@
   "metadata": {
     "name": "MSI B560 M-A PRO LGA1200 DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["B560M-A PRO", "7D20-002R"],
+    "part_numbers": ["7D20-002R", "B560M-A PRO"],
     "series": "B560",
     "variant": ""
   },

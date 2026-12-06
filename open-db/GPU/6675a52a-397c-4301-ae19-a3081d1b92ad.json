@@ -1,16 +1,16 @@
 {
   "opendb_id": "6675a52a-397c-4301-ae19-a3081d1b92ad",
-  "weight": 1480,
+  "weight": 1444,
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 9070 XT",
   "core_count": 4096,
   "core_base_clock": 1660,
-  "core_boost_clock": 3080,
+  "core_boost_clock": 3060,
   "memory": 16,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 2500,
+  "effective_memory_clock": 2518,
   "memory_bus": 256,
-  "tdp": 304,
+  "tdp": 330,
   "interface": "PCIe 5.0 x16",
   "frame_sync": "FreeSync",
   "color": ["BLACK", "ORANGE"],
@@ -20,12 +20,32 @@
   "total_slot_width": 3,
   "cooling": "3 Fans",
   "power_connectors": {
-    "pcie_8_pin": 3
+    "pcie_8_pin": 3.125
   },
   "video_outputs": {
     "hdmi_2_1b": 1,
     "displayport_2_1a": 3
   },
+  "display_outputs": [
+    {
+      "id": "58b8d13d-59fa-4072-9471-40f0d6deb517",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "8af24431-ea64-49e5-9e55-d19648162b30",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "ASUS TUF Gaming Radeon™ RX 9070 XT COD BO7 Special Edition",
     "manufacturer": "ASUS",
@@ -38,8 +58,22 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/graphics-cards/tuf-gaming/tuf-rx9070xt-o16g-cod-bo7/"
   },
   "identifiers": {
-    "version": 1,
-    "identifiers": [],
-    "retailer_listings": []
+    "version": 3,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "TUF-RX9070XT-O16G-COD-BO7",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814126823",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
   }
 }

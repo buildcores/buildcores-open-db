@@ -1,13 +1,83 @@
 {
   "opendb_id": "1f58addd-fc28-4d33-8a03-62de6578bff8",
-  "screen_size": 31.6,
+  "screen_size": 32,
+  "resolution": {
+    "horizontalRes": 3840,
+    "verticalRes": 2160
+  },
+  "refresh_rate": 240,
+  "native_refresh_activation": "automatic",
+  "panel_type": "QD-OLED",
+  "response_time": 0.03,
+  "color": ["GREY"],
+  "lighting": ["RGB"],
+  "viewing_angle": "178° H x 178° V",
+  "aspect_ratio": "16:9",
+  "video_outputs": {
+    "hdmi_2_1": 2,
+    "displayport_1_4a": 1
+  },
+  "connectors": "2 x HDMI                                                           1 x DisplayPort",
+  "display_inputs": [
+    {
+      "id": "d5bbb24f-3b14-4e86-a1c5-4df98d03710b",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native"
+    },
+    {
+      "id": "92f35569-f801-43d3-8792-baf3ed813b9d",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
+  "vesa_mounting": {
+    "support": "yes",
+    "options": [
+      {
+        "id": "19a5b688-ee90-4500-8e5c-e8fc234107e0",
+        "pattern": "100x100",
+        "mounted_weight_kg": 8.4,
+        "installation": "included_manufacturer_attachment"
+      }
+    ]
+  },
+  "dimensions_with_stand_mm": {
+    "width": 719.7,
+    "height": 584.6,
+    "depth": 263.5
+  },
+  "dimensions_without_stand_mm": {
+    "width": 719.7,
+    "height": 414.7,
+    "depth": 49.2
+  },
+  "weight": {
+    "with_stand_kg": 8.4,
+    "without_stand_kg": 5.3
+  },
+  "max_brightness": 1000,
+  "hdr": "VESA DisplayHDR True Black 400",
+  "adaptive_sync": "FreeSync Premium Pro",
   "metadata": {
     "name": "Samsung Odyssey OLED G8 G81SF 32-inch 4K 240Hz Monitor — Silver",
-    "manufacturer": "Samsung"
+    "manufacturer": "Samsung",
+    "series": "Odyssey",
+    "variant": "G8 QD OLED",
+    "releaseYear": 2025,
+    "manufacturer_color": "Silver"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.samsung.com/in/monitors/gaming/odyssey-oled-g8-g81sf-32-inch-240hz-oled-uhd-ls32fg810swxxl/?srsltid=AY6E963Zu5ZQ3Gmae6KtnYLd5f6yVKMiC_rxin7IdVSLeg07QH5ik9f2"
+  },
   "identifiers": {
-    "version": 2,
+    "version": 4,
     "identifiers": [
       {
         "type": "mpn",
@@ -22,9 +92,9 @@
     ],
     "retailer_listings": [
       {
-        "source": "bestbuy",
+        "source": "amazon",
         "channel": "us",
-        "source_product_id": "6619366",
+        "source_product_id": "B0DVM3BJHK",
         "pricing_enabled": true,
         "verified": true
       },

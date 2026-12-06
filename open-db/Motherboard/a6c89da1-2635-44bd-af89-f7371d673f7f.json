@@ -1,5 +1,26 @@
 {
   "opendb_id": "a6c89da1-2635-44bd-af89-f7371d673f7f",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z690",
@@ -71,10 +92,10 @@
     "name": "ASRock Z690 Phantom Gaming-ITX/TB4 DDR5 Mini ITX",
     "manufacturer": "ASRock",
     "part_numbers": [
-      "Z690 Phantom Gaming-ITX",
-      "TB4",
       "90-MXBI10-A0UAYZ",
-      "Z690 PHANTOM GAMING-ITX/TB4"
+      "TB4",
+      "Z690 PHANTOM GAMING-ITX/TB4",
+      "Z690 Phantom Gaming-ITX"
     ],
     "series": "Z690",
     "variant": ""

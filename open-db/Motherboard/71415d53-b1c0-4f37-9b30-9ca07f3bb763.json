@@ -1,5 +1,40 @@
 {
   "opendb_id": "71415d53-b1c0-4f37-9b30-9ca07f3bb763",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "ATX",
   "chipset": "AMD X570",
@@ -85,13 +120,13 @@
   "metadata": {
     "name": "MSI X570 MPG GAMING EDGE WIFI DDR4 ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["MPG X570 GAMING EDGE WIFI", "7C37-001R", "911-7C37-001", "X570EDGEWIFI"],
+    "part_numbers": ["7C37-001R", "911-7C37-001", "MPG X570 GAMING EDGE WIFI", "X570EDGEWIFI"],
     "series": "X570",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -106,11 +141,6 @@
       {
         "type": "mpn",
         "value": "911-7C37-001",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "MPG X570 GAM EDGE WI",
         "region": "all"
       },
       {

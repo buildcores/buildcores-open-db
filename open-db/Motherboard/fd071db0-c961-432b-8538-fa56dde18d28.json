@@ -1,5 +1,40 @@
 {
   "opendb_id": "fd071db0-c961-432b-8538-fa56dde18d28",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD X870E",
@@ -108,19 +143,65 @@
   "back_panel_ports": [
     "1 x Q-Flash Plus button",
     "2 x USB 2.0/1.1 ports",
-    "1 x HDMI port (Note)",
+    "1 x HDMI port",
     "4 x USB 3.2 Gen 1 ports",
-    "2 x USB4® USB Type-C® port (DisplayPort (Note))",
+    "2 x USB4® USB Type-C® port (DisplayPort)",
     "3 x USB 3.2 Gen 2 Type-A ports (red)",
     "1 x RJ-45 port",
     "2 x antenna connectors (2T2R)",
     "1 x optical S/PDIF Out connector",
     "2 x audio jacks"
   ],
+  "display_outputs": [
+    {
+      "id": "acb631ac-ce22-4758-a574-e5d032fedb25",
+      "connector": "usb_c",
+      "count": 2,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "dp_alt_mode",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "8c1d7e73-c1ef-4759-bf34-009e2e1014b8",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 240,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Requires compatible CPU with integrated Radeon graphics"
+        }
+      ]
+    },
+    {
+      "id": "af3ceccf-4cfb-44ce-8827-61117bcce2d2",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "ef9e9bf3-e53e-4a3e-bf6f-c8fe47896d80",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Requires compatible CPU with integrated Radeon graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "GIGABYTE X870E AORUS PRO AM5 DDR5 ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["X870E AORUS PRO", "9MX87EPRO-00-10"],
+    "part_numbers": ["9MX87EPRO-00-10", "X870E AORUS PRO"],
     "series": "AORUS",
     "variant": "X870E PRO",
     "releaseYear": 2024,
@@ -130,7 +211,7 @@
     "manufacturer_url": "https://www.gigabyte.com/ph/Motherboard/X870E-AORUS-PRO-rev-10/sp"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -304,7 +385,7 @@
         "channel": "us",
         "source_product_id": "6602851",
         "pricing_enabled": true,
-        "verified": false
+        "verified": true
       },
       {
         "source": "bhphoto",

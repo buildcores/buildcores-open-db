@@ -1,5 +1,40 @@
 {
   "opendb_id": "e6809175-f6fc-40fd-8157-16b63bbf07e5",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "ATX",
   "chipset": "AMD B550",
@@ -145,7 +180,7 @@
   "metadata": {
     "name": "MSI MPG B550 GAMING EDGE WIFI",
     "manufacturer": "MSI",
-    "part_numbers": ["MPG B550 GAMING EDGE WIFI", "7C91-008R", "B550GEDGEWIFI"],
+    "part_numbers": ["7C91-008R", "B550GEDGEWIFI", "MPG B550 GAMING EDGE WIFI"],
     "series": "MPG",
     "variant": "B550 GAMING EDGE WIFI",
     "releaseYear": 2020,
@@ -155,7 +190,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/MPG-B550-GAMING-EDGE-WIFI/Specification"
   },
   "identifiers": {
-    "version": 2,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
@@ -186,11 +221,6 @@
         "type": "mpn",
         "value": "MPG B550 GAMING EDGE WIFI",
         "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "MPG B550 GMGEDGEWIFI",
-        "region": "all"
       },
       {
         "type": "upc",

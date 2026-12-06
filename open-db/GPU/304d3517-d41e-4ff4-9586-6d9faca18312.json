@@ -5,7 +5,7 @@
   "chipset": "GeForce RTX 5060 Ti",
   "core_count": 4608,
   "core_base_clock": 2407,
-  "core_boost_clock": 2572,
+  "core_boost_clock": 2662,
   "memory": 8,
   "memory_type": "GDDR7",
   "effective_memory_clock": 1750,
@@ -17,7 +17,7 @@
   "lighting": ["RGB"],
   "length": 269,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 3,
+  "total_slot_width": 2.5,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_8_pin": 1
@@ -26,9 +26,30 @@
     "hdmi_2_1b": 1,
     "displayport_2_1_b": 3
   },
+  "display_outputs": [
+    {
+      "id": "24d4d479-4034-426b-b468-5d3239812842",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "ef1d12e8-8953-4b1b-a7b6-cadb5d8b10d7",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
-    "name": "ASUS T1 GeForce RTX™ 5060 Ti 8GB GDDR7 OC Edition",
+    "name": "ASUS T1 GeForce RTX 5060 Ti 8GB GDDR7 OC Edition",
     "manufacturer": "ASUS",
+    "series": "Default",
     "variant": "T1 OC Edition",
     "releaseYear": 2026,
     "manufacturer_color": "White / Red"
@@ -37,8 +58,14 @@
     "manufacturer_url": "https://www.asus.com/in/motherboards-components/graphics-cards/asus/t1-rtx5060ti-o8g-gaming/"
   },
   "identifiers": {
-    "version": 2,
-    "identifiers": [],
+    "version": 3,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "T1-RTX5060TI-O8G-GAMING",
+        "region": "all"
+      }
+    ],
     "retailer_listings": [
       {
         "source": "newegg",

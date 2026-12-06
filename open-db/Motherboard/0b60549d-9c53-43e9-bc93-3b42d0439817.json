@@ -1,5 +1,26 @@
 {
   "opendb_id": "0b60549d-9c53-43e9-bc93-3b42d0439817",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Micro ATX",
   "chipset": "Intel H510",
@@ -70,13 +91,13 @@
   "metadata": {
     "name": "Asus H510 PRIME H510M-K DDR4 Micro ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME H510M-K", "90MB17N0-M0EAY0"],
+    "part_numbers": ["90MB17N0-M0EAY0", "PRIME H510M-K"],
     "series": "H510",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -86,11 +107,6 @@
       {
         "type": "mpn",
         "value": "90MB17N0-M0EAY0",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "BEASUS PRIME H510M-K",
         "region": "all"
       },
       {

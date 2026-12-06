@@ -1,5 +1,26 @@
 {
   "opendb_id": "2bbd397b-d66f-4147-826d-53a26f61087b",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Mini-ITX",
   "chipset": "Intel H670",
@@ -72,7 +93,7 @@
   "metadata": {
     "name": "ASRock H670 M-ITX/ax DDR4 Mini ITX",
     "manufacturer": "ASRock",
-    "part_numbers": ["H670M-ITX", "ax", "90-MXBHZ0-A0UAYZ", "MB-AR-0067"],
+    "part_numbers": ["90-MXBHZ0-A0UAYZ", "H670M-ITX", "MB-AR-0067", "ax"],
     "series": "H670",
     "variant": ""
   },

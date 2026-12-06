@@ -1,5 +1,26 @@
 {
   "opendb_id": "e5277e97-3912-4246-97e0-9a1efca77840",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Micro ATX",
   "chipset": "Intel B460",
@@ -70,7 +91,7 @@
   "metadata": {
     "name": "MSI B460M PRO LGA1200 DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["B460M PRO", "7C88-001R"],
+    "part_numbers": ["7C88-001R", "B460M PRO"],
     "series": "B460M",
     "variant": ""
   },

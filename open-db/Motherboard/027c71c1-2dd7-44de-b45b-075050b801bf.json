@@ -1,5 +1,26 @@
 {
   "opendb_id": "027c71c1-2dd7-44de-b45b-075050b801bf",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel B360",
@@ -65,7 +86,7 @@
   "metadata": {
     "name": "ASRock B360M ITX/ac DDR4 Mini ITX",
     "manufacturer": "ASRock",
-    "part_numbers": ["B360M-ITX", "ac", "90-MXB790-A0UAYZ"],
+    "part_numbers": ["90-MXB790-A0UAYZ", "B360M-ITX", "ac"],
     "series": "B360M",
     "variant": ""
   },

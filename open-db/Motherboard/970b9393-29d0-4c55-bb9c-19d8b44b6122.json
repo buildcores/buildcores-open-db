@@ -1,5 +1,26 @@
 {
   "opendb_id": "970b9393-29d0-4c55-bb9c-19d8b44b6122",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD A620",
@@ -70,7 +91,7 @@
   "metadata": {
     "name": "Asus A620 PRIME A620M-K DDR5 Micro ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME A620M-K", "90MB1F40-M0EAY0"],
+    "part_numbers": ["90MB1F40-M0EAY0", "PRIME A620M-K"],
     "series": "A620",
     "variant": ""
   },

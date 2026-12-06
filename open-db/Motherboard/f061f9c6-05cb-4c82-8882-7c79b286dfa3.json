@@ -1,5 +1,26 @@
 {
   "opendb_id": "f061f9c6-05cb-4c82-8882-7c79b286dfa3",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B850",
@@ -9,7 +30,7 @@
     "slots": 2
   },
   "color": ["BLACK", "YELLOW"],
-  "lighting": [],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -31,16 +52,21 @@
     {
       "size": "2280/2260",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 5.0 x4"
     },
     {
       "size": "2280/2260",
       "key": "M",
       "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x2"
     }
   ],
   "storage_devices": {
-    "sata_6_gb_s": 4,
+    "sata_6_gb_s": 2,
     "sata_3_gb_s": 0,
     "u2": 0
   },
@@ -54,7 +80,6 @@
   "usb_headers": {
     "usb_2_0": 2,
     "usb_3_2_gen_1": 1,
-    "usb_3_2_gen_2": 1,
     "usb_3_2_gen_2x2": 0,
     "usb_4": 0
   },
@@ -72,9 +97,6 @@
     "reset_button": true,
     "power_led": true,
     "hdd_led": true
-  },
-  "other_headers": {
-    "com_port": 1
   },
   "power_connectors": {
     "main_power": "24-pin",
@@ -104,12 +126,36 @@
     "1 x Optical S/PDIF-out port",
     "2 x Audio jacks (Line-out, Mic-in)"
   ],
+  "display_outputs": [
+    {
+      "id": "72a121c8-e60b-49db-a09f-3a6c41e194fe",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "14c80a73-65fc-4de4-b3dd-8bec01f4d91a",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires AMD Ryzen processor with integrated graphics; HDMI 2.1 FRL"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI B850 MPOWER AM5 DDR5 Micro ATX",
     "manufacturer": "MSI",
     "part_numbers": [],
     "series": "Default",
     "variant": "B850 MPOWER",
+    "releaseYear": 2025,
     "manufacturer_color": "Black",
     "last_manually_spec_verified_at": "2026-02-20T17:19:50.086Z"
   },
@@ -117,345 +163,29 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/B850MPOWER/Specification"
   },
   "identifiers": {
-    "version": 1,
-    "identifiers": [
-      {
-        "type": "ean",
-        "value": "0824142433553",
-        "region": "all"
-      },
-      {
-        "type": "ean",
-        "value": "4711377365284",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "911-7E75-001",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "B850 Gaming Plus WiFi PZ",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "B850 GAMING PLUS WIFI PZ",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "B850MPOWER",
-        "region": "all"
-      },
-      {
-        "type": "upc",
-        "value": "824142433553",
-        "region": "all"
-      }
-    ],
+    "version": 3,
+    "identifiers": [],
     "retailer_listings": [
-      {
-        "source": "alternate",
-        "channel": "de",
-        "source_product_id": "100140531",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "alternate",
-        "channel": "es",
-        "source_product_id": "100140531",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "alternate",
-        "channel": "fr",
-        "source_product_id": "100140531",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "alternate",
-        "channel": "it",
-        "source_product_id": "100140531",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "amazon",
-        "channel": "au",
-        "source_product_id": "B0FDJ97NWN",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "be",
-        "source_product_id": "B0FDJ97NWN",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "ca",
-        "source_product_id": "B0FDJ97NWN",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "de",
-        "source_product_id": "B0FDJ97NWN",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "es",
-        "source_product_id": "B0FDJ97NWN",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "fr",
-        "source_product_id": "B0FDJ97NWN",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "ie",
-        "source_product_id": "B0FDJ97NWN",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "it",
-        "source_product_id": "B0FDJ97NWN",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "jp",
-        "source_product_id": "B0FDJ97NWN",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "nl",
-        "source_product_id": "B0FDJ97NWN",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "pl",
-        "source_product_id": "B0FDJ97NWN",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "se",
-        "source_product_id": "B0FDJ97NWN",
-        "pricing_enabled": true,
-        "verified": true
-      },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0FDJ97NWN",
+        "source_product_id": "B0G6XWC641",
         "pricing_enabled": true,
         "verified": true
       },
       {
-        "source": "amazon",
-        "channel": "uk",
-        "source_product_id": "B0FDJ97NWN",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
+        "source": "newegg",
         "channel": "us",
-        "source_product_id": "B0FDJ97NWN",
+        "source_product_id": "9SIBP4YKY52756",
         "pricing_enabled": true,
         "verified": true
       },
       {
-        "source": "back-to-the-office",
-        "channel": "uk",
-        "source_product_id": "56364374524286",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "bhphoto",
+        "source": "walmart",
         "channel": "us",
-        "source_product_id": "MSB850GPLWPZ",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "box",
-        "channel": "uk",
-        "source_product_id": "B850 GAMING PLUS WIFI PZ",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "caseking",
-        "channel": "es",
-        "source_product_id": "911-7E75-001",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "cenowarka",
-        "channel": "pl",
-        "source_product_id": "3536729",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "computer-orbit",
-        "channel": "uk",
-        "source_product_id": "B850 GAMING PLUS WIFI PZ",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "geizhals",
-        "channel": "de",
-        "source_product_id": "3536729",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "gigantec",
-        "channel": "es",
-        "source_product_id": "34773",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "globaldata",
-        "channel": "pt",
-        "source_product_id": "911-7E75-001",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "laptop-outlet",
-        "channel": "uk",
-        "source_product_id": "B850 GAMING PLUS WIFI PZ",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "msi",
-        "channel": "de",
-        "source_product_id": "2885",
+        "source_product_id": "18861904270",
         "pricing_enabled": true,
         "verified": true
-      },
-      {
-        "source": "msi",
-        "channel": "us",
-        "source_product_id": "2885",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "mwave",
-        "channel": "au",
-        "source_product_id": "AC92173",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "neobyte",
-        "channel": "es",
-        "source_product_id": "PB02MS149",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "overclockers",
-        "channel": "uk",
-        "source_product_id": "MOT-MSI-05939",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "paradigit",
-        "channel": "ie",
-        "source_product_id": "21864397",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "paradigit",
-        "channel": "nl",
-        "source_product_id": "21864397",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "proshop",
-        "channel": "de",
-        "source_product_id": "3401481",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "proshop",
-        "channel": "fi",
-        "source_product_id": "3401481",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "proshop",
-        "channel": "nl",
-        "source_product_id": "3401481",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "proshop",
-        "channel": "pl",
-        "source_product_id": "3401481",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "quzo",
-        "channel": "uk",
-        "source_product_id": "406176",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "ruedecommerce",
-        "channel": "fr",
-        "source_product_id": "AR202506200013",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "skinflint",
-        "channel": "uk",
-        "source_product_id": "3536729",
-        "pricing_enabled": true,
-        "verified": false
       }
     ]
   }

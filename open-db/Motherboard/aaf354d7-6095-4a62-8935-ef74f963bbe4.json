@@ -1,5 +1,40 @@
 {
   "opendb_id": "aaf354d7-6095-4a62-8935-ef74f963bbe4",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "ATX",
   "chipset": "Intel B560",
@@ -90,13 +125,13 @@
   "metadata": {
     "name": "MSI MAG B560 TOMAHAWK WIFI DDR4 ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["MAG B560 TOMAHAWK WIFI", "7D15-005R", "B560TOMAWIFI"],
+    "part_numbers": ["7D15-005R", "B560TOMAWIFI", "MAG B560 TOMAHAWK WIFI"],
     "series": "MAG",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -111,11 +146,6 @@
       {
         "type": "mpn",
         "value": "B560TOMAWIFI",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "MAG B560 TOMAHAWK WI",
         "region": "all"
       },
       {

@@ -1,5 +1,26 @@
 {
   "opendb_id": "7785d947-597a-4652-82af-8ce90ca4a05d",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z890",
@@ -151,8 +172,8 @@
     "name": "MSI MPG Z890I EDGE TI WIFI",
     "manufacturer": "MSI",
     "part_numbers": [
-      "MPG Z890I EDGE TI WIFI",
       "7E33-001R",
+      "MPG Z890I EDGE TI WIFI",
       "MSI MPG Z890I Edge TI",
       "Z890IEDGTIWIFI"
     ],

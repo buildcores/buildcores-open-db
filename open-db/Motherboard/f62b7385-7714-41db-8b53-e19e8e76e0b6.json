@@ -1,5 +1,26 @@
 {
   "opendb_id": "f62b7385-7714-41db-8b53-e19e8e76e0b6",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Mini-ITX",
   "chipset": "AMD B450",
@@ -60,7 +81,7 @@
   "metadata": {
     "name": "MSI B450I GAMING PLUS AC DDR4 Mini ITX",
     "manufacturer": "MSI",
-    "part_numbers": ["B450I GAMING PLUS AC", "7A40-004R"],
+    "part_numbers": ["7A40-004R", "B450I GAMING PLUS AC"],
     "series": "B450I",
     "variant": ""
   },

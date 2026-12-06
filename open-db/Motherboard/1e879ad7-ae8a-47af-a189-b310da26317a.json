@@ -1,5 +1,26 @@
 {
   "opendb_id": "1e879ad7-ae8a-47af-a189-b310da26317a",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Mini-ITX",
   "chipset": "Intel B460",
@@ -60,7 +81,7 @@
   "metadata": {
     "name": "ASRock B460 M-ITX/ac DDR4 Mini ITX",
     "manufacturer": "ASRock",
-    "part_numbers": ["B460M-ITX", "ac", "90-MXBCS0-A0UAYZ"],
+    "part_numbers": ["90-MXBCS0-A0UAYZ", "B460M-ITX", "ac"],
     "series": "B460",
     "variant": ""
   },

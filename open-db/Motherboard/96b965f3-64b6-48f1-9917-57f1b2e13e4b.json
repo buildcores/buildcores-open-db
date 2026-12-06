@@ -1,5 +1,26 @@
 {
   "opendb_id": "96b965f3-64b6-48f1-9917-57f1b2e13e4b",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "Micro ATX",
   "chipset": "Intel H810",
@@ -70,7 +91,7 @@
   "metadata": {
     "name": "MSI H810 PRO H810M-B DDR5 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO H810M-B", "7E64-001R"],
+    "part_numbers": ["7E64-001R", "PRO H810M-B"],
     "series": "H810",
     "variant": ""
   },

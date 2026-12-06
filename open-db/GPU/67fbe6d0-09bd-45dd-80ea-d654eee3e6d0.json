@@ -1,5 +1,6 @@
 {
   "opendb_id": "67fbe6d0-09bd-45dd-80ea-d654eee3e6d0",
+  "weight": 1296,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 5070 Ti",
   "core_count": 8960,
@@ -13,7 +14,7 @@
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
   "color": ["WHITE"],
-  "lighting": ["Multicolor"],
+  "lighting": ["ARGB"],
   "length": 338,
   "case_expansion_slot_width": 2,
   "total_slot_width": 3,
@@ -34,6 +35,36 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "44fdf921-ef47-4ab1-8b1e-0a45bfbacfc9",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "mode_claims": [
+        {
+          "id": "954b9295-4cd1-436d-82e6-883184ec664a",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 480,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
+    },
+    {
+      "id": "0e3d74eb-fcbe-4045-9eac-8408f2af8556",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native"
+    }
+  ],
   "metadata": {
     "name": "MSI GeForce RTX 5070 Ti 16G GAMING TRIO WHITE",
     "manufacturer": "MSI",

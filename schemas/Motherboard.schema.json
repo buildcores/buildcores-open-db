@@ -9,6 +9,157 @@
       "type": ["string", "null"],
       "description": "Unique identifier for the document (UUID v4)"
     },
+    "ports": {
+      "description": "Documented connection inventory and whether it is complete.",
+      "type": ["object", "null"],
+      "properties": {
+        "complete": {
+          "type": ["boolean", "null"]
+        },
+        "items": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "object",
+            "properties": {
+              "portId": {
+                "type": ["string", "null"],
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "type": {
+                "type": ["string", "null"],
+                "enum": [
+                  "m2Storage",
+                  "sataData",
+                  "fanHeader",
+                  "power",
+                  "dimm",
+                  "directConnector",
+                  null
+                ]
+              },
+              "acceptedProfiles": {
+                "minItems": 0,
+                "type": ["array", "null"],
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "protocol": {
+                      "type": ["string", "null"],
+                      "enum": ["nvme", "sata", null]
+                    },
+                    "key": {
+                      "type": ["string", "null"],
+                      "enum": ["B", "M", "B+M", null]
+                    },
+                    "lengthMm": {
+                      "type": ["integer", "null"],
+                      "minimum": 1,
+                      "maximum": 9007199254740991
+                    },
+                    "electricalLanes": {
+                      "type": ["integer", "null"],
+                      "minimum": 1,
+                      "maximum": 16
+                    }
+                  },
+                  "required": ["protocol", "key", "lengthMm"]
+                }
+              },
+              "profilesComplete": {
+                "type": ["boolean", "null"]
+              },
+              "disablesPortIds": {
+                "minItems": 0,
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                }
+              },
+              "connectorType": {
+                "type": ["string", "null"],
+                "minLength": 1
+              },
+              "groups": {
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "maximumCurrentA": {
+                "type": ["number", "null"],
+                "minimum": 0
+              },
+              "memoryType": {
+                "type": ["string", "null"],
+                "minLength": 1
+              },
+              "memoryFormFactor": {
+                "type": ["string", "null"],
+                "minLength": 1
+              },
+              "memoryBuffering": {
+                "type": ["string", "null"],
+                "minLength": 1
+              },
+              "memoryEccSupported": {
+                "type": ["boolean", "null"]
+              },
+              "conditionsResolved": {
+                "type": ["boolean", "null"]
+              },
+              "x4SsdSupported": {
+                "type": ["boolean", "null"]
+              },
+              "sourcePath": {
+                "type": ["string", "null"],
+                "minLength": 1
+              },
+              "conditionalDisables": {
+                "type": ["array", "null"],
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "protocol": {
+                      "type": ["string", "null"],
+                      "enum": ["nvme", "sata", null]
+                    },
+                    "portIds": {
+                      "type": ["array", "null"],
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 200
+                      }
+                    }
+                  },
+                  "required": ["protocol", "portIds"]
+                }
+              }
+            },
+            "required": ["portId", "type", "disablesPortIds"]
+          }
+        },
+        "scopeTypes": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "string",
+            "enum": ["m2Storage", "sataData", "fanHeader", "power", "dimm", "directConnector"]
+          }
+        },
+        "completeTypes": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "string",
+            "enum": ["m2Storage", "sataData", "fanHeader", "power", "dimm", "directConnector"]
+          }
+        }
+      },
+      "required": ["complete", "items"]
+    },
     "weight": {
       "description": "Product weight in grams for one complete, usable unit of this exact variant. Exclude retail packaging, shipping materials, multipack totals, and load capacity. Leave unset when the product is digital, the weight is unknown, or the source does not clearly identify product weight.",
       "type": ["number", "null"],

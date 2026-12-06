@@ -1,5 +1,40 @@
 {
   "opendb_id": "2dbc4e14-67a1-4ce4-80c4-90a29cca18bf",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD B850",
@@ -150,7 +185,7 @@
   "metadata": {
     "name": "ASUS TUF GAMING B850-PRO WIFI7 W NEO",
     "manufacturer": "ASUS",
-    "part_numbers": ["TUF-GAMING-B850-PRO-WIFI7-W-NEO", "90MB1NW0-M0VAY0", "90MB1NW0-M0EAY0"],
+    "part_numbers": ["90MB1NW0-M0EAY0", "90MB1NW0-M0VAY0", "TUF-GAMING-B850-PRO-WIFI7-W-NEO"],
     "series": "TUF GAMING",
     "variant": "B850-PRO WIFI7 W NEO",
     "releaseYear": 2025,
@@ -160,7 +195,7 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-pro-wifi7-w-neo/"
   },
   "identifiers": {
-    "version": 2,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
@@ -186,11 +221,6 @@
         "type": "mpn",
         "value": "90MB1NW0-M0VAY0",
         "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "TUF GAMING B850-PRO WIFI7 W NEO",
-        "region": "us"
       },
       {
         "type": "mpn",

@@ -1,5 +1,26 @@
 {
   "opendb_id": "c9f8ee05-c52d-4869-a538-cdce248df241",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel H110",
@@ -59,7 +80,7 @@
   "metadata": {
     "name": "ASUS H110 M-C/CSM LGA1151 DDR4 Micro ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["H110M-C", "CSM"],
+    "part_numbers": ["CSM", "H110M-C"],
     "series": "ASUS",
     "variant": ""
   },

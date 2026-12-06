@@ -1,5 +1,40 @@
 {
   "opendb_id": "65c19c77-488e-4298-9890-594ccd1e58fa",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "ATX",
   "chipset": "Intel Z890",
@@ -154,10 +189,10 @@
     "name": "MSI PRO Z890-A WIFI",
     "manufacturer": "MSI",
     "part_numbers": [
-      "PRO Z890-A WIFI",
       "7E32-002R",
+      "911-7E32-004",
       "MSI PRO Z890-A WiFi ProSeries",
-      "911-7E32-004"
+      "PRO Z890-A WIFI"
     ],
     "series": "PRO",
     "variant": "Z890-A WIFI",
@@ -168,7 +203,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/PRO-Z890-A-WIFI"
   },
   "identifiers": {
-    "version": 2,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
@@ -209,11 +244,6 @@
         "type": "mpn",
         "value": "PRO Z890-A WIFI",
         "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "Z890AWIFI",
-        "region": "all"
       },
       {
         "type": "upc",

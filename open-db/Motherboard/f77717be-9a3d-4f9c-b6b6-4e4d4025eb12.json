@@ -1,5 +1,40 @@
 {
   "opendb_id": "f77717be-9a3d-4f9c-b6b6-4e4d4025eb12",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "ATX",
   "chipset": "Intel Z590",
@@ -96,14 +131,14 @@
   "metadata": {
     "name": "ROG MAXIMUS XIII HERO",
     "manufacturer": "ASUS",
-    "part_numbers": ["ROG MAXIMUS XIII HERO", "90MB15X0-M0AAY0"],
+    "part_numbers": ["90MB15X0-M0AAY0", "ROG MAXIMUS XIII HERO"],
     "series": "ROG Maximus",
     "variant": "XIII HERO",
     "releaseYear": 2021
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -113,11 +148,6 @@
       {
         "type": "mpn",
         "value": "90MB15X0-M0AAY0",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "ROG MAXIMUS XIII HER",
         "region": "all"
       },
       {

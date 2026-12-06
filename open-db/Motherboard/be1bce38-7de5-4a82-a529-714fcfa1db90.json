@@ -1,5 +1,26 @@
 {
   "opendb_id": "be1bce38-7de5-4a82-a529-714fcfa1db90",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel H610",
@@ -75,7 +96,7 @@
   "metadata": {
     "name": "ASRock H610 M-HDV/M.2 DDR4 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["H610M-HDV", "M.2", "90-MXBH60-A0UAYZ"],
+    "part_numbers": ["90-MXBH60-A0UAYZ", "H610M-HDV", "M.2"],
     "series": "H610",
     "variant": ""
   },

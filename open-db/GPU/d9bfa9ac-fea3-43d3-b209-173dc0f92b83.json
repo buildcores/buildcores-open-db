@@ -14,7 +14,7 @@
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": ["RGB", "ARGB"],
+  "lighting": ["ARGB"],
   "length": 332.1,
   "case_expansion_slot_width": 3,
   "total_slot_width": 4,
@@ -26,6 +26,26 @@
     "hdmi_2_1b": 1,
     "displayport_2_1_b": 3
   },
+  "display_outputs": [
+    {
+      "id": "a36d27cc-b31d-44e6-8d79-ac4ac4f6b6af",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "e51befd9-333b-4975-a74f-fe927a7bb27f",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "ZOTAC GAMING GeForce RTX 5070 Ti AMP Extreme INFINITY ULTRA",
     "manufacturer": "Zotac",

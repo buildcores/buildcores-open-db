@@ -1,5 +1,26 @@
 {
   "opendb_id": "06924f1a-9f50-4ad4-8057-cde3d0525db7",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Mini-ITX",
   "chipset": "AMD B850",
@@ -154,14 +175,8 @@
     "manufacturer_url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-i-gaming-wifi7-w/spec/"
   },
   "identifiers": {
-    "version": 1,
-    "identifiers": [
-      {
-        "type": "mpn",
-        "value": "rog-strix-b850-i-gaming-wifi7-w",
-        "region": "all"
-      }
-    ],
+    "version": 2,
+    "identifiers": [],
     "retailer_listings": []
   }
 }

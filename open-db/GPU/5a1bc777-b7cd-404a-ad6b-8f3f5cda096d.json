@@ -7,7 +7,7 @@
   "core_boost_clock": 2730,
   "memory": 16,
   "memory_type": "GDDR7",
-  "effective_memory_clock": 30000,
+  "effective_memory_clock": 1875,
   "memory_bus": 256,
   "tdp": 360,
   "interface": "PCIe 5.0 x16",
@@ -16,7 +16,7 @@
   "lighting": ["None"],
   "length": 348,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 3.6,
+  "total_slot_width": 4,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_12VHPWR": 1
@@ -25,6 +25,26 @@
     "hdmi_2_1b": 2,
     "displayport_2_1_b": 3
   },
+  "display_outputs": [
+    {
+      "id": "f6ae16b1-d776-4064-8d4a-5bb802b9ab2f",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "e529a74e-a6f9-47f9-8123-88e6850d47fe",
+      "connector": "displayport",
+      "count": 2,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "ASUS TUF Gaming GeForce RTX 5080 16GB GDDR7 BTF Edition",
     "manufacturer": "ASUS",

@@ -1,42 +1,53 @@
 {
   "opendb_id": "a8739852-507f-422e-9069-ed8799d21bc2",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z690",
   "memory": {
-    "max": 96,
+    "max": 128,
     "ram_type": "DDR5",
     "slots": 2
   },
   "color": ["BLACK", "GREY"],
-  "lighting": [],
+  "lighting": ["RGB", "ARGB"],
   "pcie_slots": [
     {
-      "gen": "4.0",
+      "gen": "5.0",
       "quantity": 1,
       "lanes": 16
     }
   ],
   "m2_slots": [
     {
-      "size": "2260-2280",
+      "size": "2260/2280",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 4.0 x4/x2"
     },
     {
-      "size": "2280",
+      "size": "2242/2260/2280",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2242-2260",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 4.0 x4/x2"
     }
   ],
   "storage_devices": {
@@ -50,40 +61,119 @@
       "controller": "Intel"
     }
   ],
+  "wireless_networking": "Wifi 6",
   "usb_headers": {
     "usb_2_0": 1,
     "usb_3_2_gen_1": 1,
-    "usb_3_2_gen_2": 1,
     "usb_3_2_gen_2x2": 0,
     "usb_4": 0
   },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 2,
+    "pump": 1
+  },
+  "rgb_headers": {
+    "argb_5v": 1,
+    "rgb_12v": 1
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
   "power_connectors": {
-    "cpu_power": []
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin"]
   },
   "ecc_support": false,
   "raid_support": true,
   "back_connect_connectors": false,
   "bios_features": {
-    "flashback": false,
+    "flashback": true,
     "clear_cmos": false
   },
   "audio": {
-    "chipset": "Realtek",
+    "chipset": "Realtek ALC4080",
     "channels": "7.1"
   },
-  "back_panel_ports": ["1 x 2.5 Gb/s (Intel)"],
+  "back_panel_ports": [
+    "2 x SMA antenna connectors (2T2R)",
+    "1 x DisplayPort",
+    "1 x HDMI port",
+    "1 x USB Type-C® port, with USB 3.2 Gen 2x2 support",
+    "3 x USB 3.2 Gen 2 Type-A ports (red)",
+    "2 x USB 3.2 Gen 1 ports",
+    "2 x USB 2.0/1.1 ports",
+    "1 x Q-Flash Plus button",
+    "1 x RJ-45 port",
+    "2 x audio jacks"
+  ],
+  "display_outputs": [
+    {
+      "id": "09287aa0-be99-4b85-a4bd-52c4865031d9",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "88dd60cc-d48f-4be4-ac9d-717a29b2fffa",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires Intel CPU with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "71ac0edf-ec28-4e04-91cd-22d85c98034d",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "c91be01f-7a01-4a50-8ae2-730c9f8bc32b",
+          "resolution": {
+            "horizontalRes": 5120,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires Intel CPU with integrated graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "Gigabyte Z690I AORUS ULTRA DDR5 Mini ITX",
     "manufacturer": "Gigabyte",
     "part_numbers": ["Z690I AORUS ULTRA", "Z690I AORUS ULTRA (rev. 1.0)"],
     "series": "AORUS",
     "variant": "Z690I ULTRA",
+    "releaseYear": 2021,
     "manufacturer_color": "Black/Grey"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.gigabyte.com/ph/Motherboard/Z690I-AORUS-ULTRA-rev-10/sp"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
+      {
+        "type": "gtin",
+        "value": "04719331829940",
+        "region": "all"
+      },
       {
         "type": "mpn",
         "value": "Z690I AORUS ULTRA",
@@ -95,6 +185,21 @@
         "region": "all"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B09NMGPN4Q",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SIAGBAKRU9657",
+        "pricing_enabled": true,
+        "verified": true
+      }
+    ]
   }
 }

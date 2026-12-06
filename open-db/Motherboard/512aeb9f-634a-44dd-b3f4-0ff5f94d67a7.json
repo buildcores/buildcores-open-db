@@ -1,5 +1,26 @@
 {
   "opendb_id": "512aeb9f-634a-44dd-b3f4-0ff5f94d67a7",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B850",
@@ -149,16 +170,11 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850m-k/techspec/"
   },
   "identifiers": {
-    "version": 2,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
         "value": "4711636005517",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1LV0-M0EAY0",
         "region": "us"
       },
       {

@@ -1,5 +1,40 @@
 {
   "opendb_id": "633c7b6f-f588-4642-8f66-ecf7c54df2b3",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
@@ -128,14 +163,8 @@
     "manufacturer_url": "https://www.asrock.com/MB/Intel/B760M-CW/index.us.asp"
   },
   "identifiers": {
-    "version": 2,
-    "identifiers": [
-      {
-        "type": "mpn",
-        "value": "B760M-CW",
-        "region": "all"
-      }
-    ],
+    "version": 3,
+    "identifiers": [],
     "retailer_listings": []
   }
 }

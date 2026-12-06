@@ -1,5 +1,40 @@
 {
   "opendb_id": "7d73aa47-5c39-4510-9839-7e88d09237e0",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "ATX",
   "chipset": "Intel Z590",
@@ -91,14 +126,14 @@
   "metadata": {
     "name": "MSI MAG Z590 TOMAHAWK WIFI LGA 1200 ATX Motherboard",
     "manufacturer": "MSI",
-    "part_numbers": ["911-7D08-015", "Z590TAMAWIFI", "MAG Z590 TOMAHAWK WIFI"],
+    "part_numbers": ["911-7D08-015", "MAG Z590 TOMAHAWK WIFI", "Z590TAMAWIFI"],
     "series": "MAG",
     "variant": "Z590 TOMAHAWK WIFI",
     "releaseYear": 2021
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -108,11 +143,6 @@
       {
         "type": "mpn",
         "value": "911-7D08-015",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "MAG Z590 TOMAHAWK WI",
         "region": "all"
       },
       {

@@ -1,5 +1,40 @@
 {
   "opendb_id": "3eca5a17-4c96-42b4-8c00-ae4813796c18",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "ATX",
   "chipset": "AMD X470",
@@ -89,14 +124,14 @@
   "metadata": {
     "name": "X470 AORUS GAMING 5 WIFI",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["X470 AORUS GAMING 5 WIFI", "N82E16813145059R"],
+    "part_numbers": ["N82E16813145059R", "X470 AORUS GAMING 5 WIFI"],
     "series": "AORUS",
     "variant": null,
     "releaseYear": 2018
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -106,11 +141,6 @@
       {
         "type": "mpn",
         "value": "N82E16813145059R",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "X470 AORUS GAM5 WIFI",
         "region": "all"
       },
       {

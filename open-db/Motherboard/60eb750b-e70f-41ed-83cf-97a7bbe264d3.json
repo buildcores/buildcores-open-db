@@ -1,5 +1,26 @@
 {
   "opendb_id": "60eb750b-e70f-41ed-83cf-97a7bbe264d3",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel H610",
@@ -75,7 +96,7 @@
   "metadata": {
     "name": "MSI H610 PRO H610M-G LGA1700 DDR5 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO H610M-G", "7D46-075R", "7D46-075", "911-7D46-075"],
+    "part_numbers": ["7D46-075", "7D46-075R", "911-7D46-075", "PRO H610M-G"],
     "series": "H610",
     "variant": ""
   },

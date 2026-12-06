@@ -1,5 +1,26 @@
 {
   "opendb_id": "dce835fb-6bdd-46c3-93a1-6eb14e11f029",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "ATX",
   "chipset": "Intel Z790",
@@ -105,7 +126,7 @@
   "metadata": {
     "name": "Asus Z790 ROG MAXIMUS Z790 APEX DDR5 ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["ROG MAXIMUS Z790 APEX", "90MB1CF0-M0EAY0", "90MB1CF0-M0UAY0"],
+    "part_numbers": ["90MB1CF0-M0EAY0", "90MB1CF0-M0UAY0", "ROG MAXIMUS Z790 APEX"],
     "series": "ROG",
     "variant": "MAXIMUS Z790 APEX",
     "manufacturer_color": "White / Silver"

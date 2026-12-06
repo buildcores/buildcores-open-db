@@ -1,5 +1,26 @@
 {
   "opendb_id": "acdd6a16-9110-4342-9776-ad72176322cf",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "ATX",
   "chipset": "Intel Z390",
@@ -80,7 +101,7 @@
   "metadata": {
     "name": "Asus Z390 ROG MAXIMUS XI APEX LGA1151 DDR4 ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["ROG MAXIMUS XI APEX", "Maximus XI Apex"],
+    "part_numbers": ["Maximus XI Apex", "ROG MAXIMUS XI APEX"],
     "series": "Z390",
     "variant": ""
   },

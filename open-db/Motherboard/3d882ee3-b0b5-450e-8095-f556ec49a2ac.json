@@ -1,5 +1,26 @@
 {
   "opendb_id": "3d882ee3-b0b5-450e-8095-f556ec49a2ac",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Mini-ITX",
   "chipset": "AMD B550",
@@ -124,21 +145,11 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/MPG-B550I-GAMING-EDGE-MAX-WIFI/Overview"
   },
   "identifiers": {
-    "version": 2,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
         "value": "0656942161981",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "B550IGEDWIFIMAX-cr",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "MPG B550I Gaming Edge MAX WiFi",
         "region": "us"
       },
       {

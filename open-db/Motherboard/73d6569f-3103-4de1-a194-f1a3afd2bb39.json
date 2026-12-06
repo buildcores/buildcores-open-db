@@ -1,5 +1,26 @@
 {
   "opendb_id": "73d6569f-3103-4de1-a194-f1a3afd2bb39",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B650",
@@ -115,11 +136,11 @@
     "name": "ASRock B650M-HDV/M.2 AM5 DDR5 Micro-ATX",
     "manufacturer": "ASRock",
     "part_numbers": [
-      "B650M-HDV",
-      "M.2",
       "90-MXBLA0-A0UAYZ",
+      "B650M-HDV",
       "B650M-HDV/M.2",
-      "B650M-HDV/M.2 White"
+      "B650M-HDV/M.2 White",
+      "M.2"
     ],
     "series": "Default",
     "variant": "B650M-HDV/M.2",

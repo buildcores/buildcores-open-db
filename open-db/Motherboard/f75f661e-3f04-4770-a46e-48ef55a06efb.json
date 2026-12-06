@@ -1,5 +1,26 @@
 {
   "opendb_id": "f75f661e-3f04-4770-a46e-48ef55a06efb",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z690",
@@ -150,7 +171,7 @@
     "manufacturer_url": "https://www.gigabyte.com/Motherboard/Z690I-AORUS-ULTRA-LITE-DDR4-rev-10/sp"
   },
   "identifiers": {
-    "version": 2,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
@@ -160,11 +181,6 @@
       {
         "type": "ean",
         "value": "0889523032800",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "Z690I",
         "region": "us"
       },
       {

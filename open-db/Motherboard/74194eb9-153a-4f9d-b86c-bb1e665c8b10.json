@@ -1,5 +1,40 @@
 {
   "opendb_id": "74194eb9-153a-4f9d-b86c-bb1e665c8b10",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "ATX",
   "chipset": "AMD B450",
@@ -80,13 +115,13 @@
   "metadata": {
     "name": "Asus B450 ROG STRIX F GAMING II DDR4 ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["ROG STRIX B450-F GAMING II", "90MB15V0-M0EAY0", "ROG STRIX B450-F Gaming II"],
+    "part_numbers": ["90MB15V0-M0EAY0", "ROG STRIX B450-F GAMING II", "ROG STRIX B450-F Gaming II"],
     "series": "B450",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -106,11 +141,6 @@
       {
         "type": "mpn",
         "value": "ROG STRIX B450-F GAMING II",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "STRIXB450-FGAMING II",
         "region": "all"
       },
       {

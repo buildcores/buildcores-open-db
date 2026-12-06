@@ -1,5 +1,26 @@
 {
   "opendb_id": "ae88902f-f52c-4c12-b333-c352e9539b62",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Mini-ITX",
   "chipset": "AMD B650",
@@ -100,7 +121,7 @@
   "metadata": {
     "name": "MSI MPG B650I EDGE WIFI AM5 DDR5 Mini-ITX",
     "manufacturer": "MSI",
-    "part_numbers": ["MPG B650I EDGE WIFI", "7D73-001R", "B650I EDGE WIFI", "B650IEDGEWIFI"],
+    "part_numbers": ["7D73-001R", "B650I EDGE WIFI", "B650IEDGEWIFI", "MPG B650I EDGE WIFI"],
     "series": "MPG",
     "variant": "B650I EDGE WIFI",
     "releaseYear": 2022,

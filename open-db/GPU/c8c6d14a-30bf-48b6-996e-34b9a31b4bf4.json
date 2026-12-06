@@ -1,24 +1,27 @@
 {
   "opendb_id": "c8c6d14a-30bf-48b6-996e-34b9a31b4bf4",
+  "weight": 1242,
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 7700 XT",
   "core_count": 3456,
-  "core_base_clock": 1700,
+  "core_base_clock": 1784,
   "core_boost_clock": 2599,
   "memory": 12,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
+  "effective_memory_clock": 2250,
+  "memory_bus": 192,
   "tdp": 245,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "FreeSync",
   "color": ["WHITE"],
-  "lighting": [],
+  "lighting": ["ARGB"],
   "length": 304,
-  "total_slot_width": 3,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.8,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
-    "pcie_8_pin": 0,
+    "pcie_8_pin": 2,
     "pcie_12VHPWR": 0,
     "pcie_12V_2x6": 0
   },
@@ -31,22 +34,50 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "e18d80c1-4460-41c4-8fd1-f3621ef9a2e7",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "41baf47b-06e2-4c7e-938a-35513e261762",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "ASRock Steel Legend OC Radeon RX 7700 XT 12GB GDDR6 White",
     "manufacturer": "ASRock",
     "part_numbers": [],
     "series": "Steel Legend",
     "variant": "OC",
+    "releaseYear": 2023,
     "manufacturer_color": "White"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207700%20XT%20Steel%20Legend%2012GB%20OC/index.asp"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
         "value": "4710483943621",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4710483943621",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -57,6 +88,11 @@
         "type": "mpn",
         "value": "RX7700XT SL 12GO",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "RX7700XT SL 12GO",
+        "region": "us"
       }
     ],
     "retailer_listings": [
@@ -213,6 +249,13 @@
         "source_product_id": "3016403",
         "pricing_enabled": true,
         "verified": false
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814930108",
+        "pricing_enabled": true,
+        "verified": true
       },
       {
         "source": "quzo",

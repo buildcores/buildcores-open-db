@@ -1,5 +1,26 @@
 {
   "opendb_id": "d9df592f-d2db-4870-a0d0-cb93933e12cf",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel B365",
@@ -70,7 +91,7 @@
   "metadata": {
     "name": "MSI B365 M-PRO-VH DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["B365M PRO-VH", "7C31-004R"],
+    "part_numbers": ["7C31-004R", "B365M PRO-VH"],
     "series": "B365",
     "variant": ""
   },

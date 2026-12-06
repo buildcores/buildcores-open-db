@@ -1,5 +1,26 @@
 {
   "opendb_id": "665637de-a144-4c13-87ae-cea2a6f460fc",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "ATX",
   "chipset": "Intel Z890",
@@ -135,7 +156,7 @@
     "manufacturer_url": "https://rog.asus.com/ph/motherboards/rog-maximus/rog-maximus-z890-apex/spec/"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -145,16 +166,6 @@
       {
         "type": "ean",
         "value": "4711387754290",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1IP0-M0AAY0",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1IP0-M0EAY0",
         "region": "all"
       },
       {

@@ -1,5 +1,26 @@
 {
   "opendb_id": "171db910-9c1c-4029-b2f6-e56b335ca65a",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
@@ -131,7 +152,7 @@
     "manufacturer_url": "https://www.asrock.com/MB/Intel/B760M-H2M.2/index.asp"
   },
   "identifiers": {
-    "version": 2,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
@@ -142,31 +163,6 @@
         "type": "ean",
         "value": "4710483944215",
         "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "90-MXBN00-A0UAYZ",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "B760M-H2",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "B760M-H2/M.2",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "B760M-H2/M.2",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "M.2",
-        "region": "all"
       }
     ],
     "retailer_listings": [

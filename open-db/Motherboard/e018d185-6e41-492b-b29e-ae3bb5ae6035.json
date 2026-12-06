@@ -1,5 +1,40 @@
 {
   "opendb_id": "e018d185-6e41-492b-b29e-ae3bb5ae6035",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B850",
@@ -9,7 +44,7 @@
     "slots": 4
   },
   "color": ["BLACK"],
-  "lighting": ["ARGB"],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -24,7 +59,12 @@
   ],
   "m2_slots": [
     {
-      "size": "2260-2280",
+      "size": "2280/2260",
+      "key": "M",
+      "interface": "PCIe 5.0 x4"
+    },
+    {
+      "size": "2280/2260",
       "key": "M",
       "interface": "PCIe 5.0 x4"
     },
@@ -32,11 +72,6 @@
       "size": "2280",
       "key": "M",
       "interface": "PCIe 4.0 x2"
-    },
-    {
-      "size": "2260-2280",
-      "key": "M",
-      "interface": "PCIe 5.0 x4"
     }
   ],
   "storage_devices": {
@@ -53,7 +88,6 @@
   "usb_headers": {
     "usb_2_0": 2,
     "usb_3_2_gen_1": 1,
-    "usb_3_2_gen_2": 1,
     "usb_3_2_gen_2x2": 0,
     "usb_4": 0,
     "usb_4_80g": 0
@@ -69,8 +103,8 @@
     "rgb_12v": 1
   },
   "front_panel_headers": {
-    "power_button": false,
-    "reset_button": false,
+    "power_button": true,
+    "reset_button": true,
     "power_led": true,
     "hdd_led": true
   },
@@ -86,7 +120,7 @@
     "clear_cmos": true
   },
   "audio": {
-    "chipset": "Realtek",
+    "chipset": "Realtek® ALC4080 Codec",
     "channels": "7.1"
   },
   "back_panel_ports": [
@@ -101,26 +135,44 @@
     "2 x Audio jacks",
     "1 x Optical S/PDIF Out"
   ],
+  "display_outputs": [
+    {
+      "id": "c12bebb7-4243-4f94-9868-ab29194971e6",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "a2408bd7-a88f-49e0-aa92-09ca294f3ea6",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires AMD Ryzen processor with integrated graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI B850M MAG MORTAR AM5 DDR5 Micro ATX",
     "manufacturer": "MSI",
     "part_numbers": [],
     "series": "MAG",
     "variant": "B850M MORTAR",
+    "releaseYear": 2025,
     "manufacturer_color": "Black"
   },
   "general_product_information": {
     "manufacturer_url": "https://www.msi.com/Motherboard/MAG-B850M-MORTAR/"
   },
   "identifiers": {
-    "version": 1,
-    "identifiers": [
-      {
-        "type": "mpn",
-        "value": "MAG B850M MORTAR",
-        "region": "all"
-      }
-    ],
+    "version": 2,
+    "identifiers": [],
     "retailer_listings": []
   }
 }

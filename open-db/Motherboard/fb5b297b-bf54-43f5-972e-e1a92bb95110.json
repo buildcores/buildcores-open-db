@@ -1,5 +1,40 @@
 {
   "opendb_id": "fb5b297b-bf54-43f5-972e-e1a92bb95110",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "ATX",
   "chipset": "Intel Z490",
@@ -92,13 +127,13 @@
   "metadata": {
     "name": "Asus Z490 ROG MAXIMUS XII HERO (WI-FI) DDR4 ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["ROG MAXIMUS XII HERO (WI-FI)", "90MB12R0-M0EAY0", "MAXIMUS XII HERO (WI-FI)"],
+    "part_numbers": ["90MB12R0-M0EAY0", "MAXIMUS XII HERO (WI-FI)", "ROG MAXIMUS XII HERO (WI-FI)"],
     "series": "Z490",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -113,11 +148,6 @@
       {
         "type": "mpn",
         "value": "MAXIMUS XII HERO (WI-FI)",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "ROG MAXIMUS 12 HEROW",
         "region": "all"
       },
       {

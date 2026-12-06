@@ -1,5 +1,26 @@
 {
   "opendb_id": "4f7ca298-6e47-4f84-b1af-da20d742ae8f",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Mini-ITX",
   "chipset": "Intel H610",
@@ -65,7 +86,7 @@
   "metadata": {
     "name": "ASRock H610 M-ITX/ac LGA1700 DDR4 Mini ITX",
     "manufacturer": "ASRock",
-    "part_numbers": ["H610M-ITX", "ac", "90-MXBHL0-A0UAYZ"],
+    "part_numbers": ["90-MXBHL0-A0UAYZ", "H610M-ITX", "ac"],
     "series": "H610",
     "variant": ""
   },

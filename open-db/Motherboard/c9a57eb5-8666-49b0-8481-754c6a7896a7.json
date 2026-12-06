@@ -1,5 +1,26 @@
 {
   "opendb_id": "c9a57eb5-8666-49b0-8481-754c6a7896a7",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Micro ATX",
   "chipset": "Intel H410",
@@ -75,7 +96,7 @@
   "metadata": {
     "name": "MSI H410 M-A PRO DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["H410M-A PRO", "7C89-008R"],
+    "part_numbers": ["7C89-008R", "H410M-A PRO"],
     "series": "H410",
     "variant": ""
   },

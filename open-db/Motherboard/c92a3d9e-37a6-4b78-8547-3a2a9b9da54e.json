@@ -1,5 +1,26 @@
 {
   "opendb_id": "c92a3d9e-37a6-4b78-8547-3a2a9b9da54e",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B660",
@@ -85,7 +106,7 @@
   "metadata": {
     "name": "ASRock B660 M-HDV DDR4 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["B660M-HDV", "90-MXBH40-A0UAYZ"],
+    "part_numbers": ["90-MXBH40-A0UAYZ", "B660M-HDV"],
     "series": "B660",
     "variant": ""
   },

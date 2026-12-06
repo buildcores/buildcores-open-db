@@ -1,5 +1,40 @@
 {
   "opendb_id": "fd194900-e748-4658-87a9-86f866c9bd2b",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "ATX",
   "chipset": "Intel Z590",
@@ -90,13 +125,13 @@
   "metadata": {
     "name": "Asus Z590 WIFI GUNDAM EDITION DDR4 ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["Z590 WIFI GUNDAM EDITION", "90MB1830-M0EAY0", "90MB1830-M0AAY0"],
+    "part_numbers": ["90MB1830-M0AAY0", "90MB1830-M0EAY0", "Z590 WIFI GUNDAM EDITION"],
     "series": "Z590",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -111,11 +146,6 @@
       {
         "type": "mpn",
         "value": "90MB1830-M0EAY0",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "Z590 WIFI GUNDAM EDI",
         "region": "all"
       },
       {

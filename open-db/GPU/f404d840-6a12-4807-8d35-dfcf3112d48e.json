@@ -1,5 +1,6 @@
 {
   "opendb_id": "f404d840-6a12-4807-8d35-dfcf3112d48e",
+  "weight": 1690,
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 9070 GRE",
   "core_count": 3072,
@@ -7,15 +8,16 @@
   "core_boost_clock": 2790,
   "memory": 12,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 18000,
+  "effective_memory_clock": 2250,
   "memory_bus": 192,
   "tdp": 220,
   "interface": "PCIe 5.0 x16",
   "frame_sync": "FreeSync",
   "color": ["WHITE"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 301,
-  "total_slot_width": 2,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 3.5,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -37,6 +39,26 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "51ca5aab-d767-472c-b7a1-c886f994d329",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "73270740-f0ac-49f0-bb41-345c7b9b9c0a",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "XFX Swift Radeon RX 9070 GRE White Triple Fan Gaming Edition 12GB GDDR6",
     "manufacturer": "XFX",
@@ -46,9 +68,11 @@
     "releaseYear": 2026,
     "manufacturer_color": "White"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.xfxforce.com/shop/xfx-swift-amd-radeon-rx-9070gre-white-triple-fan-gaming-edition"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -239,13 +263,6 @@
         "source_product_id": "3832198",
         "pricing_enabled": true,
         "verified": false
-      },
-      {
-        "source": "walmart",
-        "channel": "us",
-        "source_product_id": "20302512152",
-        "pricing_enabled": true,
-        "verified": true
       }
     ]
   }

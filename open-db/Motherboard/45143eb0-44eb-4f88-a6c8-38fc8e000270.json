@@ -1,5 +1,40 @@
 {
   "opendb_id": "45143eb0-44eb-4f88-a6c8-38fc8e000270",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "ATX",
   "chipset": "Intel Z790",
@@ -162,7 +197,7 @@
   "metadata": {
     "name": "MSI Z790 GAMING PLUS WIFI7 DDR5 ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["Z790 GAMING PLUS WIFI7", "911-7E06-028"],
+    "part_numbers": ["911-7E06-028", "Z790 GAMING PLUS WIFI7"],
     "series": "GAMING",
     "variant": "Z790 PLUS WIFI7",
     "releaseYear": 2024,
@@ -172,11 +207,16 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/Z790-GAMING-PLUS-WIFI7/Overview"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
         "value": "0824142369197",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "911-7E06-028",
         "region": "all"
       },
       {

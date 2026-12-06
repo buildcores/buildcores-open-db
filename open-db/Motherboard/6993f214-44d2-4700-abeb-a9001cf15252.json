@@ -1,5 +1,26 @@
 {
   "opendb_id": "6993f214-44d2-4700-abeb-a9001cf15252",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Mini-ITX",
   "chipset": "AMD X570",
@@ -148,7 +169,7 @@
     "manufacturer_url": "https://rog.asus.com/ph/motherboards/rog-strix/rog-strix-x570-i-gaming-model/"
   },
   "identifiers": {
-    "version": 2,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
@@ -159,26 +180,6 @@
         "type": "ean",
         "value": "0192876487594",
         "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1140-M0EAY0",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "ROG Strix X570-I Gaming",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "ROG Strix X570-I Gaming",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "STRIX X570-I GAMING",
-        "region": "all"
       },
       {
         "type": "upc",

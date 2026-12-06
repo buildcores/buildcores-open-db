@@ -1,5 +1,40 @@
 {
   "opendb_id": "77ec8d68-a6f5-422c-afa6-350cdd59c351",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "ATX",
   "chipset": "AMD X470",
@@ -92,14 +127,14 @@
   "metadata": {
     "name": "ASUS ROG Crosshair VII Hero (Wi-Fi) AMD Ryzen 2 AM4 DDR4 M.2 USB 3.1 Gen2 ATX X470 Motherboard",
     "manufacturer": "ASUS",
-    "part_numbers": ["ROG Crosshair VII Hero (Wi-Fi)", "B07C5JKH91"],
+    "part_numbers": ["B07C5JKH91", "ROG Crosshair VII Hero (Wi-Fi)"],
     "series": "ROG Crosshair",
     "variant": "VII Hero (Wi-Fi)",
     "releaseYear": 2018
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -109,11 +144,6 @@
       {
         "type": "mpn",
         "value": "B07C5JKH91",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "ROG Cro VII Hero wif",
         "region": "all"
       },
       {

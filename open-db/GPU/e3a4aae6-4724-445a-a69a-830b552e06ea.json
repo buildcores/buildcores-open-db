@@ -1,5 +1,6 @@
 {
   "opendb_id": "e3a4aae6-4724-445a-a69a-830b552e06ea",
+  "weight": 927,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 5070",
   "core_count": 6144,
@@ -16,7 +17,7 @@
   "lighting": ["None"],
   "length": 325,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 2,
+  "total_slot_width": 2.25,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_12V_2x6": 1
@@ -25,6 +26,40 @@
     "hdmi_2_1b": 1,
     "displayport_2_1_b": 3
   },
+  "display_outputs": [
+    {
+      "id": "40e8f33c-e24b-4275-9f21-394dea4c8c76",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "a8a24f9c-27de-4018-86f6-deec4eb180a8",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "7a914c03-5891-404a-af17-0a519ec195be",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "hdr": "supported",
+          "conditions": "Up to 8K 120Hz with DSC, Gaming VRR and HDR"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI GeForce RTX 5070 12G GAMING DUKE 3X OC WHITE",
     "manufacturer": "MSI",
@@ -34,13 +69,15 @@
     "releaseYear": 2025,
     "manufacturer_color": "White"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5070-12G-GAMING-DUKE-3X-OC-WHITE/Specification"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "mpn",
-        "value": "G5070-12D3W",
+        "value": "G5070-12D3CW",
         "region": "all"
       }
     ],

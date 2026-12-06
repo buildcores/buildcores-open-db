@@ -1,5 +1,26 @@
 {
   "opendb_id": "59a08c04-ad70-495c-8848-1d627c7150c3",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Mini-ITX",
   "chipset": "Intel B460",
@@ -80,7 +101,7 @@
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -95,11 +116,6 @@
       {
         "type": "mpn",
         "value": "ROGSTRIXB460-IGAMING",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "STRIX B460-I GAMING",
         "region": "all"
       },
       {

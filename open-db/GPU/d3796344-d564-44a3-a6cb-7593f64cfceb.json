@@ -3,20 +3,20 @@
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 7900 GRE",
   "core_count": 5120,
-  "core_base_clock": 1270,
+  "core_base_clock": 1705,
   "core_boost_clock": 2395,
   "memory": 16,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 18000,
+  "effective_memory_clock": 2250,
   "memory_bus": 256,
   "tdp": 260,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x16",
   "frame_sync": "FreeSync",
   "color": ["BLACK"],
   "lighting": ["None"],
   "length": 335,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 2,
+  "total_slot_width": 2.5,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -33,6 +33,26 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "dde165bc-c06f-43ff-b4a1-df327e656b7d",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "4f5c026f-082d-4836-983e-120ce4a11788",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "XFX Radeon RX 7900 GRE",
     "manufacturer": "XFX",
@@ -43,10 +63,10 @@
     "manufacturer_color": "Black"
   },
   "general_product_information": {
-    "manufacturer_url": "https://www.techpowerup.com/gpu-specs/xfx-rx-7900-gre.b11745"
+    "manufacturer_url": "https://www.xfxforce.com/shop/xfx-radeon-tm-rx-7900-gre"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -54,14 +74,29 @@
         "region": "all"
       },
       {
+        "type": "ean",
+        "value": "0840191502545",
+        "region": "us"
+      },
+      {
         "type": "mpn",
         "value": "RX-79GMERCB9",
         "region": "all"
       },
       {
+        "type": "mpn",
+        "value": "RX-79GMERCB9",
+        "region": "us"
+      },
+      {
         "type": "upc",
         "value": "840191502545",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "840191502545",
+        "region": "us"
       }
     ],
     "retailer_listings": [
@@ -178,6 +213,13 @@
         "verified": false
       },
       {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6580643",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
         "source": "cenowarka",
         "channel": "pl",
         "source_product_id": "3117771",
@@ -197,6 +239,13 @@
         "source_product_id": "3117771",
         "pricing_enabled": true,
         "verified": false
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814150891",
+        "pricing_enabled": true,
+        "verified": true
       },
       {
         "source": "proshop",
@@ -245,7 +294,7 @@
         "channel": "us",
         "source_product_id": "5446862497",
         "pricing_enabled": true,
-        "verified": false
+        "verified": true
       }
     ]
   }

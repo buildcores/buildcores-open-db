@@ -1,5 +1,40 @@
 {
   "opendb_id": "de33624e-6b68-41d0-b1c6-e90f1273f3af",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD B650",
@@ -80,14 +115,14 @@
   "metadata": {
     "name": "ASRock B650 PG LIGHTNING AM5 DDR5 ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["B650 PG LIGHTNING", "90-MXBK20-A0UAYZ"],
+    "part_numbers": ["90-MXBK20-A0UAYZ", "B650 PG LIGHTNING"],
     "series": "Phantom Gaming",
     "variant": "B650 Lightning",
     "manufacturer_color": "Black"
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -102,11 +137,6 @@
       {
         "type": "mpn",
         "value": "B650 PG LIGHTNING",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "PRO B550-VC",
         "region": "all"
       },
       {

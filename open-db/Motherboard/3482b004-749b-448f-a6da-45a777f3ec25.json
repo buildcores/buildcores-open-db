@@ -1,5 +1,26 @@
 {
   "opendb_id": "3482b004-749b-448f-a6da-45a777f3ec25",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD B550",
@@ -70,7 +91,7 @@
   "metadata": {
     "name": "Biostar B550 MH DDR4 Micro ATX",
     "manufacturer": "Biostar",
-    "part_numbers": ["B550MH", "4712960682627"],
+    "part_numbers": ["4712960682627", "B550MH"],
     "series": "B550",
     "variant": ""
   },

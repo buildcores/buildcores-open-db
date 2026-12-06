@@ -1,5 +1,6 @@
 {
   "opendb_id": "766971f1-2ab0-4982-8632-da2c1aaf1556",
+  "weight": 844,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 5060 Ti 16 GB",
   "core_count": 4608,
@@ -7,40 +8,79 @@
   "core_boost_clock": 2587,
   "memory": 16,
   "memory_type": "GDDR7",
-  "effective_memory_clock": 28000,
+  "effective_memory_clock": 2662,
   "memory_bus": 128,
   "tdp": 180,
-  "interface": "PCIe x16",
-  "color": ["BLACK"],
-  "lighting": [],
+  "interface": "PCIe 5.0 x8",
+  "frame_sync": "G-Sync",
+  "color": ["BLACK", "GREY"],
+  "lighting": ["ARGB"],
   "length": 300,
-  "total_slot_width": 3,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 0,
     "pcie_12VHPWR": 0,
-    "pcie_12V_2x6": 0
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
-    "displayport_2_1": 3,
+    "displayport_2_1": 0,
     "displayport_2_1a": 0,
     "displayport_1_4a": 0,
+    "displayport_2_1_b": 3,
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "ce5f90f8-fcc8-4415-a71f-55583c9f1767",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "339c2a93-c144-48e8-9890-a218a6f01ec9",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 480,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
+    },
+    {
+      "id": "a32a40be-62f2-437a-a840-60554afa8fe2",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "MSI GAMING TRIO GeForce RTX 5060 Ti 16GB GDDR7 Black",
     "manufacturer": "MSI",
     "part_numbers": [],
-    "series": "GAMING TRIO",
+    "series": "GAMIN",
+    "variant": "TRIO",
+    "releaseYear": 2025,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-Ti-16G-GAMING-TRIO/Overview"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "mpn",
@@ -48,6 +88,14 @@
         "region": "all"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "msi",
+        "channel": "us",
+        "source_product_id": "2920",
+        "pricing_enabled": true,
+        "verified": false
+      }
+    ]
   }
 }

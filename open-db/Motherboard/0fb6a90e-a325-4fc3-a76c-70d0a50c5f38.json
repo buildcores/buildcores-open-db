@@ -1,5 +1,40 @@
 {
   "opendb_id": "0fb6a90e-a325-4fc3-a76c-70d0a50c5f38",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B660",
@@ -80,13 +115,13 @@
   "metadata": {
     "name": "MSI B660M MAG BAZOOKA DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["MAG B660M BAZOOKA DDR4", "7D43-004R", "911-7D43-006", "7D43-006R"],
+    "part_numbers": ["7D43-004R", "7D43-006R", "911-7D43-006", "MAG B660M BAZOOKA DDR4"],
     "series": "B660M",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -106,11 +141,6 @@
       {
         "type": "mpn",
         "value": "911-7D43-006",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "B660MBZKAD4",
         "region": "all"
       },
       {

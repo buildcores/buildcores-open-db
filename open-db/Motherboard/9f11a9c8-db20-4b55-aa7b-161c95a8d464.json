@@ -1,5 +1,40 @@
 {
   "opendb_id": "9f11a9c8-db20-4b55-aa7b-161c95a8d464",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "ATX",
   "chipset": "Intel Z590",
@@ -92,13 +127,13 @@
   "metadata": {
     "name": "ASRock Z590 Taichi LGA1200 DDR4 ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["Z590 Taichi", "90-MXBES0-A0UAYZ", "Z590 TAICHI"],
+    "part_numbers": ["90-MXBES0-A0UAYZ", "Z590 TAICHI", "Z590 Taichi"],
     "series": "Z590",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -108,11 +143,6 @@
       {
         "type": "mpn",
         "value": "90-MXBES0-A0UAYZ",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "MEG Z590 ACE",
         "region": "all"
       },
       {

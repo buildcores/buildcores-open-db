@@ -4,7 +4,7 @@
   "chipset": "GeForce RTX 5070 Ti",
   "core_count": 8960,
   "core_base_clock": 2295,
-  "core_boost_clock": 2588,
+  "core_boost_clock": 2452,
   "memory": 16,
   "memory_type": "GDDR7",
   "effective_memory_clock": 1750,
@@ -12,11 +12,11 @@
   "tdp": 300,
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
-  "color": ["WHITE"],
+  "color": ["WHITE", "GREY"],
   "lighting": ["ARGB"],
   "length": 329,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 2.7,
+  "total_slot_width": 3.125,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_12V_2x6": 1
@@ -25,8 +25,28 @@
     "hdmi_2_1b": 2,
     "displayport_2_1_b": 3
   },
+  "display_outputs": [
+    {
+      "id": "76c23c91-100c-489b-8556-8bb59393d856",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "9fdedaea-3701-488e-badc-c644802431b5",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
-    "name": "ASUS TUF Gaming GeForce RTX™ 5070 Ti 16GB GDDR7 BTF White Edition",
+    "name": "ASUS TUF Gaming GeForce RTX 5070 Ti 16GB GDDR7 BTF White Edition",
     "manufacturer": "ASUS",
     "part_numbers": [],
     "series": "TUF Gaming",
@@ -35,11 +55,17 @@
     "manufacturer_color": "White"
   },
   "general_product_information": {
-    "manufacturer_url": "https://www.asus.com/motherboards-components/graphics-cards/tuf-gaming/tuf-rtx5070ti-16g-btf-white/"
+    "manufacturer_url": "https://www.asus.com/motherboards-components/graphics-cards/tuf-gaming/tuf-rtx5070ti-16g-btf-white/techspec/"
   },
   "identifiers": {
-    "version": 3,
-    "identifiers": [],
+    "version": 4,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "TUF-RTX5070TI-16G-BTF-WHITE",
+        "region": "all"
+      }
+    ],
     "retailer_listings": []
   }
 }

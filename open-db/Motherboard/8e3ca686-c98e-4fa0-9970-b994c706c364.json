@@ -1,5 +1,26 @@
 {
   "opendb_id": "8e3ca686-c98e-4fa0-9970-b994c706c364",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Mini-ITX",
   "chipset": "AMD B550",
@@ -71,11 +92,11 @@
     "name": "ASRock B550 Phantom Gaming-ITX/ax DDR4 Mini ITX",
     "manufacturer": "ASRock",
     "part_numbers": [
-      "B550 Phantom Gaming-ITX",
-      "ax",
       "90-MXBD40-A0UAYZ",
+      "B550 Phantom Gaming-ITX",
       "B550 Phantom Gaming-ITX/ax",
-      "TUF GAMING B550-PLUS"
+      "TUF GAMING B550-PLUS",
+      "ax"
     ],
     "series": "Phantom Gaming",
     "variant": "B550 ITX/ax",

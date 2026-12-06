@@ -1,5 +1,26 @@
 {
   "opendb_id": "38ff9056-84da-43d5-bed3-1129eddc70e0",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Mini-ITX",
   "chipset": "AMD A620A",
@@ -104,7 +125,7 @@
   "metadata": {
     "name": "ASROCK A620AI WIFI AM5 DDR5 MINI ITX",
     "manufacturer": "ASRock",
-    "part_numbers": ["A620AI WiFi", "90-MXBT50-A0UAYAZ"],
+    "part_numbers": ["90-MXBT50-A0UAYAZ", "A620AI WiFi"],
     "series": "Default",
     "variant": "A620AI WIFI",
     "releaseYear": 2025,

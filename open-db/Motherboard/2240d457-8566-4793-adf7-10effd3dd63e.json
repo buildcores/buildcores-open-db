@@ -1,5 +1,26 @@
 {
   "opendb_id": "2240d457-8566-4793-adf7-10effd3dd63e",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z590",
@@ -75,13 +96,13 @@
   "metadata": {
     "name": "Asus Z590-I ROG STRIX GAMING WIFI DDR4 Mini ITX",
     "manufacturer": "ASUS",
-    "part_numbers": ["ROG STRIX Z590-I GAMING WIFI", "90MB1680-M0EAY0"],
+    "part_numbers": ["90MB1680-M0EAY0", "ROG STRIX Z590-I GAMING WIFI"],
     "series": "Z590-I",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -101,11 +122,6 @@
       {
         "type": "mpn",
         "value": "ROG STRIX Z590-I GAMING WIFI",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "STRIX Z590-I GAM WIF",
         "region": "all"
       },
       {

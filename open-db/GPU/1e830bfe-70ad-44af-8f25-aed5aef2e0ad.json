@@ -7,13 +7,13 @@
   "core_boost_clock": 2527,
   "memory": 32,
   "memory_type": "GDDR7",
-  "effective_memory_clock": 0,
+  "effective_memory_clock": 1750,
   "memory_bus": 512,
   "tdp": 600,
-  "interface": "PCIe x16",
+  "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
-  "color": [],
-  "lighting": [],
+  "color": ["BLACK"],
+  "lighting": ["None"],
   "length": 329,
   "case_expansion_slot_width": 3,
   "total_slot_width": 4,
@@ -33,14 +33,37 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "10d8c5ff-5ce5-4511-b462-cb6dc792c8e8",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "7f6b34a6-8425-427c-b252-9bbd6c5b2842",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "PNY OC GeForce RTX 5090 32 GB",
     "manufacturer": "PNY",
     "part_numbers": ["VCG509032TFXPB1-O"],
     "variant": "OC",
+    "releaseYear": 2025,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.pny.com/geforce-rtx-5090-models"
+  },
   "identifiers": {
     "version": 1,
     "identifiers": [

@@ -1,5 +1,26 @@
 {
   "opendb_id": "6de8698a-1f77-497f-b854-784165699d3c",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z590",
@@ -75,7 +96,7 @@
   "metadata": {
     "name": "Gigabyte Z590I AORUS ULTRA LGA1200 DDR4 Mini ITX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["Z590I AORUS ULTRA", "Z590I"],
+    "part_numbers": ["Z590I", "Z590I AORUS ULTRA"],
     "series": "Z590I",
     "variant": ""
   },

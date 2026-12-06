@@ -1,5 +1,40 @@
 {
   "opendb_id": "b6abf5f9-b567-4556-9bc5-682292c97883",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD B850",
@@ -9,7 +44,7 @@
     "slots": 4
   },
   "color": ["GREY"],
-  "lighting": [],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "4.0",
@@ -34,7 +69,7 @@
       "interface": "PCIe 5.0 x4"
     },
     {
-      "size": "22110/2280",
+      "size": "2280/2260",
       "key": "M",
       "interface": "PCIe 4.0 x4"
     }
@@ -73,6 +108,9 @@
     "power_led": true,
     "hdd_led": true
   },
+  "other_headers": {
+    "com_port": 1
+  },
   "power_connectors": {
     "main_power": "24-pin",
     "cpu_power": ["8-pin", "8-pin"]
@@ -100,17 +138,62 @@
     "2 x Wi-Fi Antenna connectors",
     "3 x Audio jacks (Line-in, Line-out, Mic-in)"
   ],
+  "display_outputs": [
+    {
+      "id": "fc416982-457a-466d-89ce-6fc61233d1d1",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "7f8964ae-b0fe-4a21-a9da-921519878df7",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires processor with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "f455baea-b4fb-4fa6-93c5-b8ca8d766ad1",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "4fa208d2-5485-4fa4-b257-8b1932f4652a",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires processor with integrated graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI B850 GAMING PLUS WIFI6E AM5 DDR5 ATX",
     "manufacturer": "MSI",
     "part_numbers": [
-      "B850 GAMING PLUS WIFI6E",
       "7E80-001R",
-      "B850 Gaming Plus WIFI6E",
-      "911-7E80-001"
+      "911-7E80-001",
+      "B850 GAMING PLUS WIFI6E",
+      "B850 Gaming Plus WIFI6E"
     ],
     "series": "GAMING",
     "variant": "B850 PLUS WIFI6E",
+    "releaseYear": 2025,
     "manufacturer_color": "White",
     "last_manually_spec_verified_at": "2026-02-20T16:33:08.417Z"
   },

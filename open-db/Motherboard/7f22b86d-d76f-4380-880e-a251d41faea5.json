@@ -1,5 +1,26 @@
 {
   "opendb_id": "7f22b86d-d76f-4380-880e-a251d41faea5",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z790",
@@ -104,7 +125,7 @@
   "metadata": {
     "name": "ASRock Z790M-ITX WIFI LGA1700 DDR5 Mini-ITX",
     "manufacturer": "ASRock",
-    "part_numbers": ["Z790M-ITX WIFI", "90-MXBKE0-A0UAYZ", "Z790M ITX WIFI"],
+    "part_numbers": ["90-MXBKE0-A0UAYZ", "Z790M ITX WIFI", "Z790M-ITX WIFI"],
     "series": "Default",
     "variant": "Z790M-ITX WIFI",
     "releaseYear": 2022,

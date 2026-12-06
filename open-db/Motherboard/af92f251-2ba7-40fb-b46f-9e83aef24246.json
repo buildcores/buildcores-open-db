@@ -1,5 +1,26 @@
 {
   "opendb_id": "af92f251-2ba7-40fb-b46f-9e83aef24246",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z390",
@@ -70,7 +91,7 @@
   "metadata": {
     "name": "ASRock Z390 M-ITX/ac LGA1151 DDR4 Mini ITX",
     "manufacturer": "ASRock",
-    "part_numbers": ["Z390M-ITX", "ac", "90-MXB6Q0-A0UAYZ"],
+    "part_numbers": ["90-MXB6Q0-A0UAYZ", "Z390M-ITX", "ac"],
     "series": "Z390",
     "variant": ""
   },

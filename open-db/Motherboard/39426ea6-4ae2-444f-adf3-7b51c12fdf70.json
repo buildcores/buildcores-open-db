@@ -1,5 +1,40 @@
 {
   "opendb_id": "39426ea6-4ae2-444f-adf3-7b51c12fdf70",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "ATX",
   "chipset": "Intel Z490",
@@ -85,13 +120,13 @@
   "metadata": {
     "name": "Gigabyte Z490 UD LGA1200 DDR4 ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["Z490 UD", "GMZ49UD-00-G", "GA-Z490-UD"],
+    "part_numbers": ["GA-Z490-UD", "GMZ49UD-00-G", "Z490 UD"],
     "series": "Z490",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -111,11 +146,6 @@
       {
         "type": "mpn",
         "value": "Z490 UD",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "Z490UD",
         "region": "all"
       },
       {

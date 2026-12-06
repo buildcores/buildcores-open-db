@@ -1,5 +1,26 @@
 {
   "opendb_id": "b4b0a40b-e8c6-4b61-9eae-a533034a9e10",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel H310",
@@ -70,7 +91,7 @@
   "metadata": {
     "name": "ASRock H310 M-HDV/M.2 DDR4 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["H310M-HDV", "M.2", "90-MXB720-A0UAYZ"],
+    "part_numbers": ["90-MXB720-A0UAYZ", "H310M-HDV", "M.2"],
     "series": "H310",
     "variant": ""
   },

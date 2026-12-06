@@ -13,40 +13,78 @@
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 291.9,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
   "cooling": "3 Fans",
   "power_connectors": {
-    "pcie_8_pin": 2
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "displayport_2_1_b": 3
   },
+  "display_outputs": [
+    {
+      "id": "f5874606-1465-4474-b8db-af12a94f5530",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "23e76c1b-bb10-4716-bfe2-aea9253f03d1",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "Palit GeForce RTX 5070 Infinity 3 OC",
     "manufacturer": "Palit",
     "part_numbers": ["NE75070S19K9-GB2050S"],
-    "variant": "Infinity 3 OC",
+    "series": "Infinity 3",
+    "variant": "OC",
     "releaseYear": 2025,
     "manufacturer_color": "Black",
     "last_manually_spec_verified_at": "2025-12-01T23:32:29.024Z"
   },
   "general_product_information": {
-    "manufacturer_url": "https://www.palit.com/palit/vgapro.php?id=5465&lang=en&pn=NE75070S19K9-GB2050S&tab=ga"
+    "manufacturer_url": "https://www.palit.com/palit/vgapro.php?id=5465&lang=en&pn=NE75070S19K9-GB2050S&tab=sp"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "4710562245080",
+        "region": "us"
+      },
       {
         "type": "mpn",
         "value": "NE75070S19K9-GB2050S",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "NE75070S19K9-GB2050S",
+        "region": "us"
       }
     ],
     "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0F48VLJ9R",
+        "pricing_enabled": true,
+        "verified": true
+      },
       {
         "source": "ccl",
         "channel": "uk",

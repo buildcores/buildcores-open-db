@@ -1,5 +1,26 @@
 {
   "opendb_id": "c946b22f-f5e2-49bd-8d14-d277a3dd8400",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Mini-ITX",
   "chipset": "AMD A320",
@@ -65,7 +86,7 @@
   "metadata": {
     "name": "Asus A320 PRIME A320I-K/CSM DDR4 Mini ITX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME A320I-K", "CSM", "90MB11T0-M0AAYC", "90MB11T0-M0EAYC"],
+    "part_numbers": ["90MB11T0-M0AAYC", "90MB11T0-M0EAYC", "CSM", "PRIME A320I-K"],
     "series": "A320",
     "variant": ""
   },

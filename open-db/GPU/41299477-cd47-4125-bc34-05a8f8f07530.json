@@ -1,5 +1,6 @@
 {
   "opendb_id": "41299477-cd47-4125-bc34-05a8f8f07530",
+  "weight": 922,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 5070",
   "core_count": 6144,
@@ -16,7 +17,7 @@
   "lighting": ["None"],
   "length": 325,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 2,
+  "total_slot_width": 2.25,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_12V_2x6": 1
@@ -25,6 +26,39 @@
     "hdmi_2_1b": 1,
     "displayport_2_1_b": 3
   },
+  "display_outputs": [
+    {
+      "id": "50f58e77-2436-4ab7-aec1-2606106f1522",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "5de8f919-d331-4ecf-8ccd-e587ac32d8a1",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Up to 8K 120Hz with DSC, Gaming VRR and HDR"
+        }
+      ]
+    },
+    {
+      "id": "5e273086-cd37-473a-ae09-3f080e1858a8",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "MSI GeForce RTX 5070 12G GAMING DUKE 3X OC",
     "manufacturer": "MSI",
@@ -34,10 +68,17 @@
     "releaseYear": 2025,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5070-12G-GAMING-DUKE-3X-OC/Specification"
+  },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
+      {
+        "type": "mpn",
+        "value": "G5070-12D3C",
+        "region": "all"
+      },
       {
         "type": "mpn",
         "value": "RTX-5070-12G-GAMING-DUKE-3X-OC",

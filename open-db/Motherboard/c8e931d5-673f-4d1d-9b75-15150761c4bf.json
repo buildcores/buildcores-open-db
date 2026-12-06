@@ -1,5 +1,26 @@
 {
   "opendb_id": "c8e931d5-673f-4d1d-9b75-15150761c4bf",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Mini-ITX",
   "chipset": "Intel H570",
@@ -72,7 +93,7 @@
   "metadata": {
     "name": "ASRock H570 M-ITX/ac DDR4 Mini ITX",
     "manufacturer": "ASRock",
-    "part_numbers": ["H570M-ITX", "ac", "90-MXBEU0-A0UAYZ"],
+    "part_numbers": ["90-MXBEU0-A0UAYZ", "H570M-ITX", "ac"],
     "series": "H570",
     "variant": ""
   },

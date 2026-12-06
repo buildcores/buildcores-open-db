@@ -5,7 +5,7 @@
   "chipset": "GeForce RTX 5070 Ti",
   "core_count": 8960,
   "core_base_clock": 2295,
-  "core_boost_clock": 2452,
+  "core_boost_clock": 2467,
   "memory": 16,
   "memory_type": "GDDR7",
   "effective_memory_clock": 1750,
@@ -14,7 +14,7 @@
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
   "color": ["RED", "BLACK"],
-  "lighting": ["RGB"],
+  "lighting": ["ARGB"],
   "length": 338,
   "case_expansion_slot_width": 2,
   "total_slot_width": 3,
@@ -26,6 +26,26 @@
     "hdmi_2_1b": 1,
     "displayport_2_1_b": 3
   },
+  "display_outputs": [
+    {
+      "id": "50f89bd2-dd34-4ab2-812f-66c8b8000c29",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "6e3407bb-06c0-41a3-a7cd-8061ac92c00a",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "MSI GeForce RTX 5070 Ti 16G MLG EDITION",
     "manufacturer": "MSI",

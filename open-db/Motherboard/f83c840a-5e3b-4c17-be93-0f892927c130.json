@@ -1,5 +1,40 @@
 {
   "opendb_id": "f83c840a-5e3b-4c17-be93-0f892927c130",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "ATX",
   "chipset": "Intel Z890",
@@ -172,7 +207,7 @@
   "metadata": {
     "name": "MSI MPG Z890 CARBON WIFI",
     "manufacturer": "MSI",
-    "part_numbers": ["MPG Z890 CARBON WIFI", "7E17-001R", "911-7E17-001"],
+    "part_numbers": ["7E17-001R", "911-7E17-001", "MPG Z890 CARBON WIFI"],
     "series": "MPG",
     "variant": "Z890 CARBON WIFI",
     "releaseYear": 2024,
@@ -182,7 +217,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/MPG-Z890-CARBON-WIFI/Specification"
   },
   "identifiers": {
-    "version": 2,
+    "version": 3,
     "identifiers": [
       {
         "type": "ean",
@@ -223,11 +258,6 @@
         "type": "mpn",
         "value": "MPG Z890 CARBON WIFI",
         "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "Z890CARBONWIFI",
-        "region": "all"
       },
       {
         "type": "upc",

@@ -12,7 +12,7 @@
   "tdp": 220,
   "interface": "PCIe 5.0 x16",
   "frame_sync": "FreeSync",
-  "color": ["BLACK", "RED", "RGB"],
+  "color": ["BLACK", "RED"],
   "lighting": ["RGB"],
   "length": 340,
   "case_expansion_slot_width": 2,
@@ -38,6 +38,26 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "03d3f7f2-5c0e-49fd-8b23-c53a0e71a2af",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "641c130f-04e1-4427-b511-cc63651fb469",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "PowerColor Red Devil Radeon RX 9070 GRE 12GB GDDR6 OC",
     "manufacturer": "PowerColor",
@@ -47,7 +67,9 @@
     "releaseYear": 2026,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.powercolor.com/product-detail282.htm"
+  },
   "identifiers": {
     "version": 1,
     "identifiers": [

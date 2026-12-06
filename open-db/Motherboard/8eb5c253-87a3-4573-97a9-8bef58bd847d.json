@@ -1,5 +1,26 @@
 {
   "opendb_id": "8eb5c253-87a3-4573-97a9-8bef58bd847d",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel H610",
@@ -81,13 +102,13 @@
     "name": "Asus H610 PRIME M-A WIFI D4 DDR4 Micro ATX",
     "manufacturer": "ASUS",
     "part_numbers": [
-      "PRIME-H610M-A-WIFI-D4",
-      "90MB1C80-M0EAY0",
-      "90MB1C80-M0UAY0",
-      "90MB1C80-M0EAY1",
       "90MB1A10-M0EAY0",
+      "90MB1C80-M0EAY0",
+      "90MB1C80-M0EAY1",
+      "90MB1C80-M0UAY0",
       "H610M-K",
-      "PRIME H610M-K D4"
+      "PRIME H610M-K D4",
+      "PRIME-H610M-A-WIFI-D4"
     ],
     "series": "H610",
     "variant": ""

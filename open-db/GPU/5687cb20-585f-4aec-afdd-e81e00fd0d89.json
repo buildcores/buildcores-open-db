@@ -5,7 +5,7 @@
   "chipset": "GeForce RTX 5090",
   "core_count": 21760,
   "core_base_clock": 2017,
-  "core_boost_clock": 2407,
+  "core_boost_clock": 2482,
   "memory": 32,
   "memory_type": "GDDR7",
   "effective_memory_clock": 1750,
@@ -14,10 +14,10 @@
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
   "color": ["BLACK", "GREY"],
-  "lighting": ["RGB"],
+  "lighting": ["ARGB"],
   "length": 359,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 4,
+  "total_slot_width": 3.8,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -29,6 +29,40 @@
     "hdmi_2_1b": 1,
     "displayport_2_1": 3
   },
+  "display_outputs": [
+    {
+      "id": "6e6cd91a-4182-4e23-a235-da2e013e075d",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "c3d35734-686f-4ecf-b9fb-6ba100f24ed6",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "hdr": "supported",
+          "conditions": "8K 120 Hz with DSC; up to 4K 480 Hz"
+        }
+      ]
+    },
+    {
+      "id": "1df38f8b-74f5-4427-afb6-b9998007aae4",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "MSI GeForce RTX 5090 32G SUPRIM OC",
     "manufacturer": "MSI",
@@ -41,13 +75,26 @@
     "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5090-32G-SUPRIM-OC"
   },
   "identifiers": {
-    "version": 2,
-    "identifiers": [],
+    "version": 4,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "G5090-32SPC",
+        "region": "all"
+      }
+    ],
     "retailer_listings": [
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16814137915",
+        "source_product_id": "N82E16814137929",
+        "pricing_enabled": true,
+        "verified": true
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "15104761980",
         "pricing_enabled": true,
         "verified": true
       }

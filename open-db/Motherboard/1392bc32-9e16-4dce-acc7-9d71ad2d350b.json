@@ -1,5 +1,40 @@
 {
   "opendb_id": "1392bc32-9e16-4dce-acc7-9d71ad2d350b",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Micro ATX",
   "chipset": "Intel B560",
@@ -80,13 +115,13 @@
   "metadata": {
     "name": "MSI MAG B560M MORTAR WIFI DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["MAG B560M MORTAR WIFI", "7D17-001R"],
+    "part_numbers": ["7D17-001R", "MAG B560M MORTAR WIFI"],
     "series": "MAG",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -96,11 +131,6 @@
       {
         "type": "mpn",
         "value": "7D17-001R",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "MAG B560M MORTAR WIF",
         "region": "all"
       },
       {

@@ -13,7 +13,7 @@
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
   "color": ["WHITE"],
-  "lighting": [],
+  "lighting": ["RGB"],
   "length": 291.9,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
@@ -32,11 +32,31 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "05f856db-f596-4470-b65d-7c758bfa6b5d",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "4a3104de-bf3a-46a3-92a7-57dc245eb416",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "Palit GeForce RTX 5070 White OC",
     "manufacturer": "Palit",
     "part_numbers": ["NE75070U19K9-GB2050W"],
-    "series": "GeForce RTX 5070",
+    "series": "Default",
     "variant": "OC",
     "releaseYear": 2025,
     "manufacturer_color": "White",

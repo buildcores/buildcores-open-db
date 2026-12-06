@@ -1,5 +1,40 @@
 {
   "opendb_id": "8fb65091-546c-486b-a33e-1dfa2d249fd4",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B850",
@@ -116,11 +151,11 @@
     "name": "ASRock B850M PRO-A WIFI AM5 DDR5 Micro ATX",
     "manufacturer": "ASRock",
     "part_numbers": [
-      "B850M Pro-A WiFi",
       "90-MXBR9-A0UAYZ",
-      "90-MXBR90-A0UAYZ",
       "90-MXBR90-A0UAYAZ",
-      "B850M PRO-A WIFI"
+      "90-MXBR90-A0UAYZ",
+      "B850M PRO-A WIFI",
+      "B850M Pro-A WiFi"
     ],
     "series": "PRO",
     "variant": "B850M -A WIFI",
@@ -132,7 +167,7 @@
     "manufacturer_url": "https://www.asrock.com/mb/AMD/B850M%20Pro-A%20WiFi/index.asp#Specification"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -377,7 +412,7 @@
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813162198R",
+        "source_product_id": "N82E16813162198",
         "pricing_enabled": true,
         "verified": true
       },

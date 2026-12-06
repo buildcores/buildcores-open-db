@@ -1,5 +1,40 @@
 {
   "opendb_id": "a2e317bd-e86c-4269-a2ff-ce4cd5d267e2",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "ATX",
   "chipset": "AMD X570",
@@ -81,8 +116,8 @@
     "name": "MSI X570S MAG TOMAHAWK MAX WIFI DDR4 ATX",
     "manufacturer": "MSI",
     "part_numbers": [
-      "MAG X570S TOMAHAWK MAX WIFI",
       "7D54-001R",
+      "MAG X570S TOMAHAWK MAX WIFI",
       "X570S TOMAHAWK MAX WIFI",
       "X570STMHWIFI"
     ],
@@ -91,7 +126,7 @@
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -101,11 +136,6 @@
       {
         "type": "mpn",
         "value": "7D54-001R",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "MAG X570S TOMAHAWK M",
         "region": "all"
       },
       {

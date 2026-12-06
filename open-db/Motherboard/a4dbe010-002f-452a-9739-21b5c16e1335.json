@@ -1,5 +1,40 @@
 {
   "opendb_id": "a4dbe010-002f-452a-9739-21b5c16e1335",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "ATX",
   "chipset": "Intel Z690",
@@ -105,13 +140,13 @@
   "metadata": {
     "name": "MSI Z690 MPG CARBON WIFI DDR5 ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["MPG Z690 CARBON WIFI", "7D30-005R"],
+    "part_numbers": ["7D30-005R", "MPG Z690 CARBON WIFI"],
     "series": "Z690",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -126,11 +161,6 @@
       {
         "type": "mpn",
         "value": "MPG Z690 CARBON WIFI",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "Z690CARBWIFI",
         "region": "all"
       },
       {
