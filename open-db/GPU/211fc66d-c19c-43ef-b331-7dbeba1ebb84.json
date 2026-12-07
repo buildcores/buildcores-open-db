@@ -13,7 +13,7 @@
   "tdp": 250,
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
-  "color": ["WHITE"],
+  "color": ["WHITE", "ORANGE"],
   "lighting": ["ARGB"],
   "length": 304.4,
   "case_expansion_slot_width": 2,
@@ -34,7 +34,20 @@
       "version_label": "2.1b",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "f47e6dfa-7424-480d-8ec3-4393bbb80fb2",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 480,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "hdr": "supported"
+        }
+      ]
     },
     {
       "id": "f12ba062-4061-4fa3-bce9-90d7b0db2ae1",
@@ -43,7 +56,19 @@
       "version_label": "2.1b",
       "video_signal": "displayport",
       "transport": "native",
-      "graphics_route": "switchable"
+      "mode_claims": [
+        {
+          "id": "1a55ce92-6319-4467-a862-9c8f83868528",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 480,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "hdr": "supported"
+        }
+      ]
     }
   ],
   "metadata": {
