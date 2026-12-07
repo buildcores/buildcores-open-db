@@ -17,14 +17,14 @@
   "lighting": ["None"],
   "length": 288,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 3,
+  "total_slot_width": 2.5,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_8_pin": null,
     "pcie_12V_2x6": 1
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "displayport_2_1": null,
     "displayport_2_1_b": 3
   },
@@ -33,7 +33,7 @@
       "id": "35c2a3e2-5947-40b0-8932-25c877b265df",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.1",
+      "version_label": "2.1b",
       "video_signal": "hdmi",
       "transport": "native",
       "graphics_route": "switchable"
@@ -62,7 +62,7 @@
     "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5080-16G-INSPIRE-3X/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "mpn",
@@ -77,18 +77,11 @@
     ],
     "retailer_listings": [
       {
-        "source": "bestbuy",
-        "channel": "us",
-        "source_product_id": "6615235",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
         "source": "bhphoto",
         "channel": "us",
         "source_product_id": "MSG508016I3C",
         "pricing_enabled": true,
-        "verified": false
+        "verified": true
       }
     ]
   }

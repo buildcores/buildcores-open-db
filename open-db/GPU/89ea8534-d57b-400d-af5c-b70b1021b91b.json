@@ -12,18 +12,18 @@
   "tdp": 250,
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
-  "color": ["BLACK"],
-  "lighting": ["RGB"],
+  "color": ["BLACK", "GREY"],
+  "lighting": ["ARGB"],
   "length": 332,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 3,
+  "total_slot_width": 2.5,
   "cooling": "3 Fans",
   "power_connectors": {
-    "pcie_8_pin": 2
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
     "hdmi_2_2": 0,
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -37,7 +37,7 @@
       "id": "e506fa7d-13c3-4e48-8d92-5aacf9081233",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.1",
+      "version_label": "2.1a",
       "video_signal": "hdmi",
       "transport": "native",
       "graphics_route": "switchable"
@@ -66,7 +66,7 @@
     "manufacturer_url": "https://www.palit.com/palit/vgapro.php?id=5645&lang=en&pn=NE75070019K9-GB2050U&tab=ov"
   },
   "identifiers": {
-    "version": 1,
+    "version": 2,
     "identifiers": [
       {
         "type": "ean",
@@ -181,7 +181,7 @@
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0FF3Z655H",
+        "source_product_id": "B0FCKZJCQK",
         "pricing_enabled": true,
         "verified": true
       }
