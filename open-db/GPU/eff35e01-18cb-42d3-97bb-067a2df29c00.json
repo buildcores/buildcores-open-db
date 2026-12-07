@@ -12,14 +12,14 @@
   "tdp": 300,
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
-  "color": ["BLACK"],
-  "lighting": ["None"],
+  "color": ["BLACK", "GREY"],
+  "lighting": ["RGB"],
   "length": 304,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 3,
+  "total_slot_width": 2.5,
   "cooling": "3 Fans",
   "power_connectors": {
-    "pcie_8_pin": 2
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
     "hdmi_2_1": 1,
@@ -30,7 +30,7 @@
       "id": "10634951-e979-486c-a915-db5c2f58e68c",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.1",
+      "version_label": "2.1b",
       "video_signal": "hdmi",
       "transport": "native",
       "graphics_route": "switchable"
@@ -59,37 +59,14 @@
     "manufacturer_url": "https://www.gigabyte.com/Graphics-Card/GV-N507TEAGLE-16GD/sp#sp"
   },
   "identifiers": {
-    "version": 2,
+    "version": 3,
     "identifiers": [
-      {
-        "type": "ean",
-        "value": "0889523048559",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "GV-N507TEAGLE OC-16GD",
-        "region": "us"
-      },
       {
         "type": "mpn",
         "value": "GV-N507TEAGLE-16GD",
         "region": "all"
-      },
-      {
-        "type": "upc",
-        "value": "889523048559",
-        "region": "us"
       }
     ],
-    "retailer_listings": [
-      {
-        "source": "amazon",
-        "channel": "us",
-        "source_product_id": "B0DTR7GWG6",
-        "pricing_enabled": true,
-        "verified": true
-      }
-    ]
+    "retailer_listings": []
   }
 }
