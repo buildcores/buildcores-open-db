@@ -2,11 +2,12 @@
   "opendb_id": "515f1c04-9077-4705-890e-2b8c4cdb6d36",
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 580",
-  "core_base_clock": 1405,
+  "core_count": 2304,
+  "core_base_clock": 1257,
   "core_boost_clock": 1425,
   "memory": 8,
   "memory_type": "GDDR5",
-  "effective_memory_clock": 8100,
+  "effective_memory_clock": 2000,
   "memory_bus": 256,
   "tdp": 185,
   "interface": "PCIe 3.0 x16",
@@ -20,16 +21,15 @@
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 1,
-    "pcie_12VHPWR": 0,
-    "pcie_12V_2x6": 0
+    "pcie_12VHPWR": 0
   },
   "video_outputs": {
     "hdmi_2_1": 0,
-    "hdmi_2_0": 1,
+    "hdmi_2_0b": 1,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
     "displayport_1_4a": 3,
-    "dvi_d": 0,
+    "dvi_d": 1,
     "vga": 0
   },
   "display_outputs": [
@@ -50,14 +50,19 @@
       "video_signal": "displayport",
       "transport": "native",
       "graphics_route": "switchable"
+    },
+    {
+      "id": "1eea6b91-eda7-4348-b75c-118a659b3e15",
+      "connector": "dvi_d",
+      "count": 1,
+      "video_signal": "dvi"
     }
   ],
   "metadata": {
     "name": "XFX GTS Radeon RX 580 8GB GDDR5 Black / Red",
     "manufacturer": "XFX",
     "part_numbers": ["RX-580P8DBD6"],
-    "series": "Radeon RX 580",
-    "variant": "XFX",
+    "series": "GTS",
     "releaseYear": 2017,
     "manufacturer_color": "Black / Red"
   },

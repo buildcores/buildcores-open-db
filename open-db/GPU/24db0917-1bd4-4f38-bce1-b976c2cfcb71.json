@@ -12,7 +12,7 @@
   "tdp": 132,
   "interface": "PCIe 4.0 x8",
   "frame_sync": "FreeSync",
-  "color": ["BLACK"],
+  "color": ["BLACK", "GREY"],
   "lighting": ["None"],
   "length": 179,
   "case_expansion_slot_width": 2,
@@ -25,8 +25,8 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 0,
-    "hdmi_2_0": 2,
+    "hdmi_2_1": 1,
+    "hdmi_2_0": 1,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
     "displayport_1_4a": 2,
@@ -37,11 +37,10 @@
     {
       "id": "0a663988-35c1-411d-8b4c-982d83662842",
       "connector": "hdmi",
-      "count": 2,
+      "count": 1,
       "version_label": "2.0",
       "video_signal": "hdmi",
-      "transport": "native",
-      "graphics_route": "switchable"
+      "transport": "native"
     },
     {
       "id": "024a32f4-4276-494f-89b3-c2ea1977489d",
@@ -51,6 +50,14 @@
       "video_signal": "displayport",
       "transport": "native",
       "graphics_route": "switchable"
+    },
+    {
+      "id": "c7e1349c-507e-457a-92e6-7b76f20e1338",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native"
     }
   ],
   "metadata": {
