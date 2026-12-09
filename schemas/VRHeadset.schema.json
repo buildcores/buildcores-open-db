@@ -181,79 +181,157 @@
       "required": ["name"]
     },
     "identifiers": {
-      "type": "object",
-      "properties": {
-        "version": {
-          "type": "integer",
-          "exclusiveMinimum": 0,
-          "maximum": 9007199254740991,
-          "description": "Monotonically increasing identity snapshot version"
-        },
-        "identifiers": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "properties": {
-              "type": {
-                "type": "string",
-                "enum": ["upc", "ean", "gtin", "mpn"]
-              },
-              "value": {
-                "type": "string",
-                "minLength": 1
-              },
-              "region": {
-                "default": "all",
-                "type": "string",
-                "minLength": 1
-              }
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "version": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991,
+              "description": "Monotonically increasing identity snapshot version"
             },
-            "required": ["type", "value", "region"],
-            "additionalProperties": false
+            "identifiers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": ["upc", "ean", "gtin", "mpn"]
+                  },
+                  "value": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "region": {
+                    "default": "all",
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": ["type", "value", "region"],
+                "additionalProperties": false
+              },
+              "description": "Canonical product identifiers"
+            },
+            "retailer_listings": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "channel": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source_product_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "pricing_enabled": {
+                    "type": "boolean"
+                  },
+                  "excluded_source_offer_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512
+                    }
+                  },
+                  "verified": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "source",
+                  "channel",
+                  "source_product_id",
+                  "pricing_enabled",
+                  "verified"
+                ],
+                "additionalProperties": false
+              },
+              "description": "Canonical retailer product listings used for pricing"
+            }
           },
-          "description": "Canonical product identifiers"
+          "required": ["version", "identifiers", "retailer_listings"],
+          "additionalProperties": false,
+          "description": "Current versioned product identity snapshot used for retailer and pricing matching"
         },
-        "retailer_listings": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "properties": {
-              "source": {
-                "type": "string",
-                "minLength": 1
-              },
-              "channel": {
-                "type": "string",
-                "minLength": 1
-              },
-              "source_product_id": {
-                "type": "string",
-                "minLength": 1
-              },
-              "pricing_enabled": {
-                "type": "boolean"
-              },
-              "excluded_source_offer_ids": {
-                "type": "array",
-                "items": {
+        {
+          "type": "object",
+          "properties": {
+            "revision": {
+              "anyOf": [
+                {
                   "type": "string",
-                  "minLength": 1,
-                  "maxLength": 512
+                  "format": "date-time",
+                  "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d(?::[0-5]\\d(?:\\.\\d+)?)?(?:Z))$"
+                },
+                {
+                  "type": "null"
                 }
-              },
-              "verified": {
-                "type": "boolean"
-              }
+              ],
+              "description": "Timestamp of the most recent pricing identity change. Keep this value when submitting an edit."
             },
-            "required": ["source", "channel", "source_product_id", "pricing_enabled", "verified"],
-            "additionalProperties": false
+            "identifiers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": ["upc", "ean", "gtin", "mpn"]
+                  },
+                  "value": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "region": {
+                    "default": "all",
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": ["type", "value", "region"],
+                "additionalProperties": false
+              },
+              "description": "Canonical product identifiers"
+            },
+            "retailer_listings": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "channel": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source_product_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": ["source", "channel", "source_product_id"],
+                "additionalProperties": false
+              },
+              "description": "Current retailer SKUs used for pricing, one per retailer and channel"
+            }
           },
-          "description": "Canonical retailer product listings used for pricing"
+          "required": ["revision", "identifiers", "retailer_listings"],
+          "additionalProperties": false,
+          "description": "Current trade identifiers and retailer SKUs"
         }
-      },
-      "required": ["version", "identifiers", "retailer_listings"],
-      "additionalProperties": false,
-      "description": "Current versioned product identity snapshot used for retailer and pricing matching"
+      ]
     }
   }
 }

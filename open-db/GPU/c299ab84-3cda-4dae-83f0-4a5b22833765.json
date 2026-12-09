@@ -5,7 +5,7 @@
   "chipset": "GeForce RTX 4070 Ti SUPER",
   "core_count": 8448,
   "core_base_clock": 2340,
-  "core_boost_clock": 2655,
+  "core_boost_clock": 2640,
   "memory": 16,
   "memory_type": "GDDR6X",
   "effective_memory_clock": 1313,
@@ -17,7 +17,7 @@
   "lighting": ["None"],
   "length": 308,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 2,
+  "total_slot_width": 2.1,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -26,7 +26,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -39,41 +39,39 @@
       "id": "26569490-c009-492c-8b1a-7d398e055dc7",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.1",
+      "version_label": "2.1a",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "discrete"
     },
     {
       "id": "a4985df3-2b0b-4aa9-9815-addd22851671",
       "connector": "displayport",
       "count": 3,
-      "version_label": "1.4",
+      "version_label": "1.4a",
       "video_signal": "displayport",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "discrete"
     }
   ],
   "metadata": {
     "name": "MSI SHADOW 3X OC GeForce RTX 4070 Ti SUPER 16GB GDDR6X Black",
     "manufacturer": "MSI",
-    "part_numbers": [
-      "RTX 4070 Ti SUPER 16G SHADOW 3X OC",
-      "GeForce RTX 4070 Ti SUPER 16G SHADOW 3X OC",
-      "V513-845R",
-      "RTX-4070TIS-16G-SHADOW-3X-OC",
-      "G407TS16S3C"
-    ],
     "series": "SHADOW",
     "releaseYear": 2024,
     "manufacturer_color": "Black"
   },
   "general_product_information": {
-    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4070-Ti-SUPER-16G-SHADOW-3X-OC"
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4070-Ti-SUPER-16G-SHADOW-3X-OC/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-12-09T10:57:31.176Z",
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "4711377215183",
+        "region": "de"
+      },
       {
         "type": "mpn",
         "value": "G407TS16S3C",
@@ -98,22 +96,33 @@
         "type": "mpn",
         "value": "V513-845R",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "V513-845R",
+        "region": "de"
       }
     ],
     "retailer_listings": [
       {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0DM99SL83"
+      },
+      {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "N82E16814137898",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16814137898"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16814137898",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16814137898"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "12259973113"
       }
     ]
   }

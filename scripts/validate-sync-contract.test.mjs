@@ -81,6 +81,41 @@ test("expected_version takes precedence, matching the importer", () => {
   assert.match(validateChanges(update(part(2), after)).errors[0], /differs from base/);
 });
 
+test("revision updates retain the base timestamp and work during the transition from versions", () => {
+  const legacy = part(2);
+  const revised = {
+    ...legacy,
+    identifiers: {
+      revision: "2026-12-07T18:21:31.261Z",
+      identifiers: [],
+      retailer_listings: [],
+    },
+  };
+  assert.deepEqual(validateChanges(update(legacy, revised)).errors, []);
+  assert.deepEqual(validateChanges(update(revised, revised)).errors, []);
+
+  const after = structuredClone(revised);
+  after.identifiers.revision = "2026-12-07T18:21:32.000Z";
+  assert.match(validateChanges(update(revised, after)).errors[0], /revision differs from base/);
+  after.identifiers.revision = null;
+  assert.match(validateChanges(update(revised, after)).errors[0], /revision differs from base/);
+  assert.deepEqual(validateChanges(update(after, after)).errors, []);
+  after.identifiers.revision = 2;
+  assert.match(validateChanges(update(legacy, after)).errors[0], /timestamp or null/);
+});
+
+test("new parts with the revision format require a null revision", () => {
+  const after = {
+    opendb_id: "part",
+    metadata: { name: "New part" },
+    identifiers: { revision: null, identifiers: [], retailer_listings: [] },
+  };
+  const changes = [{ oldPath: FILE, newPath: FILE, before: null, after }];
+  assert.deepEqual(validateChanges(changes).errors, []);
+  after.identifiers.revision = "2026-12-07T18:21:31.261Z";
+  assert.match(validateChanges(changes).errors[0], /new parts require a null identity revision/);
+});
+
 test("missing/invalid versions and part-number changes without identity fail", () => {
   for (const invalid of [undefined, -1, 1.5, "2"]) {
     assert.match(
