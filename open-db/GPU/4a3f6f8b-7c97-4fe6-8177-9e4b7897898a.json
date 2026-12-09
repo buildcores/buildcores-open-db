@@ -1,22 +1,23 @@
 {
   "opendb_id": "4a3f6f8b-7c97-4fe6-8177-9e4b7897898a",
+  "weight": 1167,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 4060 Ti 8 GB",
   "core_count": 4352,
   "core_base_clock": 2310,
-  "core_boost_clock": 2310,
+  "core_boost_clock": 2535,
   "memory": 8,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 18000,
-  "memory_bus": 0,
+  "effective_memory_clock": 2250,
+  "memory_bus": 128,
   "tdp": 160,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x8",
   "frame_sync": "G-Sync",
-  "color": [],
-  "lighting": [],
+  "color": ["BLACK"],
+  "lighting": ["ARGB"],
   "length": 338,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 3,
+  "total_slot_width": 2.6,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -25,7 +26,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -33,38 +34,59 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "11ed49ab-fd7a-4944-9cf7-4cac339d4531",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "6ca1e54c-12de-49d7-9034-237100bff9a9",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1a",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "c296d068-957c-495d-92a7-24c6cab25dce",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "8K at 60Hz HDR; 4K at 120Hz HDR; Variable Refresh Rate supported"
+        }
+      ]
+    }
+  ],
   "metadata": {
-    "name": "MSI GAMING X TRIO GeForce RTX 4060 Ti 8 GB",
+    "name": "MSI GAMING TRIO GeForce RTX 4060 Ti 8 GB",
     "manufacturer": "MSI",
     "series": "GAMING",
-    "variant": "X TRIO",
+    "variant": "TRIO",
+    "releaseYear": 2023,
     "manufacturer_color": "Black / Silver"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4060-Ti-GAMING-TRIO-8G/Specification"
+  },
   "identifiers": {
-    "revision": "2026-08-18T00:00:00.000Z",
-    "identifiers": [
+    "revision": "2026-12-09T12:42:55.982Z",
+    "identifiers": [],
+    "retailer_listings": [
       {
-        "type": "mpn",
-        "value": "912-V515-014",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "GeForce RTX 4060 Ti GAMING X TRIO 8G",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "RTX 4060 Ti GAMING X TRIO 8G",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "V515-014R",
-        "region": "all"
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "5655949194"
       }
-    ],
-    "retailer_listings": []
+    ]
   }
 }

@@ -1,47 +1,78 @@
 {
   "opendb_id": "ebd9ac8f-8a7a-45e1-8827-415a37e81a6d",
+  "weight": 793,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 5060 Ti",
   "core_count": 4608,
-  "core_base_clock": 2410,
-  "core_boost_clock": 2617,
+  "core_base_clock": 2407,
+  "core_boost_clock": 2602,
   "memory": 8,
   "memory_type": "GDDR7",
-  "effective_memory_clock": 28000,
+  "effective_memory_clock": 1750,
   "memory_bus": 128,
   "tdp": 180,
-  "interface": "PCIe x16",
+  "interface": "PCIe 5.0 x8",
+  "frame_sync": "G-Sync",
   "color": ["GREY", "BLACK"],
-  "lighting": [],
-  "length": 306,
-  "total_slot_width": 3,
+  "lighting": ["None"],
+  "length": 304,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.2,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 0,
     "pcie_12VHPWR": 0,
-    "pcie_12V_2x6": 0
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
-    "displayport_2_1": 3,
     "displayport_2_1a": 0,
     "displayport_1_4a": 0,
+    "displayport_2_1_b": 3,
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "1f0fd9d6-54d8-4c06-9fb5-cdb76d1a5d8e",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "9eaa89a5-7b7d-4080-94a9-5a12d776aef0",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "MSI VENTUS 3X OC GeForce RTX 5060 Ti 8GB GDDR7 Silver / Black",
     "manufacturer": "MSI",
     "series": "VENTUS",
     "variant": "3X OC",
+    "releaseYear": 2025,
     "manufacturer_color": "Silver / Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-Ti-8G-VENTUS-3X-OC/Specification"
+  },
   "identifiers": {
-    "revision": "2026-08-18T00:00:00.000Z",
+    "revision": "2026-12-09T12:11:25.315Z",
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "4711377337649",
+        "region": "de"
+      },
       {
         "type": "mpn",
         "value": "G506T-8V3C",
@@ -49,10 +80,31 @@
       },
       {
         "type": "mpn",
+        "value": "GEFORCE RTX 5060 TI 8G VENTUS 3X OC",
+        "region": "de"
+      },
+      {
+        "type": "mpn",
         "value": "RTX 5060 Ti 8G VENTUS 3X OC",
         "region": "all"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0F9PDRVHC"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814982007"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "19967969850"
+      }
+    ]
   }
 }

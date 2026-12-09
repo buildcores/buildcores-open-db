@@ -1,10 +1,12 @@
 {
   "opendb_id": "f2e2a48b-57a4-4146-8189-11bc421505fb",
+  "min_fan_rpm": 800,
+  "max_fan_rpm": 1800,
+  "min_noise_level": 18.3,
+  "max_noise_level": 37.2,
   "color": ["WHITE"],
+  "lighting": ["ARGB"],
   "height": 66,
-  "fanless": false,
-  "water_cooled": false,
-  "fan_quantity": 1,
   "cpu_sockets": [
     "AM4",
     "AM5",
@@ -16,11 +18,10 @@
     "LGA 1700",
     "LGA 1851"
   ],
+  "water_cooled": false,
+  "fanless": false,
   "fan_size": 120,
-  "min_fan_rpm": 800,
-  "max_fan_rpm": 1800,
-  "min_noise_level": 18.3,
-  "max_noise_level": 37.2,
+  "fan_quantity": 1,
   "metadata": {
     "name": "Jonsbo HP-600 White",
     "manufacturer": "Jonsbo",
@@ -31,7 +32,7 @@
     "manufacturer_url": "https://www.jonsbo.com/en/products/HP-600White.html"
   },
   "identifiers": {
-    "revision": null,
+    "revision": "2026-12-09T14:22:44.636Z",
     "identifiers": [
       {
         "type": "ean",
@@ -45,6 +46,5 @@
       }
     ],
     "retailer_listings": []
-  },
-  "lighting": ["ARGB"]
+  }
 }
