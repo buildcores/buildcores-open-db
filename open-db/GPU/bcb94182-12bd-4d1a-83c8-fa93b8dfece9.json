@@ -7,14 +7,16 @@
   "core_boost_clock": 2550,
   "memory": 8,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 18000,
-  "memory_bus": 0,
+  "effective_memory_clock": 2250,
+  "memory_bus": 128,
   "tdp": 160,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x8",
+  "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["RGB"],
   "length": 226,
-  "total_slot_width": 3,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.2,
   "cooling": "2 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -23,7 +25,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -31,22 +33,95 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "fc6ab6e9-8660-4ee3-afa7-f03956d322f8",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "d28c16ba-9a0e-4870-8248-8f0fc7161663",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    },
+    {
+      "id": "62e4a5c8-0f7d-4300-871b-0951845f8b9b",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1a",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "69128a7b-cd57-4977-ad9e-7a536066eb6a",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "Zotac GAMING Twin Edge OC Spider-Man: Across the Spider-Verse GeForce RTX 4060 Ti 8GB GDDR6 Black",
     "manufacturer": "Zotac",
     "series": "Twin Edge",
-    "variant": "OC Spider-Man Edition"
+    "variant": "OC Spider-Man Edition",
+    "releaseYear": 2023,
+    "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.zotac.com/kg/product/graphics_card/zotac-gaming-geforce-rtx-4060-ti-8gb-twin-edge-oc-spider-man-across-spider"
+  },
   "identifiers": {
-    "revision": "2026-08-18T00:00:00.000Z",
+    "revision": "2026-12-09T10:38:55.933Z",
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "0810012083874",
+        "region": "us"
+      },
       {
         "type": "mpn",
         "value": "ZT-D40610H-10SMP",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "ZT-D40610H-10SMP",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "810012083874",
+        "region": "us"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0C5S5F9F5"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "3073151138"
+      }
+    ]
   }
 }
