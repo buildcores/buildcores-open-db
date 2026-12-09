@@ -173,6 +173,12 @@ export function validateChanges(changes) {
         errors.push(
           `${newPath}: new parts cannot contain legacy identity fields (${legacy.join(", ")}); use identifiers.identifiers and identifiers.retailer_listings.`,
         );
+      if (
+        Object.hasOwn(after.identifiers ?? {}, "revision") &&
+        after.identifiers.revision !== null
+      ) {
+        errors.push(`${newPath}: new parts require a null identity revision.`);
+      }
     }
     if (before && !after) {
       deletes++;
@@ -193,9 +199,23 @@ export function validateChanges(changes) {
       continue;
     }
     const incoming = after.identifiers;
-    const baseVersion = before.identifiers?.version;
-    if (incoming != null) {
+    const baseIdentity = before.identifiers;
+    if (incoming != null && Object.hasOwn(incoming, "revision")) {
+      const revision = incoming.revision;
+      if (revision !== null && typeof revision !== "string") {
+        errors.push(`${newPath}: identifiers.revision must be a timestamp or null.`);
+      } else if (
+        Object.hasOwn(baseIdentity ?? {}, "revision") &&
+        revision !== baseIdentity.revision
+      ) {
+        errors.push(
+          `${newPath}: identity revision differs from base. Refresh from main; keep the exported revision when editing.`,
+        );
+      }
+      // A legacy file has no timestamp to compare. The importer checks the current revision.
+    } else if (incoming != null) {
       const expected = version(incoming);
+      const baseVersion = baseIdentity?.version;
       if (!Number.isInteger(expected) || expected < 0) {
         errors.push(
           `${newPath}: update requires a non-negative integer identifiers.expected_version or identifiers.version.`,
@@ -213,7 +233,7 @@ export function validateChanges(changes) {
       !isDeepStrictEqual(before.metadata?.part_numbers ?? [], after.metadata?.part_numbers ?? [])
     ) {
       errors.push(
-        `${newPath}: changing metadata.part_numbers requires the full identifiers snapshot and its current version.`,
+        `${newPath}: changing metadata.part_numbers requires the full identifiers snapshot and its current revision or version.`,
       );
     }
   }

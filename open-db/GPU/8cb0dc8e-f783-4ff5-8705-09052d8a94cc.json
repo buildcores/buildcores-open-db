@@ -3,11 +3,11 @@
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 580",
   "core_count": 2304,
-  "core_base_clock": 1364,
+  "core_base_clock": 1257,
   "core_boost_clock": 1450,
   "memory": 8,
   "memory_type": "GDDR5",
-  "effective_memory_clock": 8100,
+  "effective_memory_clock": 2000,
   "memory_bus": 256,
   "tdp": 185,
   "interface": "PCIe 3.0 x16",
@@ -26,11 +26,11 @@
   },
   "video_outputs": {
     "hdmi_2_1": 0,
-    "hdmi_2_0": 1,
+    "hdmi_2_0b": 1,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
     "displayport_1_4a": 3,
-    "dvi_d": 0,
+    "dvi_d": 1,
     "vga": 0
   },
   "display_outputs": [
@@ -51,14 +51,19 @@
       "video_signal": "displayport",
       "transport": "native",
       "graphics_route": "switchable"
+    },
+    {
+      "id": "59d71290-9af1-41da-bb45-816ba1cbb937",
+      "connector": "dvi_d",
+      "count": 1,
+      "video_signal": "dvi"
     }
   ],
   "metadata": {
     "name": "XFX Radeon RX 580 GTR-S 8GB GDDR5 Black / White",
     "manufacturer": "XFX",
-    "part_numbers": ["RX-580A8DBW6"],
-    "series": "Radeon RX 580",
-    "variant": "XFX",
+    "series": "GTR",
+    "variant": "S",
     "releaseYear": 2017,
     "manufacturer_color": "Black / Red"
   },
@@ -66,7 +71,7 @@
     "manufacturer_url": "https://www.xfxforce.com/gpus/amd-radeon-tm-rx-580-gtr-s-black-edition-8gb-white-2"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
