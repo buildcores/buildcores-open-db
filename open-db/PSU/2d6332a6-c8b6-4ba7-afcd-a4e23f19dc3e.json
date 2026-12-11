@@ -3,34 +3,45 @@
   "wattage": 650,
   "form_factor": "ATX",
   "efficiency_rating": "80+ Gold",
+  "cybernetics_efficiency_rating": "Cybenetics Gold",
+  "cybernetics_noise_rating": "Cybenetics Standard+",
   "modular": "Full",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 140,
   "fanless": false,
   "connectors": {
     "atx_24_pin": 1,
-    "eps_8_pin": 0,
+    "eps_8_pin": 2,
     "pcie_12vhpwr": 0,
-    "pcie_6_plus_2_pin": 0,
+    "pcie_6_plus_2_pin": 4,
     "sata": 6,
-    "molex_4_pin": 0,
-    "floppy_4_pin": 0
+    "molex_4_pin": 3,
+    "floppy_4_pin": 1
   },
   "metadata": {
     "name": "MSI MAG A650GL Black 650W Fully Modular 80+ Gold Certified ATX",
     "manufacturer": "MSI",
     "series": "MAG",
-    "variant": "650W Gold"
+    "variant": "650W Gold",
+    "releaseYear": 2023,
+    "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Power-Supply/MAG-A650GL/Specification"
+  },
   "identifiers": {
-    "revision": "2026-11-06T03:26:46.121Z",
+    "revision": "2026-12-11T13:36:00.139Z",
     "identifiers": [
       {
         "type": "ean",
         "value": "0824142319246",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0824142319246",
+        "region": "us"
       },
       {
         "type": "ean",
@@ -49,6 +60,11 @@
       },
       {
         "type": "mpn",
+        "value": "MAG A650GL",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
         "value": "MAG A650GL PCIE5",
         "region": "all"
       },
@@ -61,6 +77,11 @@
         "type": "upc",
         "value": "824142319246",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142319246",
+        "region": "us"
       }
     ],
     "retailer_listings": [
