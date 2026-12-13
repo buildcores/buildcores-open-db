@@ -1,40 +1,70 @@
 {
   "opendb_id": "c146b1ae-581a-4143-9fff-69bfa85d2afa",
+  "weight": 1328,
+  "chipset_manufacturer": "NVIDIA",
+  "chipset": "GeForce RTX 5080",
+  "core_count": 10752,
+  "core_base_clock": 2295,
+  "core_boost_clock": 2715,
+  "memory": 16,
+  "memory_type": "GDDR7",
+  "effective_memory_clock": 1875,
+  "memory_bus": 256,
+  "tdp": 450,
+  "interface": "PCIe 5.0 x16",
+  "frame_sync": "G-Sync",
+  "color": ["GREY", "BROWN", "BLACK"],
+  "lighting": ["ARGB"],
+  "length": 338,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 3,
+  "cooling": "3 Fans",
   "power_connectors": {
-    "pcie_8_pin": 1
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
     "hdmi_2_1b": 1,
     "displayport_2_1_b": 3
   },
+  "display_outputs": [
+    {
+      "id": "06403233-2431-468e-b612-9902c01c3244",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native"
+    },
+    {
+      "id": "ec9cb644-7bf1-409a-ae3d-68b663d67e1f",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "MSI GeForce RTX 5080 16G The Mandalorian and Grogu Edition OC",
     "manufacturer": "MSI",
-    "part_numbers": ["G5080-16MGEC"],
-    "releaseYear": 2026,
-    "manufacturer_color": "Gray / Brown",
     "series": "Mandalorian and Grogu Edition",
-    "variant": "OC"
+    "variant": "OC",
+    "releaseYear": 2026,
+    "manufacturer_color": "Gray / Brown"
   },
-  "chipset_manufacturer": "NVIDIA",
-  "chipset": "GeForce RTX 5080",
-  "core_count": 10752,
-  "core_base_clock": 2295,
-  "core_boost_clock": 2700,
-  "memory": 16,
-  "memory_type": "GDDR7",
-  "effective_memory_clock": 1875,
-  "memory_bus": 256,
-  "tdp": 360,
-  "interface": "PCIe 5.0 x16",
-  "frame_sync": "G-Sync",
-  "color": ["GREY", "BROWN"],
-  "lighting": ["None"],
-  "length": 304,
-  "case_expansion_slot_width": 2,
-  "total_slot_width": 2.5,
-  "cooling": "3 Fans",
   "general_product_information": {
     "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5080-16G-The-Mandalorian-and-Grogu-Edition-OC/Overview"
+  },
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "G5080-16MGEC",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
   }
 }

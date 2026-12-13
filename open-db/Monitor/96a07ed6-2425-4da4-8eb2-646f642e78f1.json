@@ -1,31 +1,173 @@
 {
   "opendb_id": "96a07ed6-2425-4da4-8eb2-646f642e78f1",
+  "screen_size": 27,
   "resolution": {
     "horizontalRes": 2560,
     "verticalRes": 1440
   },
-  "metadata": {
-    "name": "Asus TUF Gaming VG27BQ 27\" 1440p 165Hz TN Monitor",
-    "manufacturer": "ASUS",
-    "part_numbers": ["VG27BQ", "90LM04Z0-B013B0", "90LM04Z0-B01370", "TUF Gaming VG27BQ"],
-    "series": "",
-    "variant": "Black"
-  },
-  "screen_size": 27,
   "refresh_rate": 165,
+  "native_refresh_activation": "automatic",
   "panel_type": "TN",
   "response_time": 0.4,
   "color": ["BLACK"],
+  "lighting": ["None"],
   "viewing_angle": "170° H x 160° V",
   "aspect_ratio": "16:9",
-  "connectors": "2 x HDMI                                                    1 x DisplayPort",
+  "video_outputs": {
+    "hdmi_2_0": 2
+  },
+  "connectors": "2 x HDMI                                                            1 x DisplayPort",
+  "display_inputs": [
+    {
+      "id": "069eb3e9-72c8-4ff2-b8e4-7f7ff0825323",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.0",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "474c22af-07f4-45f9-9508-37105ffd4e7d",
+          "resolution": {
+            "horizontalRes": 2650,
+            "verticalRes": 1440
+          },
+          "refresh_rate": 144,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    },
+    {
+      "id": "109e494f-85d1-481d-be66-61fb1f943c37",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.2",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "f7401d25-0247-4b03-bec1-093ee2c34db1",
+          "resolution": {
+            "horizontalRes": 2560,
+            "verticalRes": 1440
+          },
+          "refresh_rate": 165,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    }
+  ],
+  "vesa_mounting": {
+    "support": "yes",
+    "options": [
+      {
+        "id": "01cec5c6-868c-42de-8961-9f50020fc8f5",
+        "pattern": "100x100",
+        "mounted_weight_kg": 3.5,
+        "installation": "included_manufacturer_attachment"
+      }
+    ]
+  },
+  "dimensions_with_stand_mm": {
+    "width": 620,
+    "height": 507,
+    "height_min": 377,
+    "height_max": 507,
+    "depth": 211
+  },
+  "dimensions_without_stand_mm": {
+    "width": 620,
+    "height": 363,
+    "depth": 66
+  },
+  "weight": {
+    "with_stand_kg": 5.8,
+    "without_stand_kg": 3.5
+  },
+  "power_consumption": {
+    "typical_w": 27
+  },
   "max_brightness": 350,
-  "hdr": "",
+  "hdr": "HDR10",
   "adaptive_sync": "G-Sync",
-  "lighting": [],
+  "metadata": {
+    "name": "Asus TUF Gaming VG27BQ 27\" 1440p 165Hz TN Monitor",
+    "manufacturer": "ASUS",
+    "series": "",
+    "variant": "Black",
+    "releaseYear": 2019,
+    "manufacturer_color": "Black"
+  },
   "general_product_information": {
-    "amazon_sku": "B07VW9ZD6Y",
-    "newegg_sku": "N82E16824236991R",
-    "walmart_sku": 816952089
+    "manufacturer_url": "https://www.asus.com/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg27bq/"
+  },
+  "identifiers": {
+    "revision": "2026-11-05T20:30:01.842Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0192876306451",
+        "region": "us"
+      },
+      {
+        "type": "ean",
+        "value": "4718017296779",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4718017296779",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "90LM04Z0-B01370",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90LM04Z0-B013B0",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "TUF Gaming VG27BQ",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "VG27BQ",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "VG27BQ",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "192876306451",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "192876306451",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B07WPFP6S4"
+      },
+      {
+        "source": "asus",
+        "channel": "ca",
+        "source_product_id": "90LM04Z0-B013B0"
+      }
+    ]
   }
 }

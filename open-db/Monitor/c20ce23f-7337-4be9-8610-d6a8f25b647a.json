@@ -1,41 +1,311 @@
 {
   "opendb_id": "c20ce23f-7337-4be9-8610-d6a8f25b647a",
+  "screen_size": 42.51,
   "resolution": {
     "horizontalRes": 3840,
     "verticalRes": 2160
   },
-  "metadata": {
-    "name": "Dell UltraSharp U4323QE 42.5\" 4K 60Hz IPS Monitor",
-    "manufacturer": "Dell",
-    "part_numbers": [
-      "U4323QE",
-      "U4323qesap",
-      "TXRJW",
-      "210-BFPO",
-      "DELL-U4323QE",
-      "UltraSharp U4323QE"
-    ],
-    "series": "",
-    "variant": "Silver",
-    "releaseYear": 2023,
-    "manufacturer_color": "Black"
-  },
-  "screen_size": 42.51,
   "refresh_rate": 60,
   "panel_type": "IPS",
+  "response_time": 8,
   "color": ["GREY"],
-  "viewing_angle": "178° H x 178° V",
+  "lighting": ["None"],
+  "viewing_angle": "178°/178°",
   "aspect_ratio": "16:9",
-  "connectors": "2 x DisplayPort 1.4                                                    2 x HDMI 2.1                                                    1 x USB Type-C 3.2 Gen 2",
+  "video_outputs": {
+    "hdmi_2_1": 2,
+    "usb_c": 5
+  },
+  "connectors": "2 x HDMI 2.1 (TMDS); 2 x DisplayPort 1.4; 1 x USB-C upstream (DisplayPort video + data, up to 90W Power Delivery); 3 x USB-C upstream (data only); 3 x USB-A 3.2 Gen 2 downstream; 1 x USB-A 3.2 Gen 2 downstream with BC 1.2; 1 x USB-C downstream (data, up to 15W charging); 1 x RJ45 Gigabit Ethernet; 1 x 3.5 mm audio line-out.",
+  "display_inputs": [
+    {
+      "id": "8d645711-5d6b-4710-ab23-10239b183b69",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "HDMI 2.1 (TMDS)",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "mode_claims": [
+        {
+          "id": "e916a4e6-c571-4893-afe0-eb8e05af6bf2",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Maximum preset resolution is 3840 × 2160 at 60 Hz. HDMI 2.1 ports use TMDS; optional HDMI 2.1 features such as FRL are not supported."
+        }
+      ]
+    },
+    {
+      "id": "260e9821-9394-4206-9253-6d2279f0c17f",
+      "connector": "displayport",
+      "count": 2,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "mode_claims": [
+        {
+          "id": "4980914d-cbf2-4388-bd5b-6a5333934490",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Maximum preset resolution is 3840 × 2160 at 60 Hz."
+        }
+      ]
+    },
+    {
+      "id": "3ee4604d-1fb7-4748-baf2-8eb0054dec19",
+      "connector": "usb_c",
+      "count": 1,
+      "version_label": "USB-C with DisplayPort 1.4 Alt Mode",
+      "video_signal": "displayport",
+      "transport": "dp_alt_mode",
+      "connector_label": "USB-C upstream; USB Power Delivery up to 90 W",
+      "mode_claims": [
+        {
+          "id": "746eee59-50cd-4a50-ad84-30e2473dd27e",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "USB-C upstream port supports DisplayPort 1.4 Alt Mode and up to 90 W USB Power Delivery. Maximum preset resolution is 3840 × 2160 at 60 Hz."
+        }
+      ]
+    }
+  ],
+  "vesa_mounting": {
+    "support": "yes",
+    "options": [
+      {
+        "id": "481761b5-b768-4b08-8fff-5130a9a271b9",
+        "pattern": "100x100",
+        "mounted_weight_kg": 13.16,
+        "installation": "direct"
+      },
+      {
+        "id": "1a4f5817-f325-44d0-a68f-173e4556ae90",
+        "pattern": "200x200",
+        "mounted_weight_kg": 13.16,
+        "installation": "direct"
+      }
+    ]
+  },
+  "dimensions_with_stand_mm": {
+    "width": 967.21,
+    "height_min": 595.2,
+    "height_max": 655.2,
+    "depth": 256.4
+  },
+  "dimensions_without_stand_mm": {
+    "width": 967.21,
+    "height": 560.5,
+    "depth": 64.08
+  },
+  "weight": {
+    "with_stand_kg": 18.55,
+    "without_stand_kg": 13.16
+  },
+  "power_consumption": {
+    "typical_w": 52.1,
+    "manufacturer_max_w": 250,
+    "note": "On-mode power consumption: 52.1 W, as defined by EU 2019/2021 and EU 2019/2013. Maximum power consumption: 250 W at maximum brightness and contrast with maximum power loading on all USB ports. The maximum includes USB-port loading; the source does not separately label this value as peak power."
+  },
   "max_brightness": 350,
   "hdr": "",
   "adaptive_sync": "None",
-  "lighting": ["None"],
-  "response_time": 8,
+  "metadata": {
+    "name": "Dell UltraSharp U4323QE 42.5\" 4K 60Hz IPS Monitor",
+    "manufacturer": "Dell",
+    "series": "",
+    "variant": "Silver",
+    "releaseYear": 2023,
+    "manufacturer_color": "Platinum Silver"
+  },
   "general_product_information": {
-    "amazon_sku": "B0BHYV5NXD",
-    "newegg_sku": "N82E16824260926",
-    "bestbuy_sku": 6544994,
-    "walmart_sku": 1905205914
+    "manufacturer_url": "https://www.dell.com/en-us/shop/monitors/apd/dell-ultrasharp-43-4k-usb-c-hub-monitor-u4323qe/u4323qe_monitor/-"
+  },
+  "identifiers": {
+    "revision": "2026-11-06T03:26:46.121Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0884116434498",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0884116434498",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "210-BFPO",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "DELL-U4323QE",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "DELL-U4323QE",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "TXRJW",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "U4323QE",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "U4323QE",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "U4323qesap",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "UltraSharp U4323QE",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "884116434498",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "884116434498",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0BHYV5NXD"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0BHYV5NXD"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0BHYV5NXD"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0BHYV5NXD"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0BHYV5NXD"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0BHYV5NXD"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0BHYV5NXD"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0BHYV5NXD"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0BHYV5NXD"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0BHYV5NXD"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0BHYV5NXD"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0BHYV5NXD"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0BHYV5NXD"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0BHYV5NXD"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0BHYV5NXD"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6544994"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "DEU4323QE"
+      },
+      {
+        "source": "mwave",
+        "channel": "au",
+        "source_product_id": "AC58935"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16824260926"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16824260926"
+      },
+      {
+        "source": "staples",
+        "channel": "us",
+        "source_product_id": "IM110RT96"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "1905205914"
+      }
+    ]
   }
 }

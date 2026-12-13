@@ -1,0 +1,176 @@
+{
+  "opendb_id": "038b4b12-36f1-4147-8118-e5445fd3432c",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM4",
+  "form_factor": "Mini-ITX",
+  "chipset": "AMD A520",
+  "memory": {
+    "max": 64,
+    "ram_type": "DDR4",
+    "slots": 2
+  },
+  "color": ["BLACK"],
+  "lighting": ["None"],
+  "pcie_slots": [
+    {
+      "gen": "3.0",
+      "quantity": 1,
+      "lanes": 16
+    }
+  ],
+  "m2_slots": [
+    {
+      "size": "2260/2280",
+      "key": "M",
+      "interface": "PCIe 3.0 x4"
+    }
+  ],
+  "storage_devices": {
+    "sata_6_gb_s": 2,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
+  "onboard_ethernet": [
+    {
+      "speed": "1 Gb/s",
+      "controller": "Realtek"
+    },
+    {
+      "speed": "1 Gb/s",
+      "controller": "Realtek"
+    }
+  ],
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 1,
+    "usb_3_2_gen_2": 0,
+    "usb_3_2_gen_2x2": 0,
+    "usb_4": 0,
+    "usb_4_80g": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 1,
+    "pump": 0,
+    "cpu_opt": 0
+  },
+  "rgb_headers": {
+    "argb_5v": 0,
+    "rgb_12v": 0
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 0,
+    "thunderbolt": 0,
+    "com_port": 2
+  },
+  "power_connectors": {
+    "cpu_power": []
+  },
+  "ecc_support": true,
+  "raid_support": true,
+  "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": false,
+    "clear_cmos": false
+  },
+  "audio": {
+    "chipset": "Realtek",
+    "channels": "7.1"
+  },
+  "back_panel_ports": [
+    "1 x HDMI",
+    "2 x DisplayPort",
+    "1 x DC In Power Connector",
+    "2 x USB 3.2 Gen 1",
+    "2 x RJ-45 LAN",
+    "2 x audio jacks"
+  ],
+  "display_outputs": [
+    {
+      "id": "24726e54-43f7-42c6-b3ac-7d2787391c9d",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "HDMI 2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "af230f9f-4b25-4f60-9d34-723c8b677ee0",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Maximum 4096×2160 at 60 Hz; requires AMD Ryzen 5000 G-Series or 4000 G-Series processor with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "6659650f-e35a-46a6-aa7c-180ebf64de20",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "DisplayPort 1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "5746eba8-8340-48dc-8585-0f8851e8333c",
+          "resolution": {
+            "horizontalRes": 5120,
+            "verticalRes": 2880
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Maximum 5120×2880 at 60 Hz per output; requires AMD Ryzen 5000 G-Series or 4000 G-Series processor with integrated graphics"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "Gigabyte GA-A520I-DASH (Rev. 1.0)",
+    "manufacturer": "Gigabyte",
+    "series": "Default",
+    "variant": "GA-A520I-DASH (Rev. 1.0)",
+    "releaseYear": 2021,
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.gigabyte.com/Motherboard/GA-A520I-DASH-rev-10"
+  },
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [],
+    "retailer_listings": []
+  }
+}

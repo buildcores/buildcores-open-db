@@ -1,50 +1,65 @@
 {
   "opendb_id": "88610e2b-265a-4c9a-8a78-f9100acd80ee",
-  "memory": {
-    "max": 192,
-    "ram_type": "DDR5",
-    "slots": 4
-  },
-  "storage_devices": {
-    "sata_6_gb_s": 6,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 2,
-    "usb_3_2_gen_1": 1,
-    "usb_3_2_gen_2": 1,
-    "usb_3_2_gen_2x2": 0,
-    "usb_4": 0
-  },
-  "power_connectors": {
-    "cpu_power": []
-  },
-  "bios_features": {
-    "flashback": false,
-    "clear_cmos": false
-  },
-  "audio": {
-    "chipset": "Realtek",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "Asus Z890 PRIME Z890M-PLUS WIFI-CSM DDR5 Micro ATX LGA1851",
-    "manufacturer": "ASUS",
-    "part_numbers": ["PRIME Z890M-PLUS WIFI-CSM", "PRIME Z890M-PLUS WIFI", "90MB1J80-M0EAY0"],
-    "variant": "Z890M-PLUS",
-    "series": "PRIME",
-    "manufacturer_color": "Black/Silver"
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
   },
   "socket": "LGA 1851",
   "form_factor": "Micro ATX",
   "chipset": "Intel Z890",
+  "memory": {
+    "max": 256,
+    "ram_type": "DDR5",
+    "slots": 4
+  },
   "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
   "pcie_slots": [
     {
-      "gen": "4.0",
-      "quantity": 4,
+      "gen": "5.0",
+      "quantity": 1,
       "lanes": 16
+    },
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 4
+    },
+    {
+      "gen": "4.0",
+      "quantity": 2,
+      "lanes": 1
     }
   ],
   "m2_slots": [
@@ -64,20 +79,115 @@
       "interface": "PCIe 4.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 6,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "2.5 Gb/s",
       "controller": "Realtek"
     }
   ],
+  "wireless_networking": "Wi-Fi 7 Bluetooth 5.4",
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 2,
+    "usb_3_2_gen_2": 0,
+    "usb_3_2_gen_2x2": 0,
+    "usb_4": 1
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 4,
+    "pump": 1,
+    "cpu_opt": 1
+  },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 1
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "thunderbolt": 1,
+    "com_port": 1
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "4-pin"]
+  },
   "ecc_support": false,
   "raid_support": true,
   "back_connect_connectors": false,
-  "back_panel_ports": ["1 x 2.5 Gb/s (Realtek)"],
-  "lighting": ["None"],
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": true
+  },
+  "audio": {
+    "chipset": "Realtek",
+    "channels": "7.1"
+  },
+  "back_panel_ports": [
+    "1 x USB Type-C with DP Alt mode",
+    "1 x USB 10Gbps (1 x Type-A)",
+    "4 x USB 5Gbps (4 x Type-A",
+    "2 x USB 2.0 (2 x Type-A)",
+    "1 x DisplayPort 1.4",
+    "1 x HDMI 2.1",
+    "1 x Wi-Fi module",
+    "1 x Realtek 2.5Gb Ethernet",
+    "3 x Audio jacks",
+    "1 x BIOS FlashBack button"
+  ],
+  "display_outputs": [
+    {
+      "id": "3ed96dd4-4357-4a51-a01e-bf5c56ecbf28",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native"
+    },
+    {
+      "id": "da8448ac-5cfe-45bc-a588-352fa6a12287",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native"
+    }
+  ],
+  "metadata": {
+    "name": "Asus Z890 PRIME Z890M-PLUS WIFI-CSM DDR5 Micro ATX LGA1851",
+    "manufacturer": "ASUS",
+    "series": "PRIME",
+    "variant": "Z890M-PLUS",
+    "manufacturer_color": "Black/Silver"
+  },
   "general_product_information": {
-    "amazon_sku": "B0DJDFDYSN",
-    "newegg_sku": "N82E16813119698",
-    "walmart_sku": 13541852558
+    "manufacturer_url": "https://www.asus.com/in/motherboards-components/motherboards/csm/prime-z890-p-csm/techspec/"
+  },
+  "identifiers": {
+    "revision": "2026-12-13T05:15:47.371Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "PRIME Z890M-PLUS WIFI CSM",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3330490"
+      }
+    ]
   }
 }

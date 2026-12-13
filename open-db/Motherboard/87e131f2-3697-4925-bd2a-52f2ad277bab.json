@@ -1,70 +1,50 @@
 {
   "opendb_id": "87e131f2-3697-4925-bd2a-52f2ad277bab",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM5",
+  "form_factor": "ATX",
+  "chipset": "AMD B650",
   "memory": {
     "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
-  "storage_devices": {
-    "sata_6_gb_s": 6,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 4,
-    "usb_3_2_gen_1": 2,
-    "usb_3_2_gen_2": 3,
-    "usb_3_2_gen_2x2": 1,
-    "usb_4": 0,
-    "usb_4_80g": 0
-  },
-  "fan_headers": {
-    "cpu_fan": 1,
-    "pump": 1,
-    "case_fan": 4,
-    "cpu_opt": 0
-  },
-  "rgb_headers": {
-    "argb_5v": 2,
-    "rgb_12v": 2
-  },
-  "front_panel_headers": {
-    "power_button": true,
-    "power_led": true,
-    "reset_button": true,
-    "hdd_led": true
-  },
-  "other_headers": {
-    "temperature_sensor": 0,
-    "thunderbolt": 0,
-    "com_port": 0
-  },
-  "power_connectors": {
-    "cpu_power": ["8-pin", "8-pin"],
-    "main_power": "24-pin"
-  },
-  "bios_features": {
-    "flashback": true,
-    "clear_cmos": false
-  },
-  "audio": {
-    "chipset": "Realtek ALC897",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "MSI PRO B650-P WIFI AM5 DDR5 ATX",
-    "manufacturer": "MSI",
-    "part_numbers": ["PRO B650-P WIFI", "B650PWIFI", "7D78-001R", "PROB650PWIFI"],
-    "series": "PRO",
-    "variant": "B650-P WIFI",
-    "releaseYear": 2022,
-    "manufacturer_color": "Black",
-    "last_manually_spec_verified_at": "2026-01-29T15:48:34.905Z"
-  },
-  "socket": "AM5",
-  "form_factor": "ATX",
-  "chipset": "AMD B650",
   "color": ["GREY", "BLACK"],
+  "lighting": ["ARGB", "RGB"],
   "pcie_slots": [
     {
       "gen": "4.0",
@@ -94,15 +74,62 @@
       "interface": "PCIe 4.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 6,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "2.5 Gb/s",
       "controller": "Realtek 8125BG"
     }
   ],
+  "wireless_networking": "Wifi 6E",
+  "usb_headers": {
+    "usb_2_0": 4,
+    "usb_3_2_gen_1": 2,
+    "usb_3_2_gen_2": 3,
+    "usb_3_2_gen_2x2": 1,
+    "usb_4": 0,
+    "usb_4_80g": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 4,
+    "pump": 1,
+    "cpu_opt": 0
+  },
+  "rgb_headers": {
+    "argb_5v": 2,
+    "rgb_12v": 2
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 0,
+    "thunderbolt": 0,
+    "com_port": 0
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
+  },
   "ecc_support": false,
   "raid_support": true,
   "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": false
+  },
+  "audio": {
+    "chipset": "Realtek ALC897",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
     "DisplayPort",
     "2.5G LAN",
@@ -115,14 +142,213 @@
     "USB 3.2 Gen 2 10Gbps (Type-A)",
     "USB 3.2 Gen 2x2 20Gbps (Type-C)"
   ],
-  "wireless_networking": "Wifi 6E",
-  "lighting": ["None"],
+  "metadata": {
+    "name": "MSI PRO B650-P WIFI AM5 DDR5 ATX",
+    "manufacturer": "MSI",
+    "series": "PRO",
+    "variant": "B650-P WIFI",
+    "releaseYear": 2022,
+    "manufacturer_color": "Black",
+    "last_manually_spec_verified_at": "2026-01-29T15:48:34.905Z"
+  },
   "general_product_information": {
-    "amazon_sku": "B0BHBT5BD3",
-    "newegg_sku": "N82E16813144560",
-    "bestbuy_sku": 6528250,
-    "walmart_sku": 2965328112,
-    "ibuypower_sku": "29645",
     "manufacturer_url": "https://www.msi.com/Motherboard/PRO-B650-P-WIFI/Specification"
+  },
+  "identifiers": {
+    "revision": "2026-12-05T16:08:40.916Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0824142301050",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4711377010177",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "7D78-001R",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "B650PWIFI",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "PRO B650-P WIFI",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "PROB650PWIFI",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142301050",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "aaawave",
+        "channel": "us",
+        "source_product_id": "50963557482817"
+      },
+      {
+        "source": "adorama",
+        "channel": "us",
+        "source_product_id": "MSIB650PWIFI"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0BHBT5BD3"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0BHBT5BD3"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0BHBT5BD3"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0BHBT5BD3"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0BHBT5BD3"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0BHBT5BD3"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0BHBT5BD3"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0BHBT5BD3"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0BHBT5BD3"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0BHBT5BD3"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0BHBT5BD3"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0BHBT5BD3"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0BHBT5BD3"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0BHBT5BD3"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0BHBT5BD3"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6528250"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "MSB650PW"
+      },
+      {
+        "source": "caseking",
+        "channel": "es",
+        "source_product_id": "911-7D78-001"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "2824301"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "2824301"
+      },
+      {
+        "source": "globaldata",
+        "channel": "pt",
+        "source_product_id": "911-7D78-001"
+      },
+      {
+        "source": "ibuypower",
+        "channel": "us",
+        "source_product_id": "29645"
+      },
+      {
+        "source": "msi",
+        "channel": "de",
+        "source_product_id": "1512"
+      },
+      {
+        "source": "msi",
+        "channel": "us",
+        "source_product_id": "1512"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813144560"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813144560"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "2824301"
+      },
+      {
+        "source": "staples",
+        "channel": "us",
+        "source_product_id": "IM108HL71"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "2965328112"
+      }
+    ]
   }
 }

@@ -1,28 +1,394 @@
 {
   "opendb_id": "548df229-5bde-4c4d-8ebc-ff8e327d467d",
+  "screen_size": 27,
   "resolution": {
     "horizontalRes": 2560,
     "verticalRes": 1440
   },
+  "refresh_rate": 100,
+  "panel_type": "IPS",
+  "response_time": 8,
+  "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
+  "viewing_angle": "178°/178°",
+  "aspect_ratio": "16:9",
+  "video_outputs": {
+    "hdmi_2_1": 1,
+    "usb_c": 1
+  },
+  "connectors": "1x HDMI 2.1 input (HDCP 1.4; supports up to 2560 × 1440 at 100 Hz TMDS); 1x DisplayPort 1.4 input (HDCP 1.4; supports up to 2560 × 1440 at 100 Hz); 1x USB-B 5 Gbps upstream; 3x USB-A 5 Gbps downstream; 1x USB-C 5 Gbps downstream (data only; Power Delivery up to 15 W); power connector; security-lock slot; stand-lock; soundbar mounting slots.",
+  "display_inputs": [
+    {
+      "id": "f7defd7d-55d6-45a5-ade6-b5705393692d",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "connector_label": "HDCP 1.4; TMDS",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "4d9997ec-5fe6-4afe-a707-985462a066b5",
+          "resolution": {
+            "horizontalRes": 2560,
+            "verticalRes": 1440
+          },
+          "refresh_rate": 100,
+          "claim": "maximum_at_resolution",
+          "dsc": "not_required",
+          "hdr": "not_supported",
+          "conditions": "Maximum preset resolution over HDMI TMDS."
+        }
+      ]
+    },
+    {
+      "id": "a94439b9-ea1c-4f3b-ae70-2bd7c4ef4056",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "connector_label": "HDCP 1.4; HBR3",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "a79f2c9a-2d9f-41c9-b452-3b0dbffa98fe",
+          "resolution": {
+            "horizontalRes": 2560,
+            "verticalRes": 1440
+          },
+          "refresh_rate": 100,
+          "claim": "maximum_at_resolution",
+          "dsc": "not_required",
+          "hdr": "not_supported",
+          "conditions": "Maximum preset resolution over DisplayPort 1.4."
+        }
+      ]
+    }
+  ],
+  "vesa_mounting": {
+    "support": "yes",
+    "options": [
+      {
+        "id": "35c74825-5929-486b-b8fc-fa0fb93e4d74",
+        "pattern": "100x100",
+        "mounted_weight_kg": 4.28,
+        "installation": "separate_manufacturer_attachment",
+        "attachment": {
+          "hardware_description": "VESA mounting holes, 100 × 100 mm; use four M4 × 10 mm screws with a compatible VESA mount",
+          "weight_kg": 4.28
+        }
+      }
+    ]
+  },
+  "dimensions_with_stand_mm": {
+    "width": 612.5,
+    "height": 535.7,
+    "height_min": 385.7,
+    "height_max": 535.7,
+    "depth": 192.16
+  },
+  "dimensions_without_stand_mm": {
+    "width": 612.5,
+    "height": 356.55,
+    "depth": 49.99
+  },
+  "weight": {
+    "with_stand_kg": 6.27,
+    "without_stand_kg": 4.28
+  },
+  "power_consumption": {
+    "typical_w": 18.8,
+    "manufacturer_max_w": 75,
+    "note": "On-mode power consumption: 18.8 W; maximum power consumption: 75 W at maximum brightness and contrast settings; standby: 0.3 W; off mode: 0.3 W; Pon: 18.4 W; Typical Energy Consumption (TEC): 58.12 kWh. The USB-C downstream port supports power delivery up to 15 W; Dell does not explicitly state whether this output is included in the 75 W maximum."
+  },
+  "max_brightness": 350,
+  "adaptive_sync": "None",
   "metadata": {
     "name": "Dell Pro 27 Plus QHD Monitor P2725D",
     "manufacturer": "Dell",
-    "part_numbers": ["210-brhv", "5726ed5cec412c59", "P2725D", "DELL-P2725DE"],
     "releaseYear": 2025,
     "manufacturer_color": "Black"
   },
-  "screen_size": 27,
-  "refresh_rate": 100,
-  "panel_type": "IPS",
-  "color": ["BLACK"],
-  "lighting": ["None"],
-  "viewing_angle": "178° H x 178° V",
-  "aspect_ratio": "16:9",
-  "response_time": 8,
   "general_product_information": {
-    "amazon_sku": "B0F3HP895V",
-    "newegg_sku": "0JC-0004-00WG1",
-    "bestbuy_sku": 6641747,
-    "walmart_sku": 15677171316
+    "manufacturer_url": "https://www.dell.com/en-us/shop/monitors/apd/dell-pro-27-plus-qhd-monitor-p2725d/p2725d_monitor/-"
+  },
+  "identifiers": {
+    "revision": "2026-10-27T03:53:59.557Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0144777200000",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0884116487517",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "5397184962480",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "5397184962480",
+        "region": "us"
+      },
+      {
+        "type": "ean",
+        "value": "5397184962831",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "210-brhv",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "210-BRHW",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "5726ed5cec412c59",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "DELL-P2725DE",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "DELL-P2725DE",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "P2725D",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "144777200000",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "884116487517",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100125733"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100125733"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100125733"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100125733"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0F3HP895V"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0F3HP895V"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0F3HP895V"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0F3HP895V"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0F3HP895V"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0F3HP895V"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0F3HP895V"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0F3HP895V"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0F3HP895V"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0F3HP895V"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0F3HP895V"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0F3HP895V"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0F3HP895V"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0F3HP895V"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0F3HP895V"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55341827883390"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6641747"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "DEP2725DE"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "DELL-P2725DE"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3435667"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "6136-1DE"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3435667"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "214001"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "DELL-P2725DE"
+      },
+      {
+        "source": "mwave",
+        "channel": "au",
+        "source_product_id": "AC96811"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "0JC-0004-00WG1"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "0JC-0004-00WG1"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21797469"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21797469"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3353446"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3353446"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3353446"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3353446"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "399759"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "MKR00014732987"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3435667"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "15677171316"
+      }
+    ]
   }
 }

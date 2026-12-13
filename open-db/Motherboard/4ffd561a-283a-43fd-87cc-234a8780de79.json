@@ -1,15 +1,95 @@
 {
   "opendb_id": "4ffd561a-283a-43fd-87cc-234a8780de79",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "LGA 1851",
+  "form_factor": "Micro ATX",
+  "chipset": "Intel B860",
   "memory": {
     "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
+  "color": ["BLACK", "GREY"],
+  "lighting": [],
+  "pcie_slots": [
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 16
+    },
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 4
+    }
+  ],
+  "m2_slots": [
+    {
+      "size": "2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2242-2260",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    }
+  ],
   "storage_devices": {
     "sata_6_gb_s": 0,
     "sata_3_gb_s": 0,
     "u2": 0
   },
+  "onboard_ethernet": [
+    {
+      "speed": "2.5 Gb/s",
+      "controller": "Realtek"
+    }
+  ],
   "usb_headers": {
     "usb_2_0": 1,
     "usb_3_2_gen_1": 1,
@@ -20,6 +100,9 @@
   "power_connectors": {
     "cpu_power": []
   },
+  "ecc_support": false,
+  "raid_support": true,
+  "back_connect_connectors": false,
   "bios_features": {
     "flashback": false,
     "clear_cmos": false
@@ -28,72 +111,309 @@
     "chipset": "Realtek",
     "channels": "7.1"
   },
+  "back_panel_ports": ["1 x 2.5 Gb/s Ports (Realtek)"],
   "metadata": {
     "name": "Asus B860M TUF GAMING PLUS WIFI DDR5 Micro ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["TUF GAMING B860M-PLUS WIFI", "90MB1JV0-M0EAY0", "90MB1JV0-M0AAY0"],
     "series": "B860M",
     "variant": ""
   },
-  "socket": "LGA 1851",
-  "form_factor": "Micro ATX",
-  "chipset": "Intel B860",
-  "color": ["BLACK", "GREY"],
-  "pcie_slots": [
-    {
-      "gen": "4.0",
-      "quantity": 1,
-      "lanes": 16,
-      "_id": "69b3abbb81594acde48faaa5"
-    },
-    {
-      "gen": "4.0",
-      "quantity": 1,
-      "lanes": 4,
-      "_id": "69b3abbb81594acde48faaa6"
-    }
-  ],
-  "m2_slots": [
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3abbb81594acde48faaa7"
-    },
-    {
-      "size": "2242-2260",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3abbb81594acde48faaa8"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3abbb81594acde48faaa9"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3abbb81594acde48faaaa"
-    }
-  ],
-  "onboard_ethernet": [
-    {
-      "speed": "2.5 Gb/s",
-      "controller": "Realtek",
-      "_id": "69b3abbb81594acde48faaab"
-    }
-  ],
-  "ecc_support": false,
-  "raid_support": true,
-  "back_connect_connectors": false,
-  "back_panel_ports": ["1 x 2.5 Gb/s Ports (Realtek)"],
-  "lighting": [],
-  "general_product_information": {
-    "amazon_sku": "B0DQ5ZS8NG",
-    "newegg_sku": "N82E16813119712",
-    "walmart_sku": 15040650471
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-11-18T16:10:25.793Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0197105783096",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4711387783092",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90MB1JV0-M0AAY0",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90MB1JV0-M0EAY0",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "TUF GAMING B860M-PLUS WIFI",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "197105783096",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100105544"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100105544"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100105544"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100105544"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0DQ5ZS8NG"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0DQ5ZS8NG"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0DQ5ZS8NG"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0DQ5ZS8NG"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0DQ5ZS8NG"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0DQ5ZS8NG"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0DQ5ZS8NG"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0DQ5ZS8NG"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0DQ5ZS8NG"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0DQ5ZS8NG"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0DQ5ZS8NG"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0DQ5ZS8NG"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0DQ5ZS8NG"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0DQ5ZS8NG"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0DQ5ZS8NG"
+      },
+      {
+        "source": "asus",
+        "channel": "ca",
+        "source_product_id": "90MB1JV0-M0AAY0"
+      },
+      {
+        "source": "asus",
+        "channel": "us",
+        "source_product_id": "90MB1JV0-M0EAY0"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55306353181054"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "ASTGB860MPW"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "90MB1JV0-M0EAY0"
+      },
+      {
+        "source": "caseking",
+        "channel": "de",
+        "source_product_id": "MBAS-817"
+      },
+      {
+        "source": "caseking",
+        "channel": "es",
+        "source_product_id": "90MB1JV0-M0EAY0"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3381537"
+      },
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "21866330"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2301-A3H"
+      },
+      {
+        "source": "fnac",
+        "channel": "fr",
+        "source_product_id": "1-21856493"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3381537"
+      },
+      {
+        "source": "globaldata",
+        "channel": "pt",
+        "source_product_id": "90MB1JV0-M0EAY0"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "209051"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "90MB1JV0-M0EAY0"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3466280"
+      },
+      {
+        "source": "mwave",
+        "channel": "au",
+        "source_product_id": "AC81884"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "PB01AS518"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813119712"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813119712"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "MOT-ASU-04071"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21755461"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21755461"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3324887"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3324887"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3324887"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3324887"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "393936"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202411280223"
+      },
+      {
+        "source": "scan-computer",
+        "channel": "uk",
+        "source_product_id": "154657"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3381537"
+      },
+      {
+        "source": "slg-store",
+        "channel": "it",
+        "source_product_id": "7S1P90MB1JV0-M0EAY0"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "15040650471"
+      }
+    ]
   }
 }

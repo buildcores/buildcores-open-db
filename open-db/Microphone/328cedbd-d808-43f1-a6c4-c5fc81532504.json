@@ -1,19 +1,252 @@
 {
   "opendb_id": "328cedbd-d808-43f1-a6c4-c5fc81532504",
-  "metadata": {
-    "part_numbers": ["HMIQ1S-XX-RG/G", "4P5P7AA"],
-    "name": "HyperX QuadCast S – RGB",
-    "manufacturer": "HyperX"
-  },
+  "weight": 255,
   "connectivity_type": ["USB-A", "USB-C"],
-  "features": ["Gain Control", "Mute Button", "RGB Lighting"],
-  "polar_pattern": ["Cardioid", "Omnidirectional", "Bidirectional"],
-  "lighting": [],
+  "on_device_ports": [
+    {
+      "id": "fca1d415-081a-413a-b6b7-39fbca31e01c",
+      "connector": "USB-C",
+      "roles": ["Audio to Host"]
+    },
+    {
+      "id": "6d025556-6bd7-4578-a883-0d954df7d2ce",
+      "connector": "3.5 mm",
+      "roles": ["Headphone Monitor Output"]
+    }
+  ],
+  "polar_pattern": ["Cardioid", "Omnidirectional", "Bidirectional", "Stereo"],
+  "features": [
+    "Gain Control",
+    "Mute Button",
+    "RGB Lighting",
+    "On-Device Gain Control",
+    "On-Device Mute Control"
+  ],
+  "digital_capture_mode_claims": [
+    {
+      "id": "ec1199b7-2b96-41f8-8806-9fcb51067c07",
+      "sample_rate_khz": 44,
+      "bit_depth_bits": 16,
+      "digital_output_path": "USB Audio",
+      "claim": "maximum"
+    }
+  ],
+  "color": ["BLACK"],
+  "physical_dimensions_claims": [
+    {
+      "id": "252273f8-f579-4ce7-9f7c-c4d7284d5212",
+      "basis": "Microphone Body",
+      "width_mm": 250,
+      "depth_mm": 103,
+      "height_mm": 129
+    }
+  ],
+  "lighting": ["ARGB"],
+  "metadata": {
+    "name": "HyperX QuadCast S – RGB Black",
+    "manufacturer": "HyperX",
+    "series": "Quadcast S",
+    "variant": "Black",
+    "releaseYear": 2020
+  },
   "general_product_information": {
-    "amazon_sku": "B08LG4ZCK4",
-    "newegg_sku": "9SIA0ZXK4D9480",
-    "bestbuy_sku": 6434274,
-    "walmart_sku": 275016209,
     "manufacturer_url": "https://row.hyperx.com/products/hyperx-quadcast-s-usb-microphone"
+  },
+  "identifiers": {
+    "revision": "2026-11-06T18:57:18.222Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0019618804948",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0196188049488",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0740617303551",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "4P5P7AA",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "HMIQ1S-XX-RG/G",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "019618804948",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "196188049488",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "740617303551",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "adorama",
+        "channel": "us",
+        "source_product_id": "HX4P5P7AA"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B08LG4ZCK4"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B08LG4ZCK4"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B08LG4ZCK4"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B08LG4ZCK4"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B08LG4ZCK4"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B08LG4ZCK4"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B08LG4ZCK4"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B08LG4ZCK4"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B08LG4ZCK4"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B08LG4ZCK4"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B08LG4ZCK4"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B08LG4ZCK4"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B08LG4ZCK4"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B08LG4ZCK4"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B08LG4ZCK4"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "11006007"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "HY4P5P7AA"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "2383804"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "2383804"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "178660"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "9SIA0ZXK4D9480"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "2936204"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "2936204"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "2936204"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "2936204"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "318317"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "MKR00002821873"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "2383804"
+      },
+      {
+        "source": "slg-store",
+        "channel": "it",
+        "source_product_id": "7S1P4P5P7AA"
+      }
+    ]
   }
 }

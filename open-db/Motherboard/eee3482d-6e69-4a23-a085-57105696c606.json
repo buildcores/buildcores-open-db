@@ -1,45 +1,50 @@
 {
   "opendb_id": "eee3482d-6e69-4a23-a085-57105696c606",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM4",
+  "form_factor": "Micro ATX",
+  "chipset": "AMD B550",
   "memory": {
     "max": 128,
     "ram_type": "DDR4",
     "slots": 4
   },
-  "storage_devices": {
-    "sata_6_gb_s": 6,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 2,
-    "usb_3_2_gen_1": 1,
-    "usb_3_2_gen_2": 0,
-    "usb_3_2_gen_2x2": 0,
-    "usb_4": 0
-  },
-  "power_connectors": {
-    "cpu_power": []
-  },
-  "bios_features": {
-    "flashback": true,
-    "clear_cmos": true
-  },
-  "audio": {
-    "chipset": "Realtek ALC1200/ALC1220P",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "MSI MAG B550M MORTAR",
-    "manufacturer": "MSI",
-    "series": "MAG",
-    "variant": "B550M MORTAR",
-    "releaseYear": 2020,
-    "part_numbers": ["MAG B550M MORTAR"],
-    "manufacturer_color": "Black"
-  },
-  "socket": "AM4",
-  "form_factor": "Micro ATX",
-  "chipset": "AMD B550",
+  "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "4.0",
@@ -69,33 +74,246 @@
       "interface": "PCIe 3.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 6,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "2.5 Gb/s",
       "controller": "Realtek RTL8125B"
     }
   ],
-  "ecc_support": false,
+  "wireless_networking": "None",
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 1,
+    "usb_3_2_gen_2": 0,
+    "usb_3_2_gen_2x2": 0,
+    "usb_4": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 3,
+    "pump": 1
+  },
+  "rgb_headers": {
+    "argb_5v": 2,
+    "rgb_12v": 1
+  },
+  "front_panel_headers": {
+    "power_led": true,
+    "hdd_led": true
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin"]
+  },
+  "ecc_support": true,
   "raid_support": true,
   "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": true
+  },
+  "audio": {
+    "chipset": "Realtek ALC1200/ALC1220P",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
-    "DisplayPort",
-    "HDMI",
-    "LAN (RJ45)",
-    "Optical S/PDIF Out",
-    "Audio Jacks",
-    "PS/2 Keyboard/Mouse Combo",
-    "USB 2.0/1.1",
-    "USB 3.2 Gen 2 Type-A",
-    "USB 3.2 Gen 2 Type-C",
-    "USB 3.2 Gen 1 Type-A",
-    "Flash BIOS Button"
+    "∙ 1x Display port",
+    "∙ 1x HDMI port",
+    "∙ 1x Flash BIOS Button",
+    "∙ 1x PS/2 keyboard/ mouse combo port",
+    "∙ 2x USB 2.0 Type-A ports",
+    "∙ 1x LAN (RJ45) port",
+    "∙ 2x USB 3.2 Gen 1 5Gbps Type-A ports",
+    "∙ 1x USB 3.2 Gen 2 10Gbps Type-A port",
+    "∙ 1x USB 3.2 Gen 2 10Gbps Type-C port",
+    "∙ 2x Wi-Fi Antenna connectors (MAG B550M MORTAR WIFI",
+    "∙ 5x Audio jacks",
+    "∙ 1x Optical S/PDIF Out connector"
   ],
-  "color": [],
-  "lighting": [],
+  "display_outputs": [
+    {
+      "id": "a26dd8fd-2ccf-4723-8155-2ed7d9cd2c62",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "27865970-c04b-41d5-9825-d5b334c7ad9b",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a processor with integrated graphics; specifications may vary by CPU"
+        }
+      ]
+    },
+    {
+      "id": "0d2294b5-498d-4cae-911b-fab563a6da7d",
+      "connector": "displayport",
+      "count": 1,
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "5a1f162f-a2cb-4d4e-84e1-e949589e3345",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a processor with integrated graphics"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "MSI MAG B550M MORTAR",
+    "manufacturer": "MSI",
+    "series": "MAG",
+    "variant": "B550M MORTAR",
+    "releaseYear": 2020,
+    "manufacturer_color": "Black"
+  },
   "general_product_information": {
-    "amazon_sku": "B089CSPTRH",
-    "newegg_sku": "9SIBMM4K740647",
-    "walmart_sku": 867004897
+    "manufacturer_url": "https://www.msi.com/Motherboard/MAG-B550M-MORTAR/Overview"
+  },
+  "identifiers": {
+    "revision": "2026-11-23T09:47:07.384Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0824142217368",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0824142217368",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "MAG B550M MORTAR",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MAG B550M MORTAR",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "824142217368",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142217368",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B089CSPTRH"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B089CSPTRH"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B089CSPTRH"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B089CSPTRH"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B089CSPTRH"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B089CSPTRH"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B089CSPTRH"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B089CSPTRH"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B089CSPTRH"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B089CSPTRH"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B089CSPTRH"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B089CSPTRH"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B089CSPTRH"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B089CSPTRH"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B089CSPTRH"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "9SIBMM4K740647"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813144328"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "867004897"
+      }
+    ]
   }
 }

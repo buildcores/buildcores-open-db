@@ -1,27 +1,404 @@
 {
   "opendb_id": "db55a52c-7f03-4768-9ab0-66b0e0c3351e",
+  "screen_size": 24,
   "resolution": {
     "horizontalRes": 1920,
     "verticalRes": 1200
   },
+  "refresh_rate": 100,
+  "panel_type": "IPS",
+  "response_time": 8,
+  "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
+  "viewing_angle": "178°/178°",
+  "aspect_ratio": "16:10",
+  "video_outputs": {
+    "usb_c": 2
+  },
+  "connectors": "1x HDMI 1.4 (HDCP 1.4; up to 1920 × 1200 at 100 Hz); 1x DisplayPort 1.4 input (HDCP 1.4); 1x DisplayPort 1.4 output with MST (HDCP 1.4); 1x USB-C upstream (DisplayPort 1.4 Alt Mode; USB 3.2 Gen 1; Power Delivery up to 90 W); 3x USB-A downstream (USB 3.2 Gen 1); 1x USB-C downstream (data only; Power Delivery up to 15 W); 1x RJ-45 Gigabit Ethernet; power connector; security-lock slot; soundbar mounting slots.",
+  "display_inputs": [
+    {
+      "id": "053a41c4-a237-4cd3-bf61-e7e2ee58d7b0",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "connector_label": "HDCP 1.4; TMDS",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "d6c5bc4b-09a6-4f6e-a8b8-89bb9b17d82c",
+          "resolution": {
+            "horizontalRes": 1920,
+            "verticalRes": 1200
+          },
+          "refresh_rate": 100,
+          "claim": "maximum_at_resolution",
+          "dsc": "not_required",
+          "hdr": "not_supported"
+        }
+      ]
+    },
+    {
+      "id": "3f17781a-4c15-472f-b6ea-c6308fa41610",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "connector_label": "HDCP 1.4",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "87bbf470-45be-415f-9c39-e1acac4a3340",
+          "resolution": {
+            "horizontalRes": 1920,
+            "verticalRes": 1200
+          },
+          "refresh_rate": 100,
+          "claim": "maximum_at_resolution",
+          "dsc": "not_required",
+          "hdr": "not_supported"
+        }
+      ]
+    },
+    {
+      "id": "bf7bfabb-f9a4-4733-be2e-31d9f75a28b1",
+      "connector": "usb_c",
+      "count": 1,
+      "version_label": "DisplayPort",
+      "video_signal": "displayport",
+      "transport": "dp_alt_mode",
+      "connector_label": "DisplayPort 1.4 Alt Mode; USB 3.2 Gen 1; Power Delivery up to 90 W",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "cbc5accb-66a0-41da-950f-2bf4b12912aa",
+          "resolution": {
+            "horizontalRes": 1920,
+            "verticalRes": 1200
+          },
+          "refresh_rate": 100,
+          "claim": "maximum_at_resolution",
+          "dsc": "not_required",
+          "hdr": "not_supported"
+        }
+      ]
+    }
+  ],
+  "vesa_mounting": {
+    "support": "yes",
+    "options": [
+      {
+        "id": "4b6862eb-1255-4e65-acd7-2fa842eaca4c",
+        "pattern": "100x100",
+        "mounted_weight_kg": 3.15,
+        "installation": "separate_manufacturer_attachment",
+        "attachment": {
+          "hardware_description": "100 × 100 mm Vesa mounting interface",
+          "weight_kg": 3.15
+        }
+      }
+    ]
+  },
+  "dimensions_with_stand_mm": {
+    "width": 531.8,
+    "height": 364,
+    "height_min": 364,
+    "height_max": 511.2,
+    "depth": 181.75
+  },
+  "dimensions_without_stand_mm": {
+    "width": 531.8,
+    "height": 343.7,
+    "depth": 50.03
+  },
+  "weight": {
+    "with_stand_kg": 5,
+    "without_stand_kg": 3.51
+  },
+  "power_consumption": {
+    "typical_w": 15,
+    "manufacturer_max_w": 190,
+    "note": "Dell specifies 15.0 W on-mode typical power consumption, 190 W maximum power consumption, 15.2 W Pon, 49.5 kWh TEC, 0.3 W standby, 0.3 W off mode, and 1.0 W networked standby. The manufacturer does not explicitly label a separate peak-power value. USB-C Power Delivery is up to 90 W upstream and 15 W downstream; Dell does not explicitly state whether these delivery capacities are included in the 190 W maximum figure."
+  },
+  "max_brightness": 300,
+  "adaptive_sync": "None",
   "metadata": {
     "name": "Dell Pro 24 Plus 16:10 USB-C Hub Monitor - P2425E",
     "manufacturer": "Dell",
-    "part_numbers": ["210-blxd", "2c794e514ba5e385", "P2425E", "PS P2425E"],
     "releaseYear": 2024,
     "manufacturer_color": "Black"
   },
-  "screen_size": 24.07,
-  "refresh_rate": 100,
-  "panel_type": "IPS",
-  "color": ["BLACK"],
-  "lighting": ["None"],
-  "viewing_angle": "178° H x 178° V",
-  "aspect_ratio": "16:10",
   "general_product_information": {
-    "amazon_sku": "B0D2L72PJD",
-    "newegg_sku": "0JC-0004-00VY8",
-    "bestbuy_sku": 6584757,
-    "walmart_sku": 5434999413
+    "manufacturer_url": "https://www.dell.com/en-us/shop/monitors/apd/dell-pro-24-plus-16-10-usb-c-hub-monitor-p2425e/p2425e_monitor/-"
+  },
+  "identifiers": {
+    "revision": "2026-12-03T03:05:00.169Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0884116468653",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "5397184821688",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "5715063784211",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "5715063801154",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "210-blxd",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "2c794e514ba5e385",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "P2425E",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "PS P2425E",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "884116468653",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100063521"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100063521"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100063521"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100063521"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0D2L72PJD"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0D2L72PJD"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0D2L72PJD"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0D2L72PJD"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0D2L72PJD"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0D2L72PJD"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0D2L72PJD"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0D2L72PJD"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0D2L72PJD"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0D2L72PJD"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0D2L72PJD"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0D2L72PJD"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0D2L72PJD"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0D2L72PJD"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0D2L72PJD"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "57851903803774"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6584757"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "DEP2425E"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "DELL-P2425E"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3176337"
+      },
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "25808302"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "6136-1CP"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3176337"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "205590"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "DELL-P2425E"
+      },
+      {
+        "source": "mwave",
+        "channel": "au",
+        "source_product_id": "AC74975"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "0JC-0004-00VY8"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "0JC-0004-00VY8"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21614186"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21614186"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3255737"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3255737"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3255737"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3255737"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "367664"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "MKR00002320395"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3176337"
+      },
+      {
+        "source": "staples",
+        "channel": "us",
+        "source_product_id": "24601159"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "5434999413"
+      }
+    ]
   }
 }

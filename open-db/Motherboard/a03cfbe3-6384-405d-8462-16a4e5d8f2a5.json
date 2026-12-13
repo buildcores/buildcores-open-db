@@ -1,15 +1,91 @@
 {
   "opendb_id": "a03cfbe3-6384-405d-8462-16a4e5d8f2a5",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM5",
+  "form_factor": "Micro ATX",
+  "chipset": "AMD B850",
   "memory": {
     "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
+  "color": ["WHITE"],
+  "lighting": ["ARGB", "RGB"],
+  "pcie_slots": [
+    {
+      "gen": "5.0",
+      "quantity": 1,
+      "lanes": 16
+    }
+  ],
+  "m2_slots": [
+    {
+      "size": "2242/2260/2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2242/2260/2280",
+      "key": "M",
+      "interface": "PCIe 5.0 x4"
+    },
+    {
+      "size": "2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    }
+  ],
   "storage_devices": {
-    "sata_6_gb_s": 0,
+    "sata_6_gb_s": 2,
     "sata_3_gb_s": 0,
     "u2": 0
   },
+  "onboard_ethernet": [
+    {
+      "speed": "2.5 Gb/s",
+      "controller": "Intel"
+    }
+  ],
+  "wireless_networking": "Wifi 7",
   "usb_headers": {
     "usb_2_0": 2,
     "usb_3_2_gen_1": 1,
@@ -17,81 +93,343 @@
     "usb_3_2_gen_2x2": 0,
     "usb_4": 0
   },
-  "power_connectors": {
-    "cpu_power": []
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 3,
+    "pump": 1,
+    "cpu_opt": 1
   },
+  "rgb_headers": {
+    "argb_5v": 3
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 1
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
+  },
+  "ecc_support": true,
+  "raid_support": true,
+  "back_connect_connectors": false,
   "bios_features": {
-    "flashback": false,
-    "clear_cmos": false
+    "flashback": true,
+    "clear_cmos": true
   },
   "audio": {
-    "chipset": "Realtek",
+    "chipset": "Realtek ALC1220P",
     "channels": "7.1"
   },
+  "back_panel_ports": [
+    "1 x USB 20Gbps port (1 x USB Type-C®)",
+    "3 x USB 10Gbps ports (2 x Type-A + 1 x USB Type-C®)",
+    "4 x USB 5Gbps ports (4 x Type-A)",
+    "2 x USB 2.0 ports (2 x Type-A)",
+    "1 x DisplayPort",
+    "1 x HDMI™ port",
+    "1 x Wi-Fi module",
+    "1 x Intel® 2.5Gb Ethernet port",
+    "2 x Audio jacks",
+    "1 x Optical S/PDIF out port",
+    "1 x BIOS FlashBack™ button",
+    "1 x Clear CMOS button"
+  ],
+  "display_outputs": [
+    {
+      "id": "c246d8b0-1b77-4900-b79a-169fe5b3d6b2",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "a6f24d7c-b0e3-4a51-9546-3cd6439acf77",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 30,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a compatible CPU with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "af38887e-1fef-4297-a957-556b50333726",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "22fbc023-1764-4253-91f1-2f21064c537c",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a compatible CPU with integrated graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "ASUS ROG STRIX B850-G GAMING WIFI",
     "manufacturer": "ASUS",
-    "part_numbers": ["ROG STRIX B850-G GAMING WIFI", "90MB1M30-M0EAY0"],
     "series": "ROG",
-    "variant": "STRIX B850-G GAMING WIFI",
+    "variant": "B850-G STRIX GAMING WIFI",
+    "releaseYear": 2025,
     "manufacturer_color": "White"
   },
-  "socket": "AM5",
-  "form_factor": "Micro ATX",
-  "chipset": "AMD B850",
-  "color": ["WHITE"],
-  "pcie_slots": [
-    {
-      "gen": "4.0",
-      "quantity": 1,
-      "lanes": 16
-    }
-  ],
-  "m2_slots": [
-    {
-      "size": "2242-2260",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2242-2260",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    }
-  ],
-  "onboard_ethernet": [
-    {
-      "speed": "2.5 Gb/s",
-      "controller": "Intel"
-    }
-  ],
-  "ecc_support": false,
-  "raid_support": true,
-  "back_connect_connectors": false,
-  "back_panel_ports": ["1 x 2.5 Gb/s Ports (Intel)"],
-  "lighting": [],
   "general_product_information": {
-    "amazon_sku": "B0BSH7KHK5",
-    "walmart_sku": 20591605109
+    "manufacturer_url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-g-gaming-wifi/spec/"
+  },
+  "identifiers": {
+    "revision": "2026-12-05T20:16:31.409Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0199291092266",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4711636092265",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "199291092266",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100142957"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100142957"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100142957"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100142957"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0FH7MB8WV"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0FH7MB8WV"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0FH7MB8WV"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0FH7MB8WV"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0FH7MB8WV"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0FH7MB8WV"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0FH7MB8WV"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0FH7MB8WV"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0FH7MB8WV"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0FH7MB8WV"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0FH7MB8WV"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0FH7MB8WV"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0FH7MB8WV"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0FH7MB8WV"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0FH7MB8WV"
+      },
+      {
+        "source": "asus",
+        "channel": "us",
+        "source_product_id": "90MB1M30-MUVAY0"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "56013389070718"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "90MB1M30-M0EAY0"
+      },
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "MBD3940"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3501837"
+      },
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "24393665"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2301-A49"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3501837"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "213042"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "90MB1M30-M0EAY0"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3561254"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "PB02AS215"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "MOT-ASU-05999"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21815260"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21815260"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3371876"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3371876"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3371876"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3371876"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "404964"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202505270114"
+      },
+      {
+        "source": "scan-computer",
+        "channel": "uk",
+        "source_product_id": "162715"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3501837"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "20591605109"
+      }
+    ]
   }
 }

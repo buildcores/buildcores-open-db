@@ -1,65 +1,36 @@
 {
   "opendb_id": "6dcbfd40-2a59-4e42-a6e5-962859ba3f3e",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "LGA 1851",
+  "form_factor": "ATX",
+  "chipset": "Intel Z890",
   "memory": {
     "max": 128,
     "ram_type": "DDR5",
     "slots": 2
   },
-  "storage_devices": {
-    "sata_6_gb_s": 6,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 2,
-    "usb_3_2_gen_1": 2,
-    "usb_3_2_gen_2": 0,
-    "usb_3_2_gen_2x2": 1,
-    "usb_4": 0
-  },
-  "fan_headers": {
-    "cpu_fan": 1,
-    "case_fan": 4,
-    "pump": 2
-  },
-  "rgb_headers": {
-    "argb_5v": 3,
-    "rgb_12v": 1
-  },
-  "front_panel_headers": {
-    "power_button": true,
-    "power_led": true,
-    "hdd_led": true,
-    "reset_button": true
-  },
-  "other_headers": {
-    "temperature_sensor": 2
-  },
-  "power_connectors": {
-    "cpu_power": ["8-pin", "8-pin"],
-    "main_power": "24-pin"
-  },
-  "bios_features": {
-    "flashback": true,
-    "clear_cmos": true
-  },
-  "audio": {
-    "chipset": "Realtek ALC4080",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "MSI MEG Z890 UNIFY-X",
-    "manufacturer": "MSI",
-    "part_numbers": ["MEG Z890 UNIFY-X"],
-    "series": "MEG",
-    "variant": "Z890 UNIFY-X",
-    "manufacturer_color": "Black",
-    "last_manually_spec_verified_at": "2025-12-16T12:04:37.970Z"
-  },
-  "socket": "LGA 1851",
-  "form_factor": "ATX",
-  "chipset": "Intel Z890",
   "color": ["BLACK"],
+  "lighting": ["ARGB", "RGB"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -101,12 +72,12 @@
     {
       "size": "22110/2280/2260",
       "key": "M",
-      "interface": "PCIe 5.0 x4"
+      "interface": "PCIe 5.0 x4 / PCIe 4.0 x4"
     },
     {
       "size": "2280/2260",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 4.0 x4 / SATA"
     },
     {
       "size": "2280/2260",
@@ -114,34 +85,242 @@
       "interface": "PCIe 5.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 6,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "5 Gb/s",
       "controller": "Intel Killer E5000B"
     }
   ],
+  "wireless_networking": "Wi-Fi 7",
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 2,
+    "usb_3_2_gen_2": 0,
+    "usb_3_2_gen_2x2": 1,
+    "usb_4": 0,
+    "usb_4_80g": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 4,
+    "pump": 2,
+    "cpu_opt": 0
+  },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 1
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 2,
+    "thunderbolt": 1,
+    "com_port": 0
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
+  },
   "ecc_support": false,
   "raid_support": true,
   "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": true
+  },
+  "audio": {
+    "chipset": "Realtek ALC4080",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
-    "1 x Flash BIOS button",
-    "1 x Clear CMOS button",
-    "2 x Thunderbolt 4 USB Type-C ports",
-    "2 x USB 10Gbps Type-C ports",
-    "8 x USB 10Gbps Type-A ports",
-    "1 x PS/2 Mouse port",
-    "1 x PS/2 Keyboard port",
-    "1 x 5Gbps LAN (RJ45) port",
-    "2 x Wi-Fi Antenna connectors",
-    "2 x Audio jacks (Line-out, Mic-in)",
-    "1 x Optical S/PDIF Out connector"
+    "USB 10Gbps (Type-A)",
+    "Flash BIOS Button",
+    "Clear CMOS Button",
+    "Smart Button",
+    "5G LAN",
+    "Wi-Fi / Bluetooth",
+    "HD Audio Connectors",
+    "USB 10Gbps (Type-C)",
+    "Thunderbolt™ 4 40Gbps (Type-C)",
+    "USB 10Gbps (Type-C)",
+    "Keyboard / Mouse",
+    "USB 10Gbps (Type-A)",
+    "Optical S/PDIF-Out"
   ],
-  "wireless_networking": "Wi-Fi 7 Bluetooth 5.4",
-  "lighting": [],
+  "display_outputs": [
+    {
+      "id": "9de7e88b-1b20-4dff-9ecc-e90839470dca",
+      "connector": "usb_c",
+      "count": 2,
+      "version_label": "DisplayPort 2.1 (UHBR20)",
+      "video_signal": "displayport",
+      "transport": "thunderbolt",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "bcb920e9-a255-441f-994a-3b967b4537ff",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a processor with integrated graphics; graphics specifications vary by CPU"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "MSI Z890 MEG UNIFY-X LGA1851 DDR5 ATX",
+    "manufacturer": "MSI",
+    "series": "MEG",
+    "variant": "Z890 UNIFY-X",
+    "releaseYear": 2024,
+    "manufacturer_color": "Black",
+    "last_manually_spec_verified_at": "2025-12-16T12:04:37.970Z"
+  },
   "general_product_information": {
-    "amazon_sku": "B0DM4C1MM2",
-    "newegg_sku": "9SIC1G3KPJ7607",
-    "walmart_sku": 14319200430,
-    "manufacturer_url": "https://www.msi.com/Motherboard/MEG-Z890-UNIFY-X/support#manual"
+    "manufacturer_url": "https://www.msi.com/Motherboard/MEG-Z890-UNIFY-X/Specification"
+  },
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0824142385548",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MEG Z890 UNIFY-X",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142385548",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0DM4C1MM2"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0DM4C1MM2"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0DM4C1MM2"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0DM4C1MM2"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0DM4C1MM2"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0DM4C1MM2"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0DM4C1MM2"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0DM4C1MM2"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0DM4C1MM2"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0DM4C1MM2"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0DM4C1MM2"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0DM4C1MM2"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0DM4C1MM2"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0DM4C1MM2"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0DM4C1MM2"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "MSMEGZ890UNX"
+      },
+      {
+        "source": "msi",
+        "channel": "de",
+        "source_product_id": "2377"
+      },
+      {
+        "source": "msi",
+        "channel": "us",
+        "source_product_id": "2377"
+      },
+      {
+        "source": "mwave",
+        "channel": "au",
+        "source_product_id": "AC86252"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "9SIC1G3KPJ7607"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SIC1G3KPJ7607"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "14319200430"
+      }
+    ]
   }
 }

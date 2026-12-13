@@ -1,69 +1,50 @@
 {
   "opendb_id": "ee46063d-4561-4176-a621-81bda701499b",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM5",
+  "form_factor": "Micro ATX",
+  "chipset": "AMD B650",
   "memory": {
     "max": 192,
     "ram_type": "DDR5",
     "slots": 4
   },
-  "storage_devices": {
-    "sata_6_gb_s": 4,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 2,
-    "usb_3_2_gen_1": 2,
-    "usb_3_2_gen_2": 0,
-    "usb_3_2_gen_2x2": 0,
-    "usb_4": 0,
-    "usb_4_80g": 0
-  },
-  "fan_headers": {
-    "cpu_fan": 1,
-    "case_fan": 3,
-    "cpu_opt": 1,
-    "pump": 0
-  },
-  "rgb_headers": {
-    "argb_5v": 3,
-    "rgb_12v": 1
-  },
-  "front_panel_headers": {
-    "power_button": true,
-    "power_led": true,
-    "reset_button": true,
-    "hdd_led": true
-  },
-  "other_headers": {
-    "temperature_sensor": 0,
-    "thunderbolt": 0,
-    "com_port": 1
-  },
-  "power_connectors": {
-    "cpu_power": ["8-pin", "4-pin"],
-    "main_power": "24-pin"
-  },
-  "bios_features": {
-    "flashback": true,
-    "clear_cmos": false
-  },
-  "audio": {
-    "chipset": "Realtek",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "ASUS PRIME B650M-A WIFI II-CSM AM5 DDR5 Micro-ATX",
-    "manufacturer": "ASUS",
-    "part_numbers": ["PRIME B650M-A WIFI II", "CSM", "90MB1EG0-M0EAY0"],
-    "series": "PRIME",
-    "variant": "B650M-A WIFI II-CSM",
-    "manufacturer_color": "Black / Silver",
-    "releaseYear": 2022
-  },
-  "socket": "AM5",
-  "form_factor": "Micro ATX",
-  "chipset": "AMD B650",
   "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "4.0",
@@ -88,15 +69,62 @@
       "interface": "PCIe 4.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 4,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "2.5 Gb/s",
       "controller": "Realtek"
     }
   ],
+  "wireless_networking": "WiFi 6",
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 2,
+    "usb_3_2_gen_2": 0,
+    "usb_3_2_gen_2x2": 0,
+    "usb_4": 0,
+    "usb_4_80g": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 3,
+    "pump": 0,
+    "cpu_opt": 1
+  },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 1
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 0,
+    "thunderbolt": 0,
+    "com_port": 1
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "4-pin"]
+  },
   "ecc_support": true,
   "raid_support": true,
   "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": false
+  },
+  "audio": {
+    "chipset": "Realtek",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
     "2 x USB 3.2 Gen 2 ports (2 x Type-A)",
     "2 x USB 3.2 Gen 1 ports (2 x Type-A)",
@@ -110,10 +138,329 @@
     "1 x BIOS FlashBack™ button",
     "1 x PS/2 Keyboard/Mouse combo port"
   ],
-  "lighting": ["None"],
-  "wireless_networking": "WiFi 6",
+  "display_outputs": [
+    {
+      "id": "f812a296-e722-4158-8bb8-4586390ce6bd",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "1330c3f2-346e-461e-8b6c-c12d31170cbf",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    },
+    {
+      "id": "a8b2c6b3-035b-4a04-b358-5b65213dba89",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "2a422850-4bbd-43cf-ba6d-0da3fcd5f0c7",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    },
+    {
+      "id": "69675deb-0aca-4813-ad91-0c7d5e469209",
+      "connector": "vga",
+      "count": 1
+    }
+  ],
+  "metadata": {
+    "name": "ASUS PRIME B650M-A WIFI II-CSM AM5 DDR5 Micro-ATX",
+    "manufacturer": "ASUS",
+    "series": "PRIME",
+    "variant": "B650M-A WIFI II-CSM",
+    "releaseYear": 2022,
+    "manufacturer_color": "Black / Silver"
+  },
   "general_product_information": {
-    "amazon_sku": "B0BSVDKRKN",
     "manufacturer_url": "https://www.asus.com/ph/motherboards-components/motherboards/csm/prime-b650m-a-wifi-ii-csm/techspec/"
+  },
+  "identifiers": {
+    "revision": "2026-11-24T05:57:19.247Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0197105034990",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4711387034934",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4711387034934",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "90MB1EG0-M0EAY0",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90MB1EG0-M0EAY0",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "CSM",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "PRIME B650M-A WIFI II",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "197105034990",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "1903987"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "1903987"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "1903987"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "1903987"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0BSVDKRKN"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0BSVDKRKN"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0BSVDKRKN"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0BSVDKRKN"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0BSVDKRKN"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0BSVDKRKN"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0BSVDKRKN"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0BSVDKRKN"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0BSVDKRKN"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0BSVDKRKN"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0BSVDKRKN"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0BSVDKRKN"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0BSVDKRKN"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0BSVDKRKN"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0BSVDKRKN"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55306306781566"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "90MB1EG0-M0EAY0-AG"
+      },
+      {
+        "source": "caseking",
+        "channel": "de",
+        "source_product_id": "MBAS-696"
+      },
+      {
+        "source": "caseking",
+        "channel": "es",
+        "source_product_id": "90MB1EG0-M0EAY0"
+      },
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "MBD3475"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "2880144"
+      },
+      {
+        "source": "computer-orbit",
+        "channel": "uk",
+        "source_product_id": "PRIME B650M-A WIFI II"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2301-A00"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "2880144"
+      },
+      {
+        "source": "globaldata",
+        "channel": "pt",
+        "source_product_id": "90MB1EG0-M0EAY0"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "195109"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "90MB1EG0-M0EAY0-AG"
+      },
+      {
+        "source": "mwave",
+        "channel": "au",
+        "source_product_id": "AC73759"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "PB02AS145"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "MB-6K6-AS"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21306886"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21306886"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3144712"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3144712"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3144712"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3144712"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "332726"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202303010180"
+      },
+      {
+        "source": "scan-computer",
+        "channel": "uk",
+        "source_product_id": "133363"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "2880144"
+      }
+    ]
   }
 }

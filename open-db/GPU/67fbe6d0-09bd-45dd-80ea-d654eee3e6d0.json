@@ -1,5 +1,24 @@
 {
   "opendb_id": "67fbe6d0-09bd-45dd-80ea-d654eee3e6d0",
+  "weight": 1296,
+  "chipset_manufacturer": "NVIDIA",
+  "chipset": "GeForce RTX 5070 Ti",
+  "core_count": 8960,
+  "core_base_clock": 2295,
+  "core_boost_clock": 2467,
+  "memory": 16,
+  "memory_type": "GDDR7",
+  "effective_memory_clock": 1750,
+  "memory_bus": 256,
+  "tdp": 300,
+  "interface": "PCIe 5.0 x16",
+  "frame_sync": "G-Sync",
+  "color": ["WHITE"],
+  "lighting": ["ARGB"],
+  "length": 338,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 3,
+  "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 0,
@@ -16,34 +35,56 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "44fdf921-ef47-4ab1-8b1e-0a45bfbacfc9",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "mode_claims": [
+        {
+          "id": "954b9295-4cd1-436d-82e6-883184ec664a",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 480,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
+    },
+    {
+      "id": "0e3d74eb-fcbe-4045-9eac-8408f2af8556",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native"
+    }
+  ],
   "metadata": {
     "name": "MSI GeForce RTX 5070 Ti 16G GAMING TRIO WHITE",
     "manufacturer": "MSI",
-    "part_numbers": ["G507T-16GTW"],
-    "variant": "TRIO",
     "series": "GAMING",
+    "variant": "TRIO",
     "manufacturer_color": "White",
     "last_manually_spec_verified_at": "2026-02-12T23:42:43.032Z"
   },
-  "chipset_manufacturer": "NVIDIA",
-  "chipset": "GeForce RTX 5070 Ti",
-  "memory": 16,
-  "memory_type": "GDDR7",
-  "core_base_clock": 2295,
-  "core_boost_clock": 2467,
-  "effective_memory_clock": 1750,
-  "memory_bus": 256,
-  "interface": "PCIe 5.0 x16",
-  "color": ["WHITE"],
-  "length": 338,
-  "tdp": 300,
-  "total_slot_width": 3,
-  "cooling": "3 Fans",
-  "core_count": 8960,
-  "frame_sync": "G-Sync",
-  "case_expansion_slot_width": 2,
-  "lighting": ["Multicolor"],
   "general_product_information": {
     "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5070-Ti-16G-GAMING-TRIO-WHITE"
+  },
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "G507T-16GTW",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
   }
 }

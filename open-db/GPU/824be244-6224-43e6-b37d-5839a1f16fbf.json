@@ -1,5 +1,24 @@
 {
   "opendb_id": "824be244-6224-43e6-b37d-5839a1f16fbf",
+  "weight": 811,
+  "chipset_manufacturer": "NVIDIA",
+  "chipset": "GeForce RTX 4070",
+  "core_count": 5888,
+  "core_base_clock": 1920,
+  "core_boost_clock": 2490,
+  "memory": 12,
+  "memory_type": "GDDR6X",
+  "effective_memory_clock": 1313,
+  "memory_bus": 192,
+  "tdp": 200,
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "G-Sync",
+  "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
+  "length": 308,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2,
+  "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 1,
@@ -7,7 +26,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -15,30 +34,46 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "09e8306e-8cf8-40f0-91e3-369394903dd9",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1a",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "7df97a37-c560-4855-999e-30512e37e85b",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "MSI VENTUS 3X GeForce RTX 4070 12 GB",
     "manufacturer": "MSI",
-    "part_numbers": ["RTX 4070 VENTUS 3X 12G"],
-    "series": "GeForce RTX 4070",
-    "variant": "MSI"
+    "series": "VENTUS",
+    "variant": "3X",
+    "releaseYear": 2023,
+    "manufacturer_color": "Black / SIlver"
   },
-  "chipset_manufacturer": "NVIDIA",
-  "chipset": "GeForce RTX 4070",
-  "memory": 12,
-  "memory_type": "GDDR6X",
-  "core_base_clock": 1920,
-  "core_boost_clock": 1920,
-  "effective_memory_clock": 2490,
-  "memory_bus": 0,
-  "interface": "PCIe x16",
-  "frame_sync": "G-Sync",
-  "length": 308,
-  "tdp": 200,
-  "case_expansion_slot_width": 2,
-  "total_slot_width": 2,
-  "cooling": "3 Fans",
-  "color": [],
-  "core_count": 5888,
-  "lighting": [],
-  "general_product_information": {}
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4070-VENTUS-3X-12G"
+  },
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "RTX 4070 VENTUS 3X 12G",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
 }

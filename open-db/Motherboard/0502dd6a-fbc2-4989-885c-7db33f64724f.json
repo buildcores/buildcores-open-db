@@ -1,58 +1,36 @@
 {
   "opendb_id": "0502dd6a-fbc2-4989-885c-7db33f64724f",
-  "memory": {
-    "ram_type": "DDR5",
-    "slots": 2,
-    "max": 96
-  },
-  "storage_devices": {
-    "sata_6_gb_s": 4
-  },
-  "usb_headers": {
-    "usb_2_0": 1,
-    "usb_3_2_gen_1": 1
-  },
-  "fan_headers": {
-    "cpu_fan": 1,
-    "case_fan": 2
-  },
-  "rgb_headers": {
-    "argb_5v": 3
-  },
-  "front_panel_headers": {
-    "power_led": true,
-    "power_button": true,
-    "hdd_led": true,
-    "reset_button": true
-  },
-  "other_headers": {
-    "com_port": 1
-  },
-  "power_connectors": {
-    "cpu_power": [],
-    "main_power": "24-pin"
-  },
-  "bios_features": {
-    "flashback": true,
-    "clear_cmos": false
-  },
-  "audio": {
-    "chipset": "Realtek",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "ASUS B760M-AYW WIFI II",
-    "manufacturer": "ASUS",
-    "variant": "B760M-AYW WIFI II",
-    "manufacturer_color": "Black/Silver",
-    "part_numbers": ["b760m-ayw-wifi-ii"],
-    "series": "AYW",
-    "releaseYear": 2023
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
   },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
+  "memory": {
+    "max": 96,
+    "ram_type": "DDR5",
+    "slots": 2
+  },
   "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -77,12 +55,51 @@
       "interface": "PCIe 4.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 4
+  },
   "onboard_ethernet": [
     {
       "speed": "2.5 Gb/s",
       "controller": "Realtek 2.5Gb Ethernet"
     }
   ],
+  "wireless_networking": "WiFi 6 Bluetooth 5.3",
+  "usb_headers": {
+    "usb_2_0": 1,
+    "usb_3_2_gen_1": 1
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 2
+  },
+  "rgb_headers": {
+    "argb_5v": 3
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "com_port": 1
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": []
+  },
+  "ecc_support": false,
+  "raid_support": true,
+  "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": false
+  },
+  "audio": {
+    "chipset": "Realtek",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
     "4 x USB 5Gbps ports (Type-A)",
     "2 x USB 2.0 ports (Type-A)",
@@ -91,12 +108,69 @@
     "1 x Realtek 2.5Gb Ethernet port",
     "3 x Audio jacks"
   ],
-  "wireless_networking": "WiFi 6 Bluetooth 5.3",
-  "ecc_support": false,
-  "raid_support": true,
-  "back_connect_connectors": false,
-  "lighting": [],
+  "display_outputs": [
+    {
+      "id": "12816a8a-8204-4fb5-9e2f-8ebfa4fbd8b3",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "0060a2fd-e0e3-45ec-9965-dff1ae515bf7",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "ASUS B760M-AYW WIFI II",
+    "manufacturer": "ASUS",
+    "series": "AYW",
+    "variant": "B760M-AYW WIFI II",
+    "releaseYear": 2023,
+    "manufacturer_color": "Black/Silver"
+  },
   "general_product_information": {
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/others/b760m-ayw-wifi-ii/techspec/"
+  },
+  "identifiers": {
+    "revision": "2026-12-05T21:02:58.365Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0192876911501",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4711636065214",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "b760m-ayw-wifi-ii",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "192876911501",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0BSH7R1ZP"
+      }
+    ]
   }
 }

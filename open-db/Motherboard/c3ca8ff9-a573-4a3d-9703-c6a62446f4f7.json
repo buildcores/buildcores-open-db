@@ -1,65 +1,64 @@
 {
   "opendb_id": "c3ca8ff9-a573-4a3d-9703-c6a62446f4f7",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-5",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-6",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM5",
+  "form_factor": "ATX",
+  "chipset": "AMD X870",
   "memory": {
     "max": 256,
     "ram_type": "DDR5",
     "slots": 6
   },
-  "storage_devices": {
-    "sata_6_gb_s": 2,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 2,
-    "usb_3_2_gen_1": 2,
-    "usb_3_2_gen_2": 0,
-    "usb_3_2_gen_2x2": 1,
-    "usb_4": 0
-  },
-  "fan_headers": {
-    "cpu_fan": 1,
-    "case_fan": 4,
-    "pump": 2
-  },
-  "rgb_headers": {
-    "argb_5v": 3,
-    "rgb_12v": 1
-  },
-  "front_panel_headers": {
-    "power_button": true,
-    "power_led": true,
-    "reset_button": true,
-    "hdd_led": true
-  },
-  "other_headers": {
-    "temperature_sensor": 2
-  },
-  "power_connectors": {
-    "cpu_power": ["8-pin", "8-pin"],
-    "main_power": "24-pin"
-  },
-  "bios_features": {
-    "flashback": true,
-    "clear_cmos": true
-  },
-  "audio": {
-    "chipset": "Realtek ALC1220",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "Gigabyte X870 AORUS ELITE X3D ICE ATX AM5 DDR5 ATX",
-    "manufacturer": "Gigabyte",
-    "part_numbers": ["X870 A ELITE X ICE", "X870 AORUS ELITE X3D ICE"],
-    "variant": "X870 ELITE X3D ICE",
-    "series": "AORUS",
-    "manufacturer_color": "White",
-    "last_manually_spec_verified_at": "2025-12-16T14:39:57.292Z"
-  },
-  "socket": "AM5",
-  "form_factor": "ATX",
-  "chipset": "AMD X870",
   "color": ["WHITE", "GREY"],
+  "lighting": ["RGB", "ARGB"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -94,33 +93,325 @@
       "interface": "PCIe 4.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 2,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "5 Gb/s",
       "controller": "Realtek"
     }
   ],
+  "wireless_networking": "Wifi 7",
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 2,
+    "usb_3_2_gen_2": 0,
+    "usb_3_2_gen_2x2": 1,
+    "usb_4": 0,
+    "usb_4_80g": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 4,
+    "pump": 2,
+    "cpu_opt": 1
+  },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 1
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 2,
+    "thunderbolt": 0,
+    "com_port": 0
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
+  },
   "ecc_support": false,
   "raid_support": true,
   "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": true
+  },
+  "audio": {
+    "chipset": "Realtek ALC1220",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
+    "1 x HDMI port (Note)",
+    "1 x power button",
+    "1 x reset button",
     "1 x Q-Flash Plus button",
     "1 x Clear CMOS button",
-    "1 x HDMI port",
-    "2 x USB4 USB Type-C ports",
-    "1 x USB Type-C port (USB 3.2 Gen 2)",
-    "2 x USB 3.2 Gen 2 Type-A ports (Red)",
+    "2 x USB4® USB Type-C® ports (DisplayPort (Note))",
+    "1 x USB Type-C® port, with USB 3.2 Gen 2 support",
+    "2 x USB 3.2 Gen 2 Type-A ports (red)",
     "4 x USB 3.2 Gen 1 ports",
     "1 x USB 2.0/1.1 port",
-    "1 x RJ-45 port (5GbE)",
-    "2 x Antenna connectors (2T2R)",
-    "1 x Optical S/PDIF Out connector",
-    "2 x Audio jacks"
+    "1 x RJ-45 port",
+    "2 x antenna connectors (2T2R)",
+    "1 x optical S/PDIF Out connector",
+    "2 x audio jacks"
   ],
-  "wireless_networking": "Wi-Fi 7 Bluetooth 5.4",
-  "lighting": [],
+  "metadata": {
+    "name": "Gigabyte X870 AORUS ELITE X3D ICE ATX AM5 DDR5 ATX",
+    "manufacturer": "Gigabyte",
+    "series": "AORUS",
+    "variant": "X870 ELITE X3D ICE",
+    "releaseYear": 2025,
+    "manufacturer_color": "White",
+    "last_manually_spec_verified_at": "2025-12-16T14:39:57.292Z"
+  },
   "general_product_information": {
-    "amazon_sku": "B0FRR84MKC",
-    "manufacturer_url": "https://www.gigabyte.com/Motherboard/X870-AORUS-ELITE-X3D-ICE/"
+    "manufacturer_url": "https://www.gigabyte.com/Motherboard/X870-AORUS-ELITE-X3D-ICE/sp"
+  },
+  "identifiers": {
+    "revision": "2026-10-06T15:30:33.011Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4719331876678",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "X870 A ELITE X ICE",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "X870 AORUS ELITE X3D ICE",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "889523053997",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100162103"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100162103"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100162103"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100162103"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0FRR84MKC"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0FRR84MKC"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0FRR84MKC"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0FRR84MKC"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0FRR84MKC"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0FRR84MKC"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0FRR84MKC"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0FRR84MKC"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0FRR84MKC"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0FRR84MKC"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0FRR84MKC"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0FRR84MKC"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0FRR84MKC"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0FRR84MKC"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0FRR84MKC"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "56376503665022"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "X870 AORUS ELITE X3D ICE"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3610031"
+      },
+      {
+        "source": "computer-orbit",
+        "channel": "uk",
+        "source_product_id": "X870 AORUS ELITE X3D ICE"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2305-8RS"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3610031"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "213402"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "X870 AORUS ELITE X3D ICE"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3609149"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "PB02GB179"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813145611"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813145611"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "MOT-GIG-07216"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21839163"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21839163"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3408855"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3408855"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3408855"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3408855"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "412745"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "MKR00014744857"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3610031"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "19678213364"
+      }
+    ]
   }
 }

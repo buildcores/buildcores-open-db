@@ -1,31 +1,381 @@
 {
   "opendb_id": "60ae309d-6bb4-4636-86ae-1d1d2459d3ce",
+  "screen_size": 26.5,
   "resolution": {
     "horizontalRes": 2560,
     "verticalRes": 1440
   },
+  "refresh_rate": 240,
+  "native_refresh_activation": "automatic",
+  "panel_type": "WOLED",
+  "response_time": 0.03,
+  "color": ["BLACK"],
+  "lighting": ["ARGB"],
+  "viewing_angle": "178° H x 178° V",
+  "aspect_ratio": "16:9",
+  "video_outputs": {
+    "hdmi_2_0": 2,
+    "displayport_1_4a": 1
+  },
+  "connectors": "2 x HDMI 2.0                                                    1 x DisplayPort 1.4",
+  "display_inputs": [
+    {
+      "id": "6fd820e1-5dea-4d2d-8042-9dae06ff05e2",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.0",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "3bffae83-7cb1-4ed5-8060-9955f5fb7e19",
+          "resolution": {
+            "horizontalRes": 2560,
+            "verticalRes": 1440
+          },
+          "refresh_rate": 144,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    },
+    {
+      "id": "f1ef0934-0fbf-4b4a-9d7d-3d2c427a27e4",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "mode_claims": [
+        {
+          "id": "b5b2da8f-55f9-443b-a235-dfe33906ff45",
+          "resolution": {
+            "horizontalRes": 2560,
+            "verticalRes": 1440
+          },
+          "refresh_rate": 240,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    }
+  ],
+  "vesa_mounting": {
+    "support": "yes",
+    "options": [
+      {
+        "id": "27ab33a4-e328-4796-8df1-51b8b0a1c4f9",
+        "pattern": "100x100",
+        "mounted_weight_kg": 4.2,
+        "installation": "included_manufacturer_attachment"
+      }
+    ]
+  },
+  "dimensions_with_stand_mm": {
+    "width": 605,
+    "height": 508,
+    "depth": 219
+  },
+  "dimensions_without_stand_mm": {
+    "width": 605,
+    "height": 368,
+    "depth": 50
+  },
+  "weight": {
+    "with_stand_kg": 6.7,
+    "without_stand_kg": 4.2
+  },
+  "power_consumption": {
+    "manufacturer_max_w": 25
+  },
+  "max_brightness": 1300,
+  "hdr": "VESA DisplayHDR True Black 400",
+  "adaptive_sync": "G-Sync Compatible",
   "metadata": {
     "name": "Asus ROG Strix XG27AQDMG 26.5\" 1440p 240Hz WOLED Monitor",
     "manufacturer": "ASUS",
-    "part_numbers": ["XG27AQDMG", "90LM0AH0-B01AB0", "90LM0AH0-B02AB0"],
-    "series": "",
-    "variant": "Black / Red"
+    "series": "ROG",
+    "variant": "Strix OLED XG27AQDMG",
+    "releaseYear": 2024,
+    "manufacturer_color": "Black"
   },
-  "screen_size": 26.5,
-  "refresh_rate": 240,
-  "panel_type": "WOLED",
-  "response_time": 0.03,
-  "color": ["BLACK", "RED"],
-  "viewing_angle": "178° H x 178° V",
-  "aspect_ratio": "16:9",
-  "connectors": "2 x HDMI 2.0                                                    1 x DisplayPort 1.4",
-  "max_brightness": 450,
-  "hdr": "",
-  "adaptive_sync": "G-Sync Compatible",
-  "lighting": [],
   "general_product_information": {
-    "amazon_sku": "B0CZWM44QP",
-    "newegg_sku": "N82E16824281313R",
-    "walmart_sku": 6154808044
+    "manufacturer_url": "https://rog.asus.com/me-en/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqdmg/"
+  },
+  "identifiers": {
+    "revision": "2026-11-12T20:15:23.167Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0197105559653",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4711387559666",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90LM0AH0-B01A70",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90LM0AH0-B01AB0",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90LM0AH0-B02AB0",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "XG27AQDMG",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "197105559653",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100064363"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100064363"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100064363"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100064363"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0CZWM44QP"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0CZWM44QP"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0CZWM44QP"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0CZWM44QP"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0CZWM44QP"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0CZWM44QP"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0CZWM44QP"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0CZWM44QP"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0CZWM44QP"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0CZWM44QP"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0CZWM44QP"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0CZWM44QP"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0CZWM44QP"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0CZWM44QP"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0CZWM44QP"
+      },
+      {
+        "source": "asus",
+        "channel": "ca",
+        "source_product_id": "90LM0AH0-B01AB0"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55306337780094"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "ASXG27AQDMG"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "90LM0AH0-B01A70"
+      },
+      {
+        "source": "caseking",
+        "channel": "de",
+        "source_product_id": "TFAS-288"
+      },
+      {
+        "source": "caseking",
+        "channel": "es",
+        "source_product_id": "90LM0AH0-B01A70"
+      },
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "MON9386"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3206268"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "6135-0LQ"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3206268"
+      },
+      {
+        "source": "globaldata",
+        "channel": "pt",
+        "source_product_id": "90LM0AH0-B01A70"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "203164"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "90LM0AH0-B01A70"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "MO27AS152"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16824281313R"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "MON-ASU-02425"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21625547"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21625547"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3277990"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3277990"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3277990"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3277990"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "377291"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202410140017"
+      },
+      {
+        "source": "scan-computer",
+        "channel": "uk",
+        "source_product_id": "160924"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3206268"
+      },
+      {
+        "source": "slg-store",
+        "channel": "it",
+        "source_product_id": "7S1PXG27AQDMG"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "6154808044"
+      }
+    ]
   }
 }

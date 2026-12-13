@@ -1,5 +1,23 @@
 {
   "opendb_id": "cc71d6b0-3c99-4ebe-9be7-51127579b3a4",
+  "chipset_manufacturer": "NVIDIA",
+  "chipset": "GeForce RTX 3050 6 GB",
+  "core_count": 2304,
+  "core_base_clock": 1042,
+  "core_boost_clock": 1537,
+  "memory": 6,
+  "memory_type": "GDDR6",
+  "effective_memory_clock": 1750,
+  "memory_bus": 96,
+  "tdp": 70,
+  "interface": "PCIe 4.0 x8",
+  "frame_sync": "G-Sync",
+  "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
+  "length": 182,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2,
+  "cooling": "2 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 0,
@@ -12,31 +30,74 @@
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
     "displayport_1_4a": 1,
-    "dvi_d": 0,
+    "dvi_d": 1,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "5794cd88-a6e9-49c4-a403-1d150f6b9da2",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native"
+    },
+    {
+      "id": "2cb9e889-1ef6-46c4-9a01-71e15ee5c876",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4a",
+      "video_signal": "displayport"
+    },
+    {
+      "id": "a744b829-9b82-4739-abfe-283bdfa1a0f9",
+      "connector": "dvi_d",
+      "count": 1,
+      "video_signal": "dvi",
+      "transport": "native"
+    }
+  ],
   "metadata": {
     "name": "Asus LP BRK OC GeForce RTX 3050 6GB GDDR6 Black",
     "manufacturer": "ASUS",
-    "part_numbers": ["rtx3050-o6g-lp-brk"],
-    "series": "GeForce RTX 3050 6GB",
-    "variant": "Asus"
+    "series": "Default",
+    "variant": "LP BRK OC",
+    "releaseYear": 2024,
+    "manufacturer_color": "Black"
   },
-  "chipset_manufacturer": "NVIDIA",
-  "chipset": "GeForce RTX 3050 6 GB",
-  "memory": 6,
-  "memory_type": "GDDR6",
-  "core_base_clock": 1040,
-  "core_boost_clock": 1537,
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
-  "interface": "PCIe x16",
-  "color": ["BLACK"],
-  "length": 182,
-  "tdp": 70,
-  "total_slot_width": 2,
-  "cooling": "2 Fans",
-  "core_count": 0,
-  "lighting": [],
-  "general_product_information": {}
+  "general_product_information": {
+    "manufacturer_url": "https://www.asus.com/in/motherboards-components/graphics-cards/asus/rtx3050-o6g-lp-brk/"
+  },
+  "identifiers": {
+    "revision": "2026-12-04T13:18:26.063Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4711387515259",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "90YV0KQ0-M0NA00",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "rtx3050-o6g-lp-brk",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B09T9H1YNV"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814126724"
+      }
+    ]
+  }
 }

@@ -1,15 +1,81 @@
 {
   "opendb_id": "ad991c87-f2ac-4a69-913a-0cc8c0472b87",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "LGA 1700",
+  "form_factor": "Micro ATX",
+  "chipset": "Intel B660",
   "memory": {
     "max": 64,
     "ram_type": "DDR4",
     "slots": 2
   },
+  "color": ["GREY", "BLACK"],
+  "lighting": [],
+  "pcie_slots": [
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 16
+    },
+    {
+      "gen": "4.0",
+      "quantity": 2,
+      "lanes": 1
+    }
+  ],
+  "m2_slots": [
+    {
+      "size": "2242-2260",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2242-2260",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    }
+  ],
   "storage_devices": {
     "sata_6_gb_s": 0,
     "sata_3_gb_s": 0,
     "u2": 0
   },
+  "onboard_ethernet": [
+    {
+      "speed": "1 Gb/s",
+      "controller": "Realtek"
+    }
+  ],
   "usb_headers": {
     "usb_2_0": 2,
     "usb_3_2_gen_1": 1,
@@ -20,6 +86,9 @@
   "power_connectors": {
     "cpu_power": []
   },
+  "ecc_support": false,
+  "raid_support": true,
+  "back_connect_connectors": false,
   "bios_features": {
     "flashback": false,
     "clear_cmos": false
@@ -28,70 +97,214 @@
     "chipset": "Realtek",
     "channels": "7.1"
   },
+  "back_panel_ports": ["1 x 1 Gb/s Ports (Realtek)"],
   "metadata": {
     "name": "Asus B660 PRIME B660M-K D4 LGA1700 DDR4 Micro ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME B660M-K D4", "90MB1950-M0EAY0", "90MB1950-M1EAY0"],
     "series": "B660",
     "variant": ""
   },
-  "socket": "LGA 1700",
-  "form_factor": "Micro ATX",
-  "chipset": "Intel B660",
-  "color": ["GREY", "BLACK"],
-  "pcie_slots": [
-    {
-      "gen": "4.0",
-      "quantity": 1,
-      "lanes": 16,
-      "_id": "69b3ac32c0db8dfe4bc76071"
-    },
-    {
-      "gen": "4.0",
-      "quantity": 2,
-      "lanes": 1,
-      "_id": "69b3ac32c0db8dfe4bc76072"
-    }
-  ],
-  "m2_slots": [
-    {
-      "size": "2242-2260",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3ac32c0db8dfe4bc76073"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3ac32c0db8dfe4bc76074"
-    },
-    {
-      "size": "2242-2260",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3ac32c0db8dfe4bc76075"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3ac32c0db8dfe4bc76076"
-    }
-  ],
-  "onboard_ethernet": [
-    {
-      "speed": "1 Gb/s",
-      "controller": "Realtek",
-      "_id": "69b3ac32c0db8dfe4bc76077"
-    }
-  ],
-  "ecc_support": false,
-  "raid_support": true,
-  "back_connect_connectors": false,
-  "back_panel_ports": ["1 x 1 Gb/s Ports (Realtek)"],
-  "lighting": [],
-  "general_product_information": {
-    "amazon_sku": "B09P3T6KSZ"
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-09-18T06:22:02.962Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4711081511830",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90MB1950-M0EAY0",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90MB1950-M1EAY0",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "PRIME B660M-K D4",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "195553511834",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "1904942"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "1904942"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "1904942"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "1904942"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B09P3T6KSZ"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B09P3T6KSZ"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B09P3T6KSZ"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B09P3T6KSZ"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B09P3T6KSZ"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B09P3T6KSZ"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B09P3T6KSZ"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B09P3T6KSZ"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B09P3T6KSZ"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B09P3T6KSZ"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B09P3T6KSZ"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B09P3T6KSZ"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B09P3T6KSZ"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B09P3T6KSZ"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B09P3T6KSZ"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55306683253118"
+      },
+      {
+        "source": "caseking",
+        "channel": "de",
+        "source_product_id": "MBAS-607"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "2660678"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2301-9XP"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "2660678"
+      },
+      {
+        "source": "gigantec",
+        "channel": "es",
+        "source_product_id": "22849"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "178149"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "PB01AS346"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3024278"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3024278"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3024278"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3024278"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "300482"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202201070050"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "2660678"
+      }
+    ]
   }
 }

@@ -1,58 +1,36 @@
 {
   "opendb_id": "474f865a-f3b0-49ce-90db-fba6c8e9c793",
-  "memory": {
-    "ram_type": "DDR5",
-    "slots": 2,
-    "max": 96
-  },
-  "storage_devices": {
-    "sata_6_gb_s": 4
-  },
-  "usb_headers": {
-    "usb_2_0": 1,
-    "usb_3_2_gen_1": 1
-  },
-  "fan_headers": {
-    "cpu_fan": 1,
-    "case_fan": 2
-  },
-  "rgb_headers": {
-    "argb_5v": 2
-  },
-  "front_panel_headers": {
-    "power_button": true,
-    "power_led": true,
-    "hdd_led": true,
-    "reset_button": true
-  },
-  "other_headers": {
-    "com_port": 1
-  },
-  "power_connectors": {
-    "cpu_power": ["8-pin"],
-    "main_power": "24-pin"
-  },
-  "bios_features": {
-    "flashback": true,
-    "clear_cmos": false
-  },
-  "audio": {
-    "chipset": "Realtek",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "ASUS PRIME B760M-F WIFI",
-    "manufacturer": "ASUS",
-    "series": "PRIME",
-    "variant": "B760M-F WIFI",
-    "manufacturer_color": "Black",
-    "part_numbers": ["prime-b760m-f-wifi"],
-    "releaseYear": 2025
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
   },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
+  "memory": {
+    "max": 96,
+    "ram_type": "DDR5",
+    "slots": 2
+  },
   "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -77,12 +55,51 @@
       "interface": "4.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 4
+  },
   "onboard_ethernet": [
     {
       "speed": "1 Gb/s",
-      "controller": " Realtek 1Gb Ethernet"
+      "controller": "Realtek"
     }
   ],
+  "wireless_networking": "WiFi 6 Bluetooth 5.3",
+  "usb_headers": {
+    "usb_2_0": 1,
+    "usb_3_2_gen_1": 1
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 2
+  },
+  "rgb_headers": {
+    "argb_5v": 2
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "com_port": 1
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin"]
+  },
+  "ecc_support": false,
+  "raid_support": true,
+  "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": false
+  },
+  "audio": {
+    "chipset": "Realtek",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
     "4 x USB 5Gbps ports (4 x Type-A)",
     "2 x USB 2.0 ports (2 x Type-A)",
@@ -92,12 +109,94 @@
     "1 x Realtek 1Gb Ethernet port",
     "3 x Audio jacks"
   ],
-  "ecc_support": false,
-  "back_connect_connectors": false,
-  "raid_support": true,
-  "wireless_networking": "WiFi 6 Bluetooth 5.3",
-  "lighting": [],
+  "display_outputs": [
+    {
+      "id": "3cc4d819-5e54-4286-af33-52f30482fea9",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "6bf423a0-f1e1-4c69-acf4-20306aee610f",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    },
+    {
+      "id": "e04ec012-721a-40f2-a1df-f7c20f9d75a6",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "1f46366f-aae4-4e51-a71e-219576dccc6e",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 30,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "ASUS PRIME B760M-F WIFI",
+    "manufacturer": "ASUS",
+    "series": "PRIME",
+    "variant": "B760M-F WIFI",
+    "releaseYear": 2025,
+    "manufacturer_color": "Black"
+  },
   "general_product_information": {
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b760m-f-wifi/helpdesk_manual?model2Name=PRIME-B760M-F-WIFI"
+  },
+  "identifiers": {
+    "revision": "2026-12-05T21:11:51.712Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0192876911587",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4711636182232",
+        "region": "ca"
+      },
+      {
+        "type": "mpn",
+        "value": "prime-b760m-f-wifi",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "192876911587",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B09CMG1NG7"
+      },
+      {
+        "source": "amazon",
+        "channel": "in",
+        "source_product_id": "B09CMFHMCS"
+      }
+    ]
   }
 }

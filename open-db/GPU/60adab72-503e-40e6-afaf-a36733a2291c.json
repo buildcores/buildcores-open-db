@@ -1,5 +1,24 @@
 {
   "opendb_id": "60adab72-503e-40e6-afaf-a36733a2291c",
+  "weight": 661,
+  "chipset_manufacturer": "NVIDIA",
+  "chipset": "GeForce RTX 3050 8 GB",
+  "core_count": 2560,
+  "core_base_clock": 1552,
+  "core_boost_clock": 1777,
+  "memory": 8,
+  "memory_type": "GDDR6",
+  "effective_memory_clock": 1750,
+  "memory_bus": 128,
+  "tdp": 130,
+  "interface": "PCIe 4.0 x8",
+  "frame_sync": "G-Sync",
+  "color": ["BLACK"],
+  "lighting": ["None"],
+  "length": 235,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2,
+  "cooling": "2 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 1,
@@ -7,7 +26,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 0,
+    "hdmi_2_1": 1,
     "hdmi_2_0": 1,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -15,31 +34,64 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "f6844ea5-2064-4ce7-a434-84499dcd6afd",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4a",
+      "video_signal": "displayport"
+    },
+    {
+      "id": "e925ab5c-1863-4261-92a7-fe0927c4042e",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "mode_claims": [
+        {
+          "id": "42712f80-34f8-40fa-99b6-5b0292d5ca0c",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI GeForce RTX 3050 VENTUS 2X 8GB",
     "manufacturer": "MSI",
-    "part_numbers": ["GeForce RTX 3050 VENTUS 2X 8G", "RTX 3050 VENTUS 2X 8G", "V397-435R"],
     "series": "VENTUS",
-    "manufacturer_color": "Black",
-    "variant": "2X"
+    "variant": "2X",
+    "releaseYear": 2022,
+    "manufacturer_color": "Black"
   },
-  "chipset_manufacturer": "NVIDIA",
-  "chipset": "GeForce RTX 3050 8 GB",
-  "memory": 8,
-  "memory_type": "GDDR6",
-  "core_base_clock": 1550,
-  "core_boost_clock": 1550,
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
-  "interface": "PCIe x16",
-  "frame_sync": "G-Sync",
-  "length": 235,
-  "tdp": 130,
-  "case_expansion_slot_width": 2,
-  "total_slot_width": 2,
-  "cooling": "2 Fans",
-  "color": [],
-  "core_count": 0,
-  "lighting": [],
-  "general_product_information": {}
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-3050-VENTUS-2X-8G/Overview"
+  },
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "GeForce RTX 3050 VENTUS 2X 8G",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "RTX 3050 VENTUS 2X 8G",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "V397-435R",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
 }

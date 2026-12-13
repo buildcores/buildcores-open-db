@@ -1,16 +1,110 @@
 {
   "opendb_id": "f5186b56-25b2-410d-88c8-da06f068f1f3",
+  "weight": 420,
+  "speaker_product_kind": "Portable",
+  "color": ["GREY", "WHITE"],
+  "amplification": "Amplification Included",
+  "included_components": [
+    {
+      "id": "e9b93e5a-7757-4db4-bdef-9022eaa2e04b",
+      "role": "Speaker",
+      "component_label": "Ultimate Ears WONDERBOOM 4",
+      "quantity": 1,
+      "weight_g": 420,
+      "dimensions_mm": {
+        "width": 95.3,
+        "height": 104
+      }
+    }
+  ],
+  "included_audio_unit_count": 1,
+  "audio_input_paths": [
+    {
+      "id": "d4a21451-eb32-4922-b322-a10e4a3a9082",
+      "method": "Bluetooth Audio",
+      "adapter_requirement": "Direct",
+      "conditions": "Bluetooth audio playback; source device must support Bluetooth A2DP. Supports connection to up to two source devices simultaneously."
+    }
+  ],
+  "operating_power_sources": [
+    {
+      "id": "871f3d5f-d1c9-47c4-a704-9df6b41f2243",
+      "source": "Battery",
+      "powered_component": "Ultimate Ears WONDERBOOM 4",
+      "conditions": "Built-in rechargeable lithium-ion battery powers portable playback."
+    }
+  ],
+  "battery_runtime_claims": [
+    {
+      "id": "2b88b62b-c117-4502-bfac-343501a50c07",
+      "hours": 14,
+      "use": "Audio Playback",
+      "qualifier": "Up To",
+      "conditions": "Manufacturer claims up to 14 hours; actual runtime varies with use, settings, and environment."
+    }
+  ],
+  "charging_inputs": [
+    {
+      "id": "7c90f769-eb13-4285-aee1-f28c889ef71e",
+      "method": "USB-C",
+      "target": "Ultimate Ears WONDERBOOM 4",
+      "conditions": "USB-C charging input for the built-in rechargeable lithium-ion battery; approximately 2.6 hours to charge with a BC1.2-compliant adapter."
+    }
+  ],
+  "lighting": ["None"],
   "metadata": {
-    "name": "Ultimate Ears WONDERBOOM 4 Portable Bluetooth Speaker Joyous Bright",
-    "manufacturer": "Logitech / Ultimate Ears",
-    "part_numbers": ["b7bc18d7f8548343", "984-001876"],
+    "name": "Ultimate Ears WONDERBOOM 4 Portable Bluetooth Speaker - Joyous Bright",
+    "manufacturer": "Ultimate Ears",
     "releaseYear": 2024
   },
-  "lighting": ["None"],
   "general_product_information": {
-    "amazon_sku": "B0BRXJ9WTD",
-    "newegg_sku": "9SIC6CTKVD7070",
-    "bestbuy_sku": 6584244,
-    "walmart_sku": 13530460979
+    "manufacturer_url": "https://www.ultimateears.com/en-us/shop/p/wonderboom-4.984-001879"
+  },
+  "identifiers": {
+    "revision": "2026-11-06T03:26:46.121Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0097855189974",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "984-001879",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "984-001879",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "097855189974",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0BRXKFDJD"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "10315538"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16855247033"
+      },
+      {
+        "source": "staples",
+        "channel": "us",
+        "source_product_id": "IM1KS0752"
+      }
+    ]
   }
 }

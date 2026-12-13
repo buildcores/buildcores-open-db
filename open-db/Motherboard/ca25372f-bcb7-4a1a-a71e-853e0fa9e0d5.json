@@ -1,59 +1,50 @@
 {
   "opendb_id": "ca25372f-bcb7-4a1a-a71e-853e0fa9e0d5",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "LGA 1700",
+  "form_factor": "ATX",
+  "chipset": "Intel Z690",
   "memory": {
     "max": 128,
     "ram_type": "DDR4",
     "slots": 4
   },
-  "storage_devices": {
-    "sata_6_gb_s": 6,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 2,
-    "usb_3_2_gen_1": 2,
-    "usb_3_2_gen_2": 0,
-    "usb_3_2_gen_2x2": 0,
-    "usb_4": 0
-  },
-  "fan_headers": {
-    "case_fan": 3,
-    "cpu_fan": 1,
-    "cpu_opt": 1,
-    "pump": 1
-  },
-  "rgb_headers": {
-    "argb_5v": 2,
-    "rgb_12v": 2
-  },
-  "other_headers": {
-    "com_port": 1,
-    "thunderbolt": 2
-  },
-  "power_connectors": {
-    "cpu_power": ["8-pin", "4-pin"],
-    "main_power": "24-pin"
-  },
-  "bios_features": {
-    "flashback": true,
-    "clear_cmos": false
-  },
-  "audio": {
-    "chipset": "Realtek",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "Gigabyte Z690 UD AX DDR4 (rev. 1.x)",
-    "manufacturer": "Gigabyte",
-    "part_numbers": ["Z690 UD AX DDR4"],
-    "variant": "Z690 AX",
-    "series": "Ultra Durable"
-  },
-  "socket": "LGA 1700",
-  "form_factor": "ATX",
-  "chipset": "Intel Z690",
-  "color": ["BLACK"],
+  "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -88,15 +79,56 @@
       "interface": "PCIe 4.0 x4/x2"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 6,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "2.5 Gb/s",
       "controller": "Realtek 2.5GbE LAN chip"
     }
   ],
+  "wireless_networking": "Wi-Fi 6 / Wi-Fi 6E",
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 1,
+    "usb_3_2_gen_2": 0,
+    "usb_3_2_gen_2x2": 0,
+    "usb_4": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 3,
+    "pump": 1
+  },
+  "rgb_headers": {
+    "argb_5v": 2,
+    "rgb_12v": 2
+  },
+  "front_panel_headers": {
+    "reset_button": true
+  },
+  "other_headers": {
+    "thunderbolt": 2,
+    "com_port": 1
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "4-pin"]
+  },
   "ecc_support": false,
   "raid_support": true,
   "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": false
+  },
+  "audio": {
+    "chipset": "Realtek",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
     "1 x PS/2 keyboard/mouse port",
     "2 x SMA antenna connectors",
@@ -109,12 +141,171 @@
     "1 x RJ-45 port",
     "3 x audio jacks"
   ],
-  "wireless_networking": "Wi-Fi 6 / Wi-Fi 6E",
-  "lighting": [],
+  "display_outputs": [
+    {
+      "id": "b490775b-c4b2-41c5-ba62-0d31ca59de4b",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "HDMI 2.1 TMDS Compatible",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "85d8b0ac-2003-460b-895e-b8efbf1ddda7",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Maximum 4096 × 2160 @ 60 Hz; HDCP 2.3; requires supported CPU integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "c84873fe-eb86-4cb5-87d1-1adc9d49bdfd",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "DisplayPort 1.2",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "62d749e9-c6b2-4a2e-ae38-c6a281aecf1a",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2304
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Maximum 4096 × 2304 @ 60 Hz; HDCP 2.3; requires supported CPU integrated graphics"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "Gigabyte Z690 UD AX DDR4 (rev. 1.x)",
+    "manufacturer": "Gigabyte",
+    "series": "Ultra Durable",
+    "variant": "Z690 AX",
+    "releaseYear": 2021,
+    "manufacturer_color": "Black / Grey"
+  },
   "general_product_information": {
-    "amazon_sku": "B09JZGTYXJ",
-    "newegg_sku": "N82E16813145348",
-    "walmart_sku": 861805437,
     "manufacturer_url": "https://www.gigabyte.com/Motherboard/Z690-UD-AX-DDR4-rev-1x/sp"
+  },
+  "identifiers": {
+    "revision": "2026-11-13T12:07:08.859Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0889523029985",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "Z690 UD AX DDR4",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "889523029985",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B09JZGTYXJ"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B09JZGTYXJ"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B09JZGTYXJ"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B09JZGTYXJ"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B09JZGTYXJ"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B09JZGTYXJ"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B09JZGTYXJ"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B09JZGTYXJ"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B09JZGTYXJ"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B09JZGTYXJ"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B09JZGTYXJ"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B09JZGTYXJ"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B09JZGTYXJ"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B09JZGTYXJ"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B09JZGTYXJ"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813145348"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813145348"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "861805437"
+      }
+    ]
   }
 }

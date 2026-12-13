@@ -1,15 +1,95 @@
 {
   "opendb_id": "eca49b1c-0ff5-49db-b6de-1d216be6d0ef",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "LGA 1200",
+  "form_factor": "ATX",
+  "chipset": "Intel Z590",
   "memory": {
     "max": 128,
     "ram_type": "DDR4",
     "slots": 4
   },
+  "color": [],
+  "lighting": [],
+  "pcie_slots": [
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 16
+    },
+    {
+      "gen": "3.0",
+      "quantity": 1,
+      "lanes": 4
+    },
+    {
+      "gen": "3.0",
+      "quantity": 2,
+      "lanes": 1
+    }
+  ],
+  "m2_slots": [
+    {
+      "size": "2242/2260/2280/22110",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2242/2260/2280",
+      "key": "M",
+      "interface": "PCIe 3.0 x4 & SATA"
+    },
+    {
+      "size": "2242/2260/2280/22110",
+      "key": "M",
+      "interface": "PCIe 3.0 x4 & SATA"
+    }
+  ],
   "storage_devices": {
     "sata_6_gb_s": 4,
     "sata_3_gb_s": 0,
     "u2": 0
   },
+  "onboard_ethernet": [
+    {
+      "speed": "2.5 Gb/s",
+      "controller": "Realtek"
+    }
+  ],
   "usb_headers": {
     "usb_2_0": 2,
     "usb_3_2_gen_1": 2,
@@ -20,6 +100,9 @@
   "power_connectors": {
     "cpu_power": []
   },
+  "ecc_support": false,
+  "raid_support": true,
+  "back_connect_connectors": false,
   "bios_features": {
     "flashback": false,
     "clear_cmos": true
@@ -28,67 +111,6 @@
     "chipset": "Realtek ALC897",
     "channels": "7.1"
   },
-  "metadata": {
-    "name": "PRIME Z590-P",
-    "manufacturer": "ASUS",
-    "series": "PRIME",
-    "variant": null,
-    "releaseYear": 2021,
-    "part_numbers": ["PRIME Z590-P"]
-  },
-  "socket": "LGA 1200",
-  "form_factor": "ATX",
-  "chipset": "Intel Z590",
-  "pcie_slots": [
-    {
-      "gen": "4.0",
-      "quantity": 1,
-      "lanes": 16,
-      "_id": "69b3ac8c1698c6213208e4bb"
-    },
-    {
-      "gen": "3.0",
-      "quantity": 1,
-      "lanes": 4,
-      "_id": "69b3ac8c1698c6213208e4bc"
-    },
-    {
-      "gen": "3.0",
-      "quantity": 2,
-      "lanes": 1,
-      "_id": "69b3ac8c1698c6213208e4bd"
-    }
-  ],
-  "m2_slots": [
-    {
-      "size": "2242/2260/2280/22110",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3ac8c1698c6213208e4be"
-    },
-    {
-      "size": "2242/2260/2280",
-      "key": "M",
-      "interface": "PCIe 3.0 x4 & SATA",
-      "_id": "69b3ac8c1698c6213208e4bf"
-    },
-    {
-      "size": "2242/2260/2280/22110",
-      "key": "M",
-      "interface": "PCIe 3.0 x4 & SATA",
-      "_id": "69b3ac8c1698c6213208e4c0"
-    }
-  ],
-  "onboard_ethernet": [
-    {
-      "speed": "2.5 Gb/s",
-      "controller": "Realtek",
-      "_id": "69b3ac8c1698c6213208e4c1"
-    }
-  ],
-  "ecc_support": false,
-  "raid_support": true,
-  "back_connect_connectors": false,
   "back_panel_ports": [
     "USB 3.2 Gen 2x2",
     "USB 3.2 Gen 2",
@@ -101,11 +123,149 @@
     "Optical S/PDIF out port",
     "PS/2 Keyboard/Mouse combo port"
   ],
-  "color": [],
-  "lighting": [],
-  "general_product_information": {
-    "amazon_sku": "B08VGXKB9T",
-    "newegg_sku": "N82E16813119372R",
-    "walmart_sku": 383042792
+  "metadata": {
+    "name": "PRIME Z590-P",
+    "manufacturer": "ASUS",
+    "series": "PRIME",
+    "variant": null,
+    "releaseYear": 2021
+  },
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0195553101554",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "PRIME Z590-P",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "195553101554",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "adorama",
+        "channel": "us",
+        "source_product_id": "AS90MB16I0"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B08VGXKB9T"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B08VGXKB9T"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B08VGXKB9T"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B08VGXKB9T"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B08VGXKB9T"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B08VGXKB9T"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B08VGXKB9T"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B08VGXKB9T"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B08VGXKB9T"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B08VGXKB9T"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B08VGXKB9T"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B08VGXKB9T"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B08VGXKB9T"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B08VGXKB9T"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B08VGXKB9T"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "ASPRIMEZ590P"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "2463809"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "2463809"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813119372R"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813119372R"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "2463809"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "383042792"
+      }
+    ]
   }
 }

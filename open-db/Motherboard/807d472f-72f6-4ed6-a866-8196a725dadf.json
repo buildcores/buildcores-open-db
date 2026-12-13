@@ -1,76 +1,50 @@
 {
   "opendb_id": "807d472f-72f6-4ed6-a866-8196a725dadf",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "LGA 1851",
+  "form_factor": "ATX",
+  "chipset": "Intel B860",
   "memory": {
     "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
-  "storage_devices": {
-    "sata_6_gb_s": 4,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 2,
-    "usb_3_2_gen_1": 1,
-    "usb_3_2_gen_2": 1,
-    "usb_3_2_gen_2x2": 0,
-    "usb_4": 0,
-    "usb_4_80g": 0
-  },
-  "fan_headers": {
-    "cpu_fan": 1,
-    "case_fan": 5,
-    "pump": 1,
-    "cpu_opt": 0
-  },
-  "rgb_headers": {
-    "argb_5v": 3,
-    "rgb_12v": 2
-  },
-  "front_panel_headers": {
-    "power_button": true,
-    "reset_button": true,
-    "hdd_led": true,
-    "power_led": true
-  },
-  "other_headers": {
-    "temperature_sensor": 0,
-    "thunderbolt": 1,
-    "com_port": 0
-  },
-  "power_connectors": {
-    "cpu_power": ["8-pin", "8-pin"],
-    "main_power": "24-pin"
-  },
-  "bios_features": {
-    "flashback": true,
-    "clear_cmos": true
-  },
-  "audio": {
-    "chipset": "Realtek ALC897 Codec",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "MSI MAG B860 TOMAHAWK WIFI DDR5 ATX",
-    "manufacturer": "MSI",
-    "part_numbers": [
-      "MAG B860 TOMAHAWK WIFI",
-      "7E39-001R",
-      "B860",
-      "B860TOMAHAWKWIFI",
-      "B860 Tomahawk WiFi",
-      "911-7E39-001"
-    ],
-    "series": "MAG",
-    "variant": "B860 TOMAHAWK WIFI",
-    "releaseYear": 2025,
-    "manufacturer_color": "Black"
-  },
-  "socket": "LGA 1851",
-  "form_factor": "ATX",
-  "chipset": "Intel B860",
   "color": ["BLACK", "YELLOW"],
+  "lighting": ["ARGB", "RGB"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -105,15 +79,62 @@
       "interface": "PCIe 4.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 4,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "5 Gb/s",
       "controller": "Intel Killer E5000"
     }
   ],
+  "wireless_networking": "Wifi 7",
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 1,
+    "usb_3_2_gen_2": 1,
+    "usb_3_2_gen_2x2": 0,
+    "usb_4": 0,
+    "usb_4_80g": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 5,
+    "pump": 1,
+    "cpu_opt": 0
+  },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 2
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 0,
+    "thunderbolt": 1,
+    "com_port": 0
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
+  },
   "ecc_support": false,
   "raid_support": true,
   "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": true
+  },
+  "audio": {
+    "chipset": "Realtek ALC897 Codec",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
     "Clear CMOS Button",
     "DisplayPort",
@@ -130,12 +151,332 @@
     "Wi-Fi / Bluetooth",
     "S/PDIF-OUT"
   ],
-  "lighting": ["ARGB"],
-  "wireless_networking": "Wifi 7",
+  "metadata": {
+    "name": "MSI MAG B860 TOMAHAWK WIFI DDR5 ATX",
+    "manufacturer": "MSI",
+    "series": "MAG",
+    "variant": "B860 TOMAHAWK WIFI",
+    "releaseYear": 2025,
+    "manufacturer_color": "Black"
+  },
   "general_product_information": {
-    "amazon_sku": "B0DQBJ64KH",
-    "newegg_sku": "N82E16813144692",
-    "walmart_sku": 15036910379,
     "manufacturer_url": "https://www.msi.com/Motherboard/MAG-B860-TOMAHAWK-WIFI/Specification"
+  },
+  "identifiers": {
+    "revision": "2026-10-27T23:18:01.476Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0824142390177",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4711377279642",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "7E39-001R",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "911-7E39-001",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "B860",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "B860 Tomahawk WiFi",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "B860TOMAHAWKWIFI",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MAG B860 TOMAHAWK WIFI",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142390177",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100102369"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100102369"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100102369"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100102369"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0DQBJ64KH"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0DQBJ64KH"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0DQBJ64KH"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0DQBJ64KH"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0DQBJ64KH"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0DQBJ64KH"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0DQBJ64KH"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0DQBJ64KH"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0DQBJ64KH"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0DQBJ64KH"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0DQBJ64KH"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0DQBJ64KH"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0DQBJ64KH"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0DQBJ64KH"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0DQBJ64KH"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55306980655486"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "MSMAGB860TWF"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "MAG B860 TOMAHAWK WIFI"
+      },
+      {
+        "source": "caseking",
+        "channel": "de",
+        "source_product_id": "MBMC-582"
+      },
+      {
+        "source": "caseking",
+        "channel": "es",
+        "source_product_id": "911-7E39-06S"
+      },
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "MBD3856"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3386584"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2303-9HP"
+      },
+      {
+        "source": "fnac",
+        "channel": "fr",
+        "source_product_id": "1-22133121"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3386584"
+      },
+      {
+        "source": "gigantec",
+        "channel": "es",
+        "source_product_id": "30761"
+      },
+      {
+        "source": "globaldata",
+        "channel": "pt",
+        "source_product_id": "911-7E39-06S"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "208582"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "MAG B860 TOMAHAWK WIFI"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3467744"
+      },
+      {
+        "source": "msi",
+        "channel": "de",
+        "source_product_id": "2456"
+      },
+      {
+        "source": "msi",
+        "channel": "us",
+        "source_product_id": "2456"
+      },
+      {
+        "source": "mwave",
+        "channel": "au",
+        "source_product_id": "AC81754"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "PB01MS275"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813144692"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813144692"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "MOT-MSI-04080"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21755500"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21755500"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3349213"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3349213"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3349213"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3349213"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "393974"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202412100068"
+      },
+      {
+        "source": "scan-computer",
+        "channel": "uk",
+        "source_product_id": "166113"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3386584"
+      },
+      {
+        "source": "slg-store",
+        "channel": "it",
+        "source_product_id": "7S1PB860-TMHK-WIFI"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "15036910379"
+      }
+    ]
   }
 }

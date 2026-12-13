@@ -1,32 +1,336 @@
 {
   "opendb_id": "d17683cf-44c4-4d88-b1d1-65ad534ad40a",
+  "screen_size": 34,
   "resolution": {
     "horizontalRes": 3440,
     "verticalRes": 1440
   },
+  "refresh_rate": 175,
+  "native_refresh_activation": "automatic",
+  "panel_type": "QD-OLED",
+  "response_time": 0.03,
+  "color": ["BLACK"],
+  "lighting": ["None"],
+  "viewing_angle": "178° H x 178° V",
+  "aspect_ratio": "21:9",
+  "video_outputs": {
+    "hdmi_2_1": 2,
+    "displayport_1_4a": 1,
+    "usb_c": 1
+  },
+  "connectors": "2 x HDMI 2.1                                                       1 x DisplayPort 1.4a                                                    1 x USB Type-C",
+  "display_inputs": [
+    {
+      "id": "4d7d7f9a-674e-4533-84e0-5b6af9ae0892",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "mode_claims": [
+        {
+          "id": "b067d7c9-d6de-43e8-a187-8219c579492c",
+          "resolution": {
+            "horizontalRes": 3440,
+            "verticalRes": 1440
+          },
+          "refresh_rate": 175,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    },
+    {
+      "id": "04e7566a-741a-4480-b802-e365b8fca2e5",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "mode_claims": [
+        {
+          "id": "7b2bbee3-5dbd-406d-a653-bdf13b9ebe22",
+          "resolution": {
+            "horizontalRes": 3440,
+            "verticalRes": 1440
+          },
+          "refresh_rate": 175,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    },
+    {
+      "id": "b8437d3e-2ca2-4ddd-ac31-161df2d45312",
+      "connector": "usb_c",
+      "count": 1,
+      "video_signal": "displayport",
+      "transport": "dp_alt_mode",
+      "mode_claims": [
+        {
+          "id": "6810db7f-13be-46bc-a408-61739cae1bf4",
+          "resolution": {
+            "horizontalRes": 3440,
+            "verticalRes": 1440
+          },
+          "refresh_rate": 175,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    }
+  ],
+  "vesa_mounting": {
+    "support": "yes",
+    "options": [
+      {
+        "id": "3d188bd9-60cd-4d92-bcea-7011c5cac6bb",
+        "pattern": "100x100",
+        "mounted_weight_kg": 6.67,
+        "installation": "included_manufacturer_attachment"
+      }
+    ]
+  },
+  "dimensions_with_stand_mm": {
+    "width": 812,
+    "height": 427,
+    "depth": 318
+  },
+  "dimensions_without_stand_mm": {
+    "width": 812,
+    "height": 361,
+    "depth": 130
+  },
+  "weight": {
+    "with_stand_kg": 8.8,
+    "without_stand_kg": 6.67
+  },
+  "max_brightness": 1000,
+  "hdr": "VESA DisplayHDR True Black 400",
+  "adaptive_sync": "FreeSync Premium Pro",
   "metadata": {
     "name": "MSI MAG 341CQP 34\" 3440x1440 175Hz QD-OLED Curved Monitor",
     "manufacturer": "MSI",
-    "part_numbers": ["MAG 341CQP QD-OLED", "341CQP", "9S6-3DD04T-001"],
     "series": "",
-    "variant": "Black / Silver"
+    "variant": "Black / Silver",
+    "releaseYear": 2024,
+    "manufacturer_color": "Black"
   },
-  "screen_size": 34,
-  "refresh_rate": 175,
-  "panel_type": "QD-OLED",
-  "response_time": 0.03,
-  "color": ["BLACK", "GREY"],
-  "viewing_angle": "178° H x 178° V",
-  "aspect_ratio": "21:9",
-  "connectors": "2 x HDMI 2.1                                                    1 x DisplayPort 1.4a                                                    1 x USB Type-C",
-  "max_brightness": 1000,
-  "hdr": "",
-  "adaptive_sync": "FreeSync",
-  "lighting": [],
   "general_product_information": {
-    "amazon_sku": "B0CTRXPJMC",
-    "newegg_sku": "N82E16824475350R",
-    "walmart_sku": 5379656037,
-    "ibuypower_sku": "30675"
+    "manufacturer_url": "https://www.msi.com/Monitor/MAG-341CQP-QD-OLED"
+  },
+  "identifiers": {
+    "revision": "2026-10-27T23:18:01.476Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0824142337509",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "341CQP",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "9S6-3DD04T-001",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MAG 341CQP QD-OLED",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142337509",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0CTRXPJMC"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0CTRXPJMC"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0CTRXPJMC"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0CTRXPJMC"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0CTRXPJMC"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0CTRXPJMC"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0CTRXPJMC"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0CTRXPJMC"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0CTRXPJMC"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0CTRXPJMC"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0CTRXPJMC"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0CTRXPJMC"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0CTRXPJMC"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0CTRXPJMC"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0CTRXPJMC"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55308668830078"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "MSM341CQPQDO"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "MAG 341CQP QD-OLED"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3099808"
+      },
+      {
+        "source": "fnac",
+        "channel": "fr",
+        "source_product_id": "1-20217343"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3099808"
+      },
+      {
+        "source": "ibuypower",
+        "channel": "us",
+        "source_product_id": "30675"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "MAG 341CQP QD-OLED"
+      },
+      {
+        "source": "msi",
+        "channel": "de",
+        "source_product_id": "2080"
+      },
+      {
+        "source": "msi",
+        "channel": "us",
+        "source_product_id": "2080"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16824475350R"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16824475350R"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "MON-MSI-01776"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3246769"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3246769"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3246769"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3246769"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "358995"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202403080003"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3099808"
+      },
+      {
+        "source": "slg-store",
+        "channel": "it",
+        "source_product_id": "7S1P9S6-3DD04T-001"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "5379656037"
+      }
+    ]
   }
 }

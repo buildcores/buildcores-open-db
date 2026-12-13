@@ -1,10 +1,32 @@
 {
   "opendb_id": "68630907-3ec4-4111-a43a-3084b6bc61cd",
+  "weight": 2050,
+  "chipset_manufacturer": "NVIDIA",
+  "chipset": "GeForce RTX 5090",
+  "core_count": 21760,
+  "core_base_clock": 2010,
+  "core_boost_clock": 2437,
+  "memory": 32,
+  "memory_type": "GDDR7",
+  "effective_memory_clock": 1750,
+  "memory_bus": 512,
+  "tdp": 575,
+  "interface": "PCIe 5.0 x16",
+  "frame_sync": "G-Sync",
+  "color": ["BLACK", "GREY"],
+  "lighting": ["ARGB", "RGB"],
+  "length": 288.46,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.5,
+  "cooling": "Hybrid",
+  "radiator_size": 360,
+  "fan_size": 120,
+  "fan_quantity": 3,
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 0,
     "pcie_12VHPWR": 0,
-    "pcie_12V_2x6": 0
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
     "hdmi_2_1": 2,
@@ -15,31 +37,51 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "860e1015-539f-46a8-8d5a-43823b876571",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "2a6c787b-fd86-4b92-a7a8-e319fd971063",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "Asus ROG Astral LC GeForce RTX 5090 32 GB",
     "manufacturer": "ASUS",
-    "part_numbers": ["rog-astral-lc-rtx5090-32g-gaming", "90YV0LW3-M0NA00"],
-    "series": "ROG",
-    "variant": "Astral LC",
+    "series": "ROG Astral",
+    "variant": "LC",
+    "releaseYear": 2025,
     "manufacturer_color": "Black / Silver"
   },
-  "chipset_manufacturer": "NVIDIA",
-  "chipset": "GeForce RTX 5090",
-  "memory": 32,
-  "memory_type": "GDDR7",
-  "core_base_clock": 2010,
-  "core_boost_clock": 2010,
-  "effective_memory_clock": 0,
-  "memory_bus": 512,
-  "interface": "PCIe x16",
-  "frame_sync": "G-Sync",
-  "length": 288,
-  "tdp": 575,
-  "case_expansion_slot_width": 2,
-  "total_slot_width": 3,
-  "cooling": "Hybrid",
-  "color": [],
-  "core_count": 21760,
-  "lighting": [],
-  "general_product_information": {}
+  "general_product_information": {
+    "manufacturer_url": "https://rog.asus.com/in/graphics-cards/graphics-cards/rog-astral/rog-astral-lc-rtx5090-32g-gaming/"
+  },
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "90YV0LW3-M0NA00",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "rog-astral-lc-rtx5090-32g-gaming",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
 }

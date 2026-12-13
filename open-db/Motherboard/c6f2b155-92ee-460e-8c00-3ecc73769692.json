@@ -1,70 +1,50 @@
 {
   "opendb_id": "c6f2b155-92ee-460e-8c00-3ecc73769692",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM5",
+  "form_factor": "ATX",
+  "chipset": "AMD X870E",
   "memory": {
     "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
-  "storage_devices": {
-    "sata_6_gb_s": 4,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 2,
-    "usb_3_2_gen_1": 2,
-    "usb_3_2_gen_2x2": 1,
-    "usb_3_2_gen_2": 0,
-    "usb_4": 0,
-    "usb_4_80g": 0
-  },
-  "fan_headers": {
-    "cpu_fan": 1,
-    "case_fan": 5,
-    "pump": 2,
-    "cpu_opt": 0
-  },
-  "rgb_headers": {
-    "argb_5v": 3,
-    "rgb_12v": 1
-  },
-  "front_panel_headers": {
-    "power_button": true,
-    "reset_button": true,
-    "power_led": true,
-    "hdd_led": true
-  },
-  "other_headers": {
-    "temperature_sensor": 2,
-    "thunderbolt": 0,
-    "com_port": 0
-  },
-  "power_connectors": {
-    "main_power": "24-pin",
-    "cpu_power": ["8-pin", "8-pin"]
-  },
-  "bios_features": {
-    "flashback": true,
-    "clear_cmos": true
-  },
-  "audio": {
-    "chipset": "Realtek ALC4082 Codec + ESS9219Q Combo DAC/HPA",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "MSI MEG X870E ACE MAX",
-    "manufacturer": "MSI",
-    "part_numbers": ["MEG X870E ACE MAX"],
-    "variant": "X870E ACE MAX",
-    "series": "MEG",
-    "manufacturer_color": "Black",
-    "releaseYear": 2026,
-    "last_manually_spec_verified_at": "2026-04-27T14:43:08.000Z"
-  },
-  "socket": "AM5",
-  "form_factor": "ATX",
-  "chipset": "AMD X870E",
   "color": ["BLACK", "GOLD"],
+  "lighting": ["ARGB", "RGB"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -109,9 +89,66 @@
       "interface": "PCIe 4.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 4,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
+  "onboard_ethernet": [
+    {
+      "speed": "10 Gb/s",
+      "controller": "Marvell AQC113CS"
+    },
+    {
+      "speed": "5 Gb/s",
+      "controller": "Realtek 8126"
+    }
+  ],
   "wireless_networking": "Wi-Fi 7",
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 2,
+    "usb_3_2_gen_2": 0,
+    "usb_3_2_gen_2x2": 1,
+    "usb_4": 0,
+    "usb_4_80g": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 5,
+    "pump": 2,
+    "cpu_opt": 0
+  },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 1
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 2,
+    "thunderbolt": 0,
+    "com_port": 0
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
+  },
   "ecc_support": false,
   "raid_support": true,
+  "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": true
+  },
+  "audio": {
+    "chipset": "Realtek ALC4082 Codec + ESS9219Q Combo DAC/HPA",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
     "USB 10Gbps (Type-A)",
     "Flash BIOS Button",
@@ -127,22 +164,212 @@
     "USB 10Gbps (Type-A)",
     "Optical S/PDIF-Out"
   ],
-  "onboard_ethernet": [
+  "display_outputs": [
     {
-      "speed": "10 Gb/s",
-      "controller": "Marvell AQC113CS"
+      "id": "978f3dd1-1894-4468-87c1-f89afc9ff5dc",
+      "connector": "usb_c",
+      "count": 2,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "usb4",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "b0a41639-950b-48af-a991-e17564197375",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires processor with integrated graphics"
+        }
+      ]
     },
     {
-      "speed": "5 Gb/s",
-      "controller": "Realtek 8126"
+      "id": "76ab14f3-35dc-4857-b051-bd10c9677502",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "8c91d192-3bbd-4d38-904f-ddeb50123b38",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires processor with integrated graphics"
+        }
+      ]
     }
   ],
-  "lighting": ["RGB", "ARGB"],
-  "back_connect_connectors": false,
+  "metadata": {
+    "name": "MSI MEG X870E ACE MAX",
+    "manufacturer": "MSI",
+    "series": "MEG",
+    "variant": "X870E ACE MAX",
+    "releaseYear": 2026,
+    "manufacturer_color": "Black",
+    "last_manually_spec_verified_at": "2026-04-27T14:43:08.000Z"
+  },
   "general_product_information": {
-    "amazon_sku": "B0G4P65W1J",
-    "newegg_sku": "N82E16813144735",
-    "walmart_sku": 17964704621,
     "manufacturer_url": "https://www.msi.com/Motherboard/MEG-X870E-ACE-MAX/Specification"
+  },
+  "identifiers": {
+    "revision": "2026-12-05T20:23:30.102Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0824142451182",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0824142451182",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "MEG X870E ACE MAX",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MEG X870E ACE MAX",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "824142451182",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142451182",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0G4P65W1J"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0G4P65W1J"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0G4P65W1J"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0G4P65W1J"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0G4P65W1J"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0G4P65W1J"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0G4P65W1J"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0G4P65W1J"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0G4P65W1J"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0G4P65W1J"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0G4P65W1J"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0G4P65W1J"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0G4P65W1J"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0G4P65W1J"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0G4P65W1J"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "12944299"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "MSMX870EACMX"
+      },
+      {
+        "source": "msi",
+        "channel": "de",
+        "source_product_id": "2912"
+      },
+      {
+        "source": "msi",
+        "channel": "us",
+        "source_product_id": "2912"
+      },
+      {
+        "source": "mwave",
+        "channel": "au",
+        "source_product_id": "AC94354"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813144735"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813144735"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "17964704621"
+      }
+    ]
   }
 }

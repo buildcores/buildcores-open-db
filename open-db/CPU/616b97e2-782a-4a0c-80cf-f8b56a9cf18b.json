@@ -1,10 +1,14 @@
 {
   "opendb_id": "616b97e2-782a-4a0c-80cf-f8b56a9cf18b",
+  "series": "EPYC  4000",
+  "microarchitecture": "Zen 4",
+  "coreFamily": "Raphael",
+  "socket": "AM5",
   "cores": {
     "total": 12,
     "performance": 0,
-    "threads": 24,
-    "efficiency": 0
+    "efficiency": 0,
+    "threads": 24
   },
   "clocks": {
     "performance": {
@@ -17,46 +21,185 @@
     }
   },
   "cache": {
+    "l1": "768 KB (12 × 32 KB Data + 12 × 32 KB Instruction)",
     "l2": 12,
-    "l3": 64,
-    "l1": "768 KB (12 × 32 KB Data + 12 × 32 KB Instruction)"
+    "l3": 64
   },
   "specifications": {
+    "tdp": 65,
+    "ppt": 0,
     "integratedGraphics": {
       "model": "AMD Radeon Graphics",
       "baseClock": 400,
       "boostClock": 2200,
       "shaderCount": 128
     },
-    "memory": {
-      "maxSupport": 192,
-      "types": ["DDR5"],
-      "channels": 2
-    },
-    "tdp": 65,
     "eccSupport": true,
     "includesCooler": false,
     "packaging": "Boxed",
     "lithography": "5 nm",
     "simultaneousMultithreading": true,
-    "ppt": 0
+    "memory": {
+      "maxSupport": 192,
+      "types": ["DDR5"],
+      "channels": 2
+    }
   },
   "metadata": {
     "name": "AMD EPYC 4464P",
     "manufacturer": "AMD",
-    "part_numbers": ["100-100001478WOF"],
     "series": "EPYC 4000",
     "variant": "4464P",
     "releaseYear": 2024
   },
-  "series": "EPYC  4000",
-  "microarchitecture": "Zen 4",
-  "coreFamily": "Raphael",
-  "socket": "AM5",
   "general_product_information": {
-    "amazon_sku": "B0GK16KJN7",
-    "newegg_sku": "N82E16819113831",
-    "walmart_sku": 6531814280,
     "manufacturer_url": "https://www.amd.com/en/products/processors/server/epyc/4004-series/amd-epyc-4464p.html"
+  },
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0730143316798",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "100-100001478WOF",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "730143316798",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0GK16KJN7"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0GK16KJN7"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0GK16KJN7"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0GK16KJN7"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0GK16KJN7"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0GK16KJN7"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0GK16KJN7"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0GK16KJN7"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0GK16KJN7"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0GK16KJN7"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0GK16KJN7"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0GK16KJN7"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0GK16KJN7"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0GK16KJN7"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0GK16KJN7"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55308955451774"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3194609"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2003-02E"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3194609"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "203233"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16819113831"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16819113831"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "457043"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3194609"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "6531814280"
+      }
+    ]
   }
 }

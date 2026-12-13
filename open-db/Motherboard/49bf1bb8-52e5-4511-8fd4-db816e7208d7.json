@@ -1,69 +1,50 @@
 {
   "opendb_id": "49bf1bb8-52e5-4511-8fd4-db816e7208d7",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM5",
+  "form_factor": "ATX",
+  "chipset": "AMD B850",
   "memory": {
     "max": 192,
     "ram_type": "DDR5",
     "slots": 4
   },
-  "storage_devices": {
-    "sata_6_gb_s": 2,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 2,
-    "usb_3_2_gen_1": 1,
-    "usb_3_2_gen_2": 0,
-    "usb_3_2_gen_2x2": 0,
-    "usb_4": 0,
-    "usb_4_80g": 0
-  },
-  "fan_headers": {
-    "cpu_fan": 1,
-    "case_fan": 4,
-    "pump": 1,
-    "cpu_opt": 1
-  },
-  "rgb_headers": {
-    "argb_5v": 3,
-    "rgb_12v": 0
-  },
-  "front_panel_headers": {
-    "power_button": true,
-    "reset_button": false,
-    "power_led": true,
-    "hdd_led": true
-  },
-  "other_headers": {
-    "thunderbolt": 1,
-    "temperature_sensor": 1,
-    "com_port": 0
-  },
-  "power_connectors": {
-    "cpu_power": ["8-pin", "8-pin"],
-    "main_power": "24-pin"
-  },
-  "bios_features": {
-    "flashback": true,
-    "clear_cmos": true
-  },
-  "audio": {
-    "chipset": "Realtek CODEC ALC4080",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "ASUS ROG STRIX B850-F GAMING WIFI",
-    "manufacturer": "ASUS",
-    "part_numbers": ["ROG STRIX B850-F GAMING WIFI", "90MB1J70-M0AAY0", "90MB1J70-M0EAY0"],
-    "variant": "B850-F GAMING WIFI",
-    "series": "ROG STRIX",
-    "manufacturer_color": "Black",
-    "releaseYear": 2025
-  },
-  "socket": "AM5",
-  "form_factor": "ATX",
-  "chipset": "AMD B850",
   "color": ["BLACK"],
+  "lighting": ["ARGB"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -98,15 +79,62 @@
       "interface": "PCIe 4.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 2,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "2.5 Gb/s",
       "controller": "Intel"
     }
   ],
+  "wireless_networking": "Wifi 7",
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 1,
+    "usb_3_2_gen_2": 0,
+    "usb_3_2_gen_2x2": 0,
+    "usb_4": 0,
+    "usb_4_80g": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 4,
+    "pump": 1,
+    "cpu_opt": 1
+  },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 0
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": false,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 1,
+    "thunderbolt": 1,
+    "com_port": 0
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
+  },
   "ecc_support": true,
   "raid_support": true,
   "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": true
+  },
+  "audio": {
+    "chipset": "Realtek CODEC ALC4080",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
     "1 x USB 20Gbps port (1 x USB Type-C®)",
     "3 x USB 10Gbps ports (2 x Type-A + 1 x USB Type-C®)",
@@ -121,13 +149,346 @@
     "1 x BIOS FlashBack™ button",
     "1 x Clear CMOS button"
   ],
-  "lighting": ["ARGB"],
-  "wireless_networking": "Wifi 7",
+  "display_outputs": [
+    {
+      "id": "e311d128-0f07-4ac0-a2db-ce1b2e774288",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "f768b39b-7b90-4123-8ea2-d341a21d88b7",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 30,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires compatible CPU graphics"
+        }
+      ]
+    },
+    {
+      "id": "e60feff5-d04d-4cd2-83c7-181fa826e8ec",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "21aae537-679a-4cf8-aa14-6675290b78de",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires compatible CPU graphics"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "ASUS ROG STRIX B850-F GAMING WIFI",
+    "manufacturer": "ASUS",
+    "series": "ROG",
+    "variant": "B850-F STRIX GAMING WIFI",
+    "releaseYear": 2025,
+    "manufacturer_color": "Black"
+  },
   "general_product_information": {
-    "amazon_sku": "B0DP5FTZFD",
-    "newegg_sku": "N82E16813119702",
-    "bestbuy_sku": 6612911,
-    "walmart_sku": 14971811372,
     "manufacturer_url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-f-gaming-wifi/spec/"
+  },
+  "identifiers": {
+    "revision": "2026-12-05T20:09:01.994Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0197105771017",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4711387771013",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4711387771013",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "197105771017",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100102590"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100102590"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100102590"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100102590"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0DP5FTZFD"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0DP5FTZFD"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0DP5FTZFD"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0DP5FTZFD"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0DP5FTZFD"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0DP5FTZFD"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0DP5FTZFD"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0DP5FTZFD"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0DP5FTZFD"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0DP5FTZFD"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0DP5FTZFD"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0DP5FTZFD"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0DP5FTZFD"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0DP5FTZFD"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0DP5FTZFD"
+      },
+      {
+        "source": "asus",
+        "channel": "ca",
+        "source_product_id": "90MB1J70-M0AAY0"
+      },
+      {
+        "source": "asus",
+        "channel": "us",
+        "source_product_id": "90MB1J70-M0AAY0"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55306355179902"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6612911"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "ASROGST850FG"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "90MB1J70-M0EAY0"
+      },
+      {
+        "source": "caseking",
+        "channel": "de",
+        "source_product_id": "MBAS-803"
+      },
+      {
+        "source": "caseking",
+        "channel": "es",
+        "source_product_id": "90MB1J70-M0EAY0"
+      },
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "MBD3784"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3381528"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2301-A32"
+      },
+      {
+        "source": "fnac",
+        "channel": "fr",
+        "source_product_id": "1-21856479"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3381528"
+      },
+      {
+        "source": "globaldata",
+        "channel": "pt",
+        "source_product_id": "90MB1J70-M0EAY0"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "208579"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "90MB1J70-M0EAY0"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3470393"
+      },
+      {
+        "source": "mwave",
+        "channel": "au",
+        "source_product_id": "AC81508"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "PB02AS184"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813119702"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813119702"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "MOT-ASU-03841"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "80072001"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "80072001"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3324872"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3324872"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3324872"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3324872"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "393547"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202411200082"
+      },
+      {
+        "source": "scan-computer",
+        "channel": "uk",
+        "source_product_id": "164933"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3381528"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "14971811372"
+      }
+    ]
   }
 }
