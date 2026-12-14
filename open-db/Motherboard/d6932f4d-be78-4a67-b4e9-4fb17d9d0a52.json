@@ -1,5 +1,26 @@
 {
   "opendb_id": "d6932f4d-be78-4a67-b4e9-4fb17d9d0a52",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD A320",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "ASRock A320 M-HDV R3.0 AM4 DDR4 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["A320M-HDV R3.0"],
     "series": "A320",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

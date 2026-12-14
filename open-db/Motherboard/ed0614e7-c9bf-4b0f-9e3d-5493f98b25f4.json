@@ -1,5 +1,26 @@
 {
   "opendb_id": "ed0614e7-c9bf-4b0f-9e3d-5493f98b25f4",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
@@ -9,7 +30,7 @@
     "slots": 2
   },
   "color": ["BLACK", "GREY"],
-  "lighting": [],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "4.0",
@@ -88,10 +109,39 @@
     "3 x Audio jacks",
     "1 x PS/2 Keyboard/Mouse combo port"
   ],
+  "display_outputs": [
+    {
+      "id": "4ccf33a7-668c-468b-b7f9-9d545e148ccc",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "cc57d2ca-f4f1-4819-9f90-ec419f7c350b",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    },
+    {
+      "id": "e4754e3c-bda6-4170-826d-98aca3df115a",
+      "connector": "vga",
+      "count": 1,
+      "video_signal": "vga",
+      "transport": "native",
+      "graphics_route": "integrated"
+    }
+  ],
   "metadata": {
     "name": "ASUS PRIME B760M-K-CSM",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME B760M-K-CSM"],
     "series": "PRIME",
     "variant": "B760M-K-CSM",
     "releaseYear": 2023,
@@ -101,7 +151,7 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/csm/ex-b760m-v5-csm/techspec/"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-11-25T13:44:53.503Z",
     "identifiers": [
       {
         "type": "ean",
@@ -121,18 +171,19 @@
     ],
     "retailer_listings": [
       {
+        "source": "amazon",
+        "channel": "in",
+        "source_product_id": "B0G4V9PQWK"
+      },
+      {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "9SIBTK0KR91768",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIBTK0KR91768"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIBTK0KR91768",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SICANDMAY7185"
       }
     ]
   }

@@ -1,5 +1,40 @@
 {
   "opendb_id": "1cd8c368-f789-4498-b3cd-a2db0dc3f09f",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "ATX",
   "chipset": "Intel Z790",
@@ -80,13 +115,12 @@
   "metadata": {
     "name": "Gigabyte Z790 GAMING X DDR5 ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["Z790 GAMING X"],
     "series": "Z790",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -98,9 +132,7 @@
       {
         "source": "gigantec",
         "channel": "es",
-        "source_product_id": "26026",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "26026"
       }
     ]
   }

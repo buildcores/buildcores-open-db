@@ -12,18 +12,18 @@
   "tdp": 360,
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
-  "color": ["BLACK"],
-  "lighting": [],
-  "length": 332,
+  "color": ["BLACK", "GREY"],
+  "lighting": ["ARGB"],
+  "length": 331.9,
   "case_expansion_slot_width": 2,
   "total_slot_width": 3,
   "cooling": "3 Fans",
   "power_connectors": {
-    "pcie_8_pin": 2
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
     "hdmi_2_2": 0,
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -32,10 +32,27 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "c1be601a-af76-47f7-bfe6-b179c6ea92a3",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native"
+    },
+    {
+      "id": "5344afab-af6c-440c-b6e1-3f687519912c",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native"
+    }
+  ],
   "metadata": {
-    "name": "Palit GeForce RTX 5080 GamingPro OC V1 ",
+    "name": "Palit GeForce RTX 5080 GamingPro OC V1",
     "manufacturer": "Palit",
-    "part_numbers": ["NE75080S19T2-GB2031Y"],
     "series": "GamingPro",
     "variant": "OC V1",
     "releaseYear": 2025,
@@ -46,21 +63,34 @@
     "manufacturer_url": "https://www.palit.com/palit/vgapro.php?id=5655&lang=en&pn=NE75080S19T2-GB2031Y&tab=ga"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-12-09T06:00:33.161Z",
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "4710562245592",
+        "region": "it"
+      },
       {
         "type": "mpn",
         "value": "NE75080S19T2-GB2031Y",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "NE75080S19T2-GB2031Y",
+        "region": "it"
       }
     ],
     "retailer_listings": [
       {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0GWJ8ZJ22"
+      },
+      {
         "source": "ccl",
         "channel": "uk",
-        "source_product_id": "VGA7621",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "VGA7621"
       }
     ]
   }

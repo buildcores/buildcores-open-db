@@ -1,5 +1,40 @@
 {
   "opendb_id": "626aa752-8a2b-4f35-b910-9c94c3d65cc1",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B850",
@@ -102,10 +137,53 @@
     "3 x Audio jacks",
     "1 x BIOS FlashBack button"
   ],
+  "display_outputs": [
+    {
+      "id": "9ba49ee8-b73d-4d8e-888d-70c9245e9abc",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "216ad614-3975-4858-a226-d9ed9c21d9b8",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 30,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a compatible CPU with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "b4028522-ddc8-4a75-89ce-b93475daed1d",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "182c7161-56e6-46be-8faf-de8a46f18c97",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a compatible CPU with integrated graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "ASUS B850M MAX GAMING WIFI",
     "manufacturer": "ASUS",
-    "part_numbers": ["B850M MAX GAMING WIFI"],
     "variant": "B850M MAX GAMING WIFI",
     "releaseYear": 2025,
     "manufacturer_color": "Black"
@@ -114,14 +192,40 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-12-05T20:14:36.467Z",
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "4711636062343",
+        "region": "us"
+      },
       {
         "type": "mpn",
         "value": "B850M MAX GAMING WIFI",
         "region": "all"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0CT2LH9V6"
+      },
+      {
+        "source": "asus",
+        "channel": "us",
+        "source_product_id": "90MB1LL0-MVAAY0"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3561359"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813119745"
+      }
+    ]
   }
 }

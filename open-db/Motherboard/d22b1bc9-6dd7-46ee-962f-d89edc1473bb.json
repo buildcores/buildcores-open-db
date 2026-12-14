@@ -1,5 +1,26 @@
 {
   "opendb_id": "d22b1bc9-6dd7-46ee-962f-d89edc1473bb",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR3",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR3",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel H110",
@@ -59,13 +80,12 @@
   "metadata": {
     "name": "Asus H110 H110M-C D3 LGA1151 DDR3 Micro ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["H110M-C D3"],
     "series": "H110",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

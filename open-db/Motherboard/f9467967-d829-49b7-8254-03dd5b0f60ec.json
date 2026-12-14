@@ -1,5 +1,26 @@
 {
   "opendb_id": "f9467967-d829-49b7-8254-03dd5b0f60ec",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel H310",
@@ -59,13 +80,12 @@
   "metadata": {
     "name": "Gigabyte H310 M DS2V LGA1151 DDR4 Micro ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["H310M DS2V"],
     "series": "H310",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

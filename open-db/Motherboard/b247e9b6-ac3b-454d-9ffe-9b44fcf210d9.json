@@ -1,5 +1,40 @@
 {
   "opendb_id": "b247e9b6-ac3b-454d-9ffe-9b44fcf210d9",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "Micro ATX",
   "chipset": "Intel B860",
@@ -80,13 +115,12 @@
   "metadata": {
     "name": "ASRock B860M Lightning WiFi DDR5 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["B860M Lightning WiFi", "90-MXBQG-A0UAYZ"],
     "series": "B860M",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -103,16 +137,12 @@
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "N82E16813162209",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16813162209"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813162209",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16813162209"
       }
     ]
   }

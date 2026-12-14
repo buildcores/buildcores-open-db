@@ -1,5 +1,26 @@
 {
   "opendb_id": "53c26444-b557-482b-9cff-2b460493e966",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Mini-ITX",
   "chipset": "AMD X470",
@@ -65,13 +86,12 @@
   "metadata": {
     "name": "Biostar X470 GTN AM4 DDR4 Mini ITX",
     "manufacturer": "Biostar",
-    "part_numbers": ["X470GTN"],
     "series": "X470",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

@@ -1,5 +1,40 @@
 {
   "opendb_id": "96dc781e-ccf8-4d31-906c-28c4b08cef30",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD B550",
@@ -50,7 +85,7 @@
       "controller": "Realtek RTL8125B"
     }
   ],
-  "wireless_networking": "Wifi 6 Bluetooth 5.1",
+  "wireless_networking": "Wifi 6",
   "usb_headers": {
     "usb_2_0": 2,
     "usb_3_2_gen_1": 1,
@@ -105,10 +140,41 @@
     "1 x BIOS FlashBack button",
     "1 x PS/2 Keyboard/Mouse combo port"
   ],
+  "display_outputs": [
+    {
+      "id": "9c81a615-2f55-4a73-a3e7-177df03ec0e4",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.2",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated"
+    },
+    {
+      "id": "33446469-f390-46b0-b42c-0d81b36ce566",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "f9c25781-8005-48aa-987b-6ebeafed05b9",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a compatible CPU with integrated graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "ASUS TUF GAMING B550M-ZAKU (WI-FI)",
     "manufacturer": "ASUS",
-    "part_numbers": ["TUF GAMING B550M-ZAKU (WI-FI)", "90MB15P0-M0AAY0"],
     "series": "TUF GAMING",
     "variant": "B550M-ZAKU (WI-FI)",
     "releaseYear": 2021,
@@ -118,7 +184,7 @@
     "manufacturer_url": "https://www.asus.com/us/supportonly/tuf%20gaming%20b550m-zaku%20(wi-fi)/helpdesk_manual/"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "ean",
@@ -145,107 +211,77 @@
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0H8MDVKLL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H8MDVKLL"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0H8MDVKLL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H8MDVKLL"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0H8MDVKLL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H8MDVKLL"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0H8MDVKLL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H8MDVKLL"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0H8MDVKLL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H8MDVKLL"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0H8MDVKLL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H8MDVKLL"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0H8MDVKLL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H8MDVKLL"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0H8MDVKLL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H8MDVKLL"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0H8MDVKLL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H8MDVKLL"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0H8MDVKLL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H8MDVKLL"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0H8MDVKLL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H8MDVKLL"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0H8MDVKLL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H8MDVKLL"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0H8MDVKLL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H8MDVKLL"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0H8MDVKLL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H8MDVKLL"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0H8MDVKLL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H8MDVKLL"
       }
     ]
   }

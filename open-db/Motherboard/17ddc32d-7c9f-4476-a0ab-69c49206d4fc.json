@@ -1,5 +1,40 @@
 {
   "opendb_id": "17ddc32d-7c9f-4476-a0ab-69c49206d4fc",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD X670E",
@@ -105,13 +140,12 @@
   "metadata": {
     "name": "ASRock X670E Pro RS AM5 DDR5 ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["X670E Pro RS", "90-MXBJ70-A0UAYZ", "90-MXBJ7-A0UAYZ"],
     "series": "X670E",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -133,16 +167,12 @@
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "N82E16813162069",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16813162069"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813162069",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16813162069"
       }
     ]
   }

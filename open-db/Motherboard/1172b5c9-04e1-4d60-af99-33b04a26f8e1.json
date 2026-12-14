@@ -1,5 +1,40 @@
 {
   "opendb_id": "1172b5c9-04e1-4d60-af99-33b04a26f8e1",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "ATX",
   "chipset": "AMD B550",
@@ -119,10 +154,32 @@
     "5x audio jacks",
     "1x Optical S/PDIF Out connector"
   ],
+  "display_outputs": [
+    {
+      "id": "34e40afe-5960-4f3d-bac1-0930b3187630",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "e7a14cb6-06d3-4a5f-a1ef-ef7217ac34ce",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a processor with integrated graphics; graphics specifications may vary depending on the CPU"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI B550 MEG UNIFY AM4 DDR4 ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["MEG B550 UNIFY", "7D13-002R", "B550UNIFY"],
     "series": "MEG",
     "variant": "B550 UNIFY",
     "releaseYear": 2020,
@@ -133,7 +190,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/MEG-B550-UNIFY/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-11-23T08:47:01.189Z",
     "identifiers": [
       {
         "type": "ean",
@@ -158,18 +215,29 @@
     ],
     "retailer_listings": [
       {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B08PZB983G"
+      },
+      {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "9SIC3DRKN75900",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIC3DRKN75900"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIC3DRKN75900",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIC3DRKN75900"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202012220044"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "631888732"
       }
     ]
   }

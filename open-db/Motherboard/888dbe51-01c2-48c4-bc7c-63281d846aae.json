@@ -1,5 +1,26 @@
 {
   "opendb_id": "888dbe51-01c2-48c4-bc7c-63281d846aae",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z390",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "Asus ROG STRIX Z390-I GAMING Mini ITX LGA1151",
     "manufacturer": "ASUS",
-    "part_numbers": ["ROG STRIX Z390-I GAMING90MB0YB0-M0EAY0"],
     "series": "ROG",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

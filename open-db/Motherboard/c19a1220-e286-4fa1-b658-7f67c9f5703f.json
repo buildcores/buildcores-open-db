@@ -1,5 +1,26 @@
 {
   "opendb_id": "c19a1220-e286-4fa1-b658-7f67c9f5703f",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "ATX",
   "chipset": "Intel H310",
@@ -59,13 +80,12 @@
   "metadata": {
     "name": "MSI H310-A PRO LGA1151 DDR4 ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["H310-A PRO"],
     "series": "H310-A",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

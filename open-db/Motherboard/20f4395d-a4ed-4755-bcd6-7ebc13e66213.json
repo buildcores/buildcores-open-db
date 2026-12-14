@@ -1,5 +1,26 @@
 {
   "opendb_id": "20f4395d-a4ed-4755-bcd6-7ebc13e66213",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B650",
@@ -65,14 +86,13 @@
   "metadata": {
     "name": "Gigabyte B650 M D2H AM5 DDR5 Micro ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["B650M D2H"],
     "series": "UD",
     "variant": "B650M D2H",
     "manufacturer_color": "Black"
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

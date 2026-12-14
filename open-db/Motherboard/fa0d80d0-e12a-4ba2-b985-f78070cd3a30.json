@@ -1,10 +1,45 @@
 {
   "opendb_id": "fa0d80d0-e12a-4ba2-b985-f78070cd3a30",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "ATX",
   "chipset": "Intel Z890",
   "memory": {
-    "max": 192,
+    "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
@@ -18,8 +53,13 @@
     },
     {
       "gen": "4.0",
-      "quantity": 3,
-      "lanes": 16
+      "quantity": 2,
+      "lanes": 4
+    },
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 1
     }
   ],
   "m2_slots": [
@@ -61,7 +101,7 @@
     "usb_3_2_gen_1": 2,
     "usb_3_2_gen_2": 1,
     "usb_3_2_gen_2x2": 0,
-    "usb_4": 0
+    "usb_4": 1
   },
   "fan_headers": {
     "cpu_fan": 1,
@@ -109,10 +149,27 @@
     "3 x Audio jacks",
     "1 x BIOS FlashBack button"
   ],
+  "display_outputs": [
+    {
+      "id": "b5bc12f3-1dcc-4b4e-8600-d46031e0f560",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native"
+    },
+    {
+      "id": "d589acae-d0cb-4df6-9899-6a8cbdc71e90",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native"
+    }
+  ],
   "metadata": {
     "name": "Asus PRIME Z890-P DDR5 ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME Z890-P"],
     "series": "PRIME",
     "variant": "Z890-P",
     "releaseYear": 2024,
@@ -122,7 +179,7 @@
     "manufacturer_url": "https://www.asus.com/in/motherboards-components/motherboards/prime/prime-z890-p/helpdesk_manual?model2Name=PRIME-Z890-P"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -134,23 +191,17 @@
       {
         "source": "gigantec",
         "channel": "es",
-        "source_product_id": "28116",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "28116"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "9SIC6VHKXC0282",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIC6VHKXC0282"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIC6VHKXC0282",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIC6VHKXC0282"
       }
     ]
   }

@@ -1,5 +1,26 @@
 {
   "opendb_id": "92ae2061-59c6-4fc0-be77-77373a0f67cd",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel B250",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "MSI B250M GAMING PRO DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["B250M GAMING PRO"],
     "series": "B250M",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

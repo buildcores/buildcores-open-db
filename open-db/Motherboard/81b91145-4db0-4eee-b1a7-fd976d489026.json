@@ -1,5 +1,40 @@
 {
   "opendb_id": "81b91145-4db0-4eee-b1a7-fd976d489026",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B850",
@@ -106,10 +141,53 @@
     "3 x Audio jacks",
     "1 x BIOS FlashBack™ button"
   ],
+  "display_outputs": [
+    {
+      "id": "8f247211-621d-4f9b-95ce-8a151112c0ad",
+      "connector": "displayport",
+      "count": 2,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "2a93dfea-f91d-4feb-b408-fe8085068787",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 30,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires compatible CPU graphics"
+        }
+      ]
+    },
+    {
+      "id": "d778f31d-4511-411b-aba6-b1a1ded311ab",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "4bbcde16-b07d-417d-947c-a3d17629f6d2",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires compatible CPU graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "ASUS PRIME B850M-A WIFI AM5 DDR5 Micro-ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME B850M-A WIFI", "PRO B850M-A WIFI", "PROB850MAWIFI"],
     "series": "PRIME",
     "variant": "B850M-A WIFI",
     "releaseYear": 2025,
@@ -120,12 +198,17 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850m-a-wifi/techspec/"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-12-05T20:17:46.821Z",
     "identifiers": [
       {
         "type": "ean",
         "value": "0199291051133",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0199291051133",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -146,183 +229,138 @@
         "type": "upc",
         "value": "199291051133",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "199291051133",
+        "region": "us"
       }
     ],
     "retailer_listings": [
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0FBBW1YRW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FBBW1YRW"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0FBBW1YRW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FBBW1YRW"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0FBBW1YRW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FBBW1YRW"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0FBBW1YRW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FBBW1YRW"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0FBBW1YRW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FBBW1YRW"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0FBBW1YRW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FBBW1YRW"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0FBBW1YRW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FBBW1YRW"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0FBBW1YRW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FBBW1YRW"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0FBBW1YRW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FBBW1YRW"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0FBBW1YRW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FBBW1YRW"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0FBBW1YRW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FBBW1YRW"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0FBBW1YRW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FBBW1YRW"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0FBBW1YRW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FBBW1YRW"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0FBBW1YRW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FBBW1YRW"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0FBBW1YRW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FBBW1YRW"
       },
       {
         "source": "bhphoto",
         "channel": "us",
-        "source_product_id": "ASPB850MAWCS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "ASPB850MAWCS"
       },
       {
         "source": "cenowarka",
         "channel": "pl",
-        "source_product_id": "3503707",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3503707"
       },
       {
         "source": "geizhals",
         "channel": "de",
-        "source_product_id": "3503707",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3503707"
       },
       {
         "source": "msi",
         "channel": "de",
-        "source_product_id": "2717",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "2717"
       },
       {
         "source": "msi",
         "channel": "us",
-        "source_product_id": "2717",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "2717"
       },
       {
         "source": "mwave",
         "channel": "au",
-        "source_product_id": "AC87526",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "AC87526"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "N82E16813119761",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "N82E16813119761"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813119761",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "N82E16813119761"
       },
       {
         "source": "skinflint",
         "channel": "uk",
-        "source_product_id": "3503707",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3503707"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "16785854462",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "16785854462"
       }
     ]
   }

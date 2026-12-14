@@ -1,5 +1,26 @@
 {
   "opendb_id": "90b969bb-3094-40f9-97ec-1bbe605fd0d7",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel B250",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "MSI B250 I PRO LGA1151 DDR4 Mini ITX",
     "manufacturer": "MSI",
-    "part_numbers": ["B250I PRO"],
     "series": "B250",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

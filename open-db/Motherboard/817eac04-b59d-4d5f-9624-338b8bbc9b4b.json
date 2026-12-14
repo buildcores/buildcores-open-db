@@ -1,5 +1,40 @@
 {
   "opendb_id": "817eac04-b59d-4d5f-9624-338b8bbc9b4b",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "ATX",
   "chipset": "AMD B550",
@@ -9,7 +44,7 @@
     "slots": 4
   },
   "color": ["BLACK"],
-  "lighting": ["RGB"],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "3.0",
@@ -101,10 +136,52 @@
     "2x USB 3.2 Gen2 10Gbps Type-A ports",
     "6x audio jacks"
   ],
+  "display_outputs": [
+    {
+      "id": "6d2aaae0-5b95-48af-98d8-dc722b649c53",
+      "connector": "dvi_d",
+      "count": 1,
+      "video_signal": "dvi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "9848b217-c186-4c64-80ca-358b39f17b07",
+          "resolution": {
+            "horizontalRes": 1920,
+            "verticalRes": 1200
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a processor with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "6218e611-9923-4108-ad10-1ee67f963481",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.0b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "04b10e07-47c1-4e9a-8359-18f631be5f8c",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 30,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a processor with integrated graphics; graphics specifications may vary by CPU"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI B550 GAMING GEN3 AM4 DDR4 ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["B550 GAMING GEN3", "7B86-050R", "911-7B86-050", "B550 Gaming GEN3"],
     "series": "GAMING",
     "variant": "B550 GEN3",
     "releaseYear": 2022,
@@ -114,7 +191,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/B550-GAMING-GEN3/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "ean",
@@ -151,219 +228,157 @@
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0BHCL4YVS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BHCL4YVS"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0BHCL4YVS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BHCL4YVS"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0BHCL4YVS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BHCL4YVS"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0BHCL4YVS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BHCL4YVS"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0BHCL4YVS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BHCL4YVS"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0BHCL4YVS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BHCL4YVS"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0BHCL4YVS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BHCL4YVS"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0BHCL4YVS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BHCL4YVS"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0BHCL4YVS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BHCL4YVS"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0BHCL4YVS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BHCL4YVS"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0BHCL4YVS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BHCL4YVS"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0BHCL4YVS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BHCL4YVS"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0BHCL4YVS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BHCL4YVS"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0BHCL4YVS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BHCL4YVS"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0BHCL4YVS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BHCL4YVS"
       },
       {
         "source": "back-to-the-office",
         "channel": "uk",
-        "source_product_id": "55306658513278",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "55306658513278"
       },
       {
         "source": "bhphoto",
         "channel": "us",
-        "source_product_id": "MSB550GMGEN3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "MSB550GMGEN3"
       },
       {
         "source": "caseking",
         "channel": "es",
-        "source_product_id": "4719072970321",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "4719072970321"
       },
       {
         "source": "cenowarka",
         "channel": "pl",
-        "source_product_id": "2802848",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "2802848"
       },
       {
         "source": "cyberport",
         "channel": "de",
-        "source_product_id": "2303-9FM",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "2303-9FM"
       },
       {
         "source": "geizhals",
         "channel": "de",
-        "source_product_id": "2802848",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "2802848"
       },
       {
         "source": "jimms-pc",
         "channel": "fi",
-        "source_product_id": "183728",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "183728"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "N82E16813144574",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "N82E16813144574"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813144574",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "N82E16813144574"
       },
       {
         "source": "proshop",
         "channel": "de",
-        "source_product_id": "3096993",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3096993"
       },
       {
         "source": "proshop",
         "channel": "fi",
-        "source_product_id": "3096993",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3096993"
       },
       {
         "source": "proshop",
         "channel": "nl",
-        "source_product_id": "3096993",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3096993"
       },
       {
         "source": "proshop",
         "channel": "pl",
-        "source_product_id": "3096993",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3096993"
       },
       {
         "source": "quzo",
         "channel": "uk",
-        "source_product_id": "320465",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "320465"
       },
       {
         "source": "skinflint",
         "channel": "uk",
-        "source_product_id": "2802848",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "2802848"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "1611164941",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "1611164941"
       }
     ]
   }

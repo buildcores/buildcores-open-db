@@ -1,5 +1,26 @@
 {
   "opendb_id": "d4adb577-2419-4c31-bc6c-0a55a0cbc6be",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel B360",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "MSI B360M PRO-VH DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["B360M PRO-VH", "911-7B53-001"],
     "series": "B360M",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

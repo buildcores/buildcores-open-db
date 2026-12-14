@@ -1,5 +1,40 @@
 {
   "opendb_id": "6ca5feb4-bbf6-4644-b725-7ba35e15143e",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B850",
@@ -111,10 +146,51 @@
     "1 x Realtek 1Gb Ethernet port",
     "2 x Audio jacks"
   ],
+  "display_outputs": [
+    {
+      "id": "a4d2ef1d-812f-49a3-b2c7-69727775740e",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "2504c7b1-88da-40c2-9f25-3a7b8c9a1587",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 30,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    },
+    {
+      "id": "d60781d4-a100-4843-8086-5571e17aa4f2",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "9f16c1e2-5ae8-4ba2-820e-d64b871da426",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "ASUS Pro WS B850M-ACE SE",
     "manufacturer": "ASUS",
-    "part_numbers": ["Pro WS B850M-ACE SE"],
     "series": "Business/Workstation",
     "variant": "Pro WS B850M-ACE SE",
     "releaseYear": 2025,
@@ -124,12 +200,17 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-b850m-ace-se/"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-12-05T20:17:13.977Z",
     "identifiers": [
       {
         "type": "ean",
         "value": "0199291258754",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0199291258754",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -140,155 +221,123 @@
         "type": "upc",
         "value": "199291258754",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "199291258754",
+        "region": "us"
       }
     ],
     "retailer_listings": [
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0FTPDCM57",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FTPDCM57"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0FTPDCM57",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FTPDCM57"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0FTPDCM57",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FTPDCM57"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0FTPDCM57",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FTPDCM57"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0FTPDCM57",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FTPDCM57"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0FTPDCM57",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FTPDCM57"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0FTPDCM57",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FTPDCM57"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0FTPDCM57",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FTPDCM57"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0FTPDCM57",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FTPDCM57"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0FTPDCM57",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FTPDCM57"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0FTPDCM57",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FTPDCM57"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0FTPDCM57",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FTPDCM57"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0FTPDCM57",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FTPDCM57"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0FTPDCM57",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FTPDCM57"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0FTPDCM57",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FTPDCM57"
       },
       {
         "source": "bestbuy",
         "channel": "us",
-        "source_product_id": "12847564",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "12847564"
       },
       {
         "source": "bhphoto",
         "channel": "us",
-        "source_product_id": "ASPWSB850MAS",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "ASPWSB850MAS"
       },
       {
         "source": "ccl",
         "channel": "uk",
-        "source_product_id": "MBD3970",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MBD3970"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "N82E16813119771",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "N82E16813119771"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813119771",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "N82E16813119771"
+      },
+      {
+        "source": "staples",
+        "channel": "us",
+        "source_product_id": "24700758"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "18664916445",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "18664916445"
       }
     ]
   }

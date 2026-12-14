@@ -1,5 +1,26 @@
 {
   "opendb_id": "89909bfe-2238-487a-abd9-6aa2f4b915ed",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B850",
@@ -89,10 +110,32 @@
     "3 x Audio jacks",
     "1 x BIOS FlashBack button"
   ],
+  "display_outputs": [
+    {
+      "id": "73430acf-fb92-495a-8748-e5ec0f5a8988",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "60c29160-472d-4192-8220-b10ae636c6a9",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a compatible CPU with integrated graphics; graphics specifications vary by CPU"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "ASUS B850M-E AYW GAMING WIFI",
     "manufacturer": "ASUS",
-    "part_numbers": ["B850M-AYW-GAMING-WIFI"],
     "variant": "B850M-E AYW GAMING WIFI",
     "releaseYear": 2025,
     "manufacturer_color": "Black/White"
@@ -101,7 +144,7 @@
     "manufacturer_url": "https://www.asus.com/in/motherboards-components/motherboards/others/b850m-ayw-gaming-wifi/helpdesk_manual?model2Name=B850M-AYW-GAMING-WIFI"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

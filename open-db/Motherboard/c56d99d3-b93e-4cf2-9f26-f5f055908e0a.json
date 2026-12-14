@@ -1,5 +1,26 @@
 {
   "opendb_id": "c56d99d3-b93e-4cf2-9f26-f5f055908e0a",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD A620",
@@ -65,14 +86,13 @@
   "metadata": {
     "name": "Gigabyte A620 M H (rev. 1.0) DDR5 Micro ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["A620M H (rev. 1.0)"],
     "series": "UD",
     "variant": "A620M H (rev. 1.0)",
     "manufacturer_color": "Black"
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

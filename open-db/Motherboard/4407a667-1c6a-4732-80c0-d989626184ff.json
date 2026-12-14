@@ -1,5 +1,26 @@
 {
   "opendb_id": "4407a667-1c6a-4732-80c0-d989626184ff",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD A620",
@@ -75,13 +96,12 @@
   "metadata": {
     "name": "Asus A620 A620M-F GAMING WIFI AM5 DDR5 Micro ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["A620M-F GAMING WIFI", "90MB1KT0-M0EAY0"],
     "series": "A620",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

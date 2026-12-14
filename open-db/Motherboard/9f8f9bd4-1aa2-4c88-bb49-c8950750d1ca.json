@@ -1,5 +1,26 @@
 {
   "opendb_id": "9f8f9bd4-1aa2-4c88-bb49-c8950750d1ca",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B660",
@@ -80,13 +101,12 @@
   "metadata": {
     "name": "Gigabyte B660M GAMING LGA1700 DDR4 Micro ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["B660M GAMING DDR4"],
     "series": "B660M",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

@@ -1,5 +1,26 @@
 {
   "opendb_id": "cdc0b2e5-fcff-4ad9-bddc-6e8f2ba1c124",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z170",
@@ -65,13 +86,12 @@
   "metadata": {
     "name": "Gigabyte Z170 GA-Z170N-Gaming 5 DDR4 Mini ITX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["GA-Z170N-Gaming 5", "GA-Z170N-Gaming 5 (rev. 1.0)"],
     "series": "Z170",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

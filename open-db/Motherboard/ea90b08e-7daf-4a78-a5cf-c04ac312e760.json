@@ -1,5 +1,26 @@
 {
   "opendb_id": "ea90b08e-7daf-4a78-a5cf-c04ac312e760",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD A520",
@@ -75,14 +96,13 @@
   "metadata": {
     "name": "ASRock A520 M/ac WIFI DDR4 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["A520M", "ac"],
     "series": "Default",
     "variant": "A520M/ac",
     "manufacturer_color": "Black"
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

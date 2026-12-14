@@ -1,5 +1,40 @@
 {
   "opendb_id": "5f4c5834-24f9-490c-bc2e-bb16cf417c9c",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD B850",
@@ -119,10 +154,74 @@
     "1 x BIOS FlashBack™ button",
     "1 x Clear CMOS button"
   ],
+  "display_outputs": [
+    {
+      "id": "1cdf611c-1bf4-498e-874e-0a7f1843acd9",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "c91268e0-b2a3-454c-8a2c-2b8e6ac08eb7",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 30,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires compatible CPU graphics"
+        }
+      ]
+    },
+    {
+      "id": "1f34f35e-7582-4e70-8ab6-0bb976e8bcb7",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "b5e39583-a331-4b01-955d-52570fcc269e",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires compatible CPU graphics"
+        }
+      ]
+    },
+    {
+      "id": "ffddd008-2c44-465e-b57c-546fbedac18e",
+      "connector": "usb_c",
+      "count": 1,
+      "version_label": "USB4 40Gbps",
+      "video_signal": "displayport",
+      "transport": "usb4",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "a6b5fca3-e2ba-483c-8dd3-4ea68c35222c",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Display output via ASMedia ASM4241 controller; supports DisplayPort 1.4a"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "ASUS ROG STRIX B850-E GAMING WIFI",
     "manufacturer": "ASUS",
-    "part_numbers": ["ROG STRIX B850-E GAMING WIFI"],
     "series": "ROG",
     "variant": "B850-E STRIX GAMING WIFI",
     "releaseYear": 2025,
@@ -132,7 +231,7 @@
     "manufacturer_url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-e-gaming-wifi/spec/"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-12-05T20:13:57.933Z",
     "identifiers": [
       {
         "type": "ean",
@@ -142,11 +241,6 @@
       {
         "type": "ean",
         "value": "4711387769300",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1J60-M0EAY0",
         "region": "all"
       },
       {
@@ -164,317 +258,242 @@
       {
         "source": "alternate",
         "channel": "de",
-        "source_product_id": "100102588",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100102588"
       },
       {
         "source": "alternate",
         "channel": "es",
-        "source_product_id": "100102588",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100102588"
       },
       {
         "source": "alternate",
         "channel": "fr",
-        "source_product_id": "100102588",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100102588"
       },
       {
         "source": "alternate",
         "channel": "it",
-        "source_product_id": "100102588",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100102588"
       },
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0DPLQXPG2",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPLQXPG2"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0DPLQXPG2",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPLQXPG2"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0DPLQXPG2",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPLQXPG2"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0DPLQXPG2",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPLQXPG2"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0DPLQXPG2",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPLQXPG2"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0DPLQXPG2",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPLQXPG2"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0DPLQXPG2",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPLQXPG2"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0DPLQXPG2",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPLQXPG2"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0DPLQXPG2",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPLQXPG2"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0DPLQXPG2",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPLQXPG2"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0DPLQXPG2",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPLQXPG2"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0DPLQXPG2",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPLQXPG2"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0DPLQXPG2",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPLQXPG2"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0DPLQXPG2",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPLQXPG2"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0DPLQXPG2",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPLQXPG2"
       },
       {
         "source": "back-to-the-office",
         "channel": "uk",
-        "source_product_id": "55306352001406",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "55306352001406"
       },
       {
         "source": "bhphoto",
         "channel": "us",
-        "source_product_id": "ASROGST850FG",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "ASROGST850FG"
       },
       {
         "source": "box",
         "channel": "uk",
-        "source_product_id": "90MB1J60-M0EAY0",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "90MB1J60-M0EAY0"
       },
       {
         "source": "caseking",
         "channel": "de",
-        "source_product_id": "MBAS-802",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MBAS-802"
       },
       {
         "source": "caseking",
         "channel": "es",
-        "source_product_id": "90MB1J60-M0EAY0",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "90MB1J60-M0EAY0"
       },
       {
         "source": "cenowarka",
         "channel": "pl",
-        "source_product_id": "3381529",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3381529"
+      },
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "21863958"
       },
       {
         "source": "cyberport",
         "channel": "de",
-        "source_product_id": "2301-A31",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "2301-A31"
+      },
+      {
+        "source": "fnac",
+        "channel": "fr",
+        "source_product_id": "1-21856484"
       },
       {
         "source": "geizhals",
         "channel": "de",
-        "source_product_id": "3381529",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3381529"
       },
       {
         "source": "globaldata",
         "channel": "pt",
-        "source_product_id": "90MB1J60-M0EAY0",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "90MB1J60-M0EAY0"
       },
       {
         "source": "jimms-pc",
         "channel": "fi",
-        "source_product_id": "208578",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "208578"
       },
       {
         "source": "laptop-outlet",
         "channel": "uk",
-        "source_product_id": "90MB1J60-M0EAY0",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "90MB1J60-M0EAY0"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3470392"
       },
       {
         "source": "mwave",
         "channel": "au",
-        "source_product_id": "AC88064",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "AC88064"
       },
       {
         "source": "neobyte",
         "channel": "es",
-        "source_product_id": "PB02AS183",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "PB02AS183"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "9SIAD7HKKN4417",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIAD7HKKN4417"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIAD7HKKN4417",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIAD7HKKN4417"
       },
       {
         "source": "overclockers",
         "channel": "uk",
-        "source_product_id": "MOT-ASU-03840",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MOT-ASU-03840"
       },
       {
         "source": "paradigit",
         "channel": "ie",
-        "source_product_id": "21754543",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "21754543"
       },
       {
         "source": "paradigit",
         "channel": "nl",
-        "source_product_id": "21754543",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "21754543"
       },
       {
         "source": "proshop",
         "channel": "de",
-        "source_product_id": "3324871",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3324871"
       },
       {
         "source": "proshop",
         "channel": "fi",
-        "source_product_id": "3324871",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3324871"
       },
       {
         "source": "proshop",
         "channel": "nl",
-        "source_product_id": "3324871",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3324871"
       },
       {
         "source": "proshop",
         "channel": "pl",
-        "source_product_id": "3324871",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3324871"
       },
       {
         "source": "quzo",
         "channel": "uk",
-        "source_product_id": "393546",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "393546"
       },
       {
         "source": "ruedecommerce",
         "channel": "fr",
-        "source_product_id": "AR202411200081",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "AR202411200081"
       },
       {
         "source": "scan-computer",
         "channel": "uk",
-        "source_product_id": "165878",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "154664"
       },
       {
         "source": "skinflint",
         "channel": "uk",
-        "source_product_id": "3381529",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3381529"
       }
     ]
   }

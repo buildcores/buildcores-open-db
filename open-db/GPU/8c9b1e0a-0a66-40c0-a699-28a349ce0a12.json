@@ -1,5 +1,6 @@
 {
   "opendb_id": "8c9b1e0a-0a66-40c0-a699-28a349ce0a12",
+  "weight": 1315,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 4070 Ti",
   "core_count": 7680,
@@ -7,16 +8,16 @@
   "core_boost_clock": 2760,
   "memory": 12,
   "memory_type": "GDDR6X",
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
+  "effective_memory_clock": 1313,
+  "memory_bus": 192,
   "tdp": 285,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x16",
   "frame_sync": "G-Sync",
-  "color": [],
-  "lighting": [],
+  "color": ["WHITE", "GREY"],
+  "lighting": ["ARGB"],
   "length": 305,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 4,
+  "total_slot_width": 3.25,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -25,7 +26,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 2,
+    "hdmi_2_1a": 2,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -33,25 +34,49 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "a8502c8f-7f08-48aa-91dc-e01d3123e572",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1a",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "41c3d2fe-fdd5-4957-a3f8-19db29d10781",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "Asus TUF GAMING OC GeForce RTX 4070 Ti 12 GB",
     "manufacturer": "ASUS",
-    "part_numbers": [
-      "TUF-RTX4070TI-O12G-WHITE-GAMING90YV0IJ2-M0AA0090yv0ij2-m0na00",
-      "TUF-RTX4070TI-O12G-WHITE-GAMING"
-    ],
     "series": "TUF Gaming",
     "variant": "OC",
-    "manufacturer_color": "Black"
+    "releaseYear": 2023,
+    "manufacturer_color": "White"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.asus.com/in/motherboards-components/graphics-cards/tuf-gaming/tuf-rtx4070ti-o12g-white-gaming/"
+  },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-12-09T06:34:04.508Z",
     "identifiers": [
       {
         "type": "ean",
         "value": "0197105364462",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0197105364462",
+        "region": "us"
       },
       {
         "type": "ean",
@@ -65,6 +90,11 @@
       },
       {
         "type": "mpn",
+        "value": "TUF-RTX4070TI-O12G-WHITE-GAMING",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
         "value": "TUF-RTX4070TI-O12G-WHITE-GAMING90YV0IJ2-M0AA0090yv0ij2-m0na00",
         "region": "all"
       },
@@ -72,141 +102,108 @@
         "type": "upc",
         "value": "197105364462",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "197105364462",
+        "region": "us"
       }
     ],
     "retailer_listings": [
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0CN3VBDKK",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CN3VBDKK"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0CN3VBDKK",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CN3VBDKK"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0CN3VBDKK",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CN3VBDKK"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0CN3VBDKK",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CN3VBDKK"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0CN3VBDKK",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CN3VBDKK"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0CN3VBDKK",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CN3VBDKK"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0CN3VBDKK",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CN3VBDKK"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0CN3VBDKK",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CN3VBDKK"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0CN3VBDKK",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CN3VBDKK"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0CN3VBDKK",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CN3VBDKK"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0CN3VBDKK",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CN3VBDKK"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0CN3VBDKK",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CN3VBDKK"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0CN3VBDKK",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CN3VBDKK"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0CN3VBDKK",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CN3VBDKK"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0CN3VBDKK",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CN3VBDKK"
       },
       {
         "source": "cenowarka",
         "channel": "pl",
-        "source_product_id": "3059086",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3059086"
       },
       {
         "source": "geizhals",
         "channel": "de",
-        "source_product_id": "3059086",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3059086"
       },
       {
         "source": "skinflint",
         "channel": "uk",
-        "source_product_id": "3059086",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3059086"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "5190511615",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "5190511615"
       }
     ]
   }

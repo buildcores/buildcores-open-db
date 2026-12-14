@@ -8,22 +8,23 @@
   "memory": 12,
   "memory_type": "GDDR7",
   "effective_memory_clock": 1750,
-  "memory_bus": 256,
+  "memory_bus": 192,
   "tdp": 250,
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["ARGB"],
   "length": 332,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 3,
+  "total_slot_width": 2.5,
   "cooling": "3 Fans",
   "power_connectors": {
-    "pcie_8_pin": 2
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
     "hdmi_2_2": 0,
     "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -32,10 +33,29 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "25dac986-b9c0-4608-9bae-dc0dd5294d98",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1a",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "7c9152ee-0e14-446f-af25-c28035227cd8",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "Palit GeForce RTX 5070 GamingPro-S OC",
     "manufacturer": "Palit",
-    "part_numbers": ["NE75070T19K9-GB2050U"],
     "series": "GamingPro",
     "variant": "S OC",
     "releaseYear": 2025,
@@ -46,7 +66,7 @@
     "manufacturer_url": "https://www.palit.com/palit/vgapro.php?id=5665&lang=en&pn=NE75070T19K9-GB2050U&tab=ga"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

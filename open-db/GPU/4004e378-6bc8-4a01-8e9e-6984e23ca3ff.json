@@ -1,23 +1,26 @@
 {
   "opendb_id": "4004e378-6bc8-4a01-8e9e-6984e23ca3ff",
+  "weight": 900,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 3050 8 GB",
-  "core_count": 0,
-  "core_base_clock": 1550,
+  "core_count": 2560,
+  "core_base_clock": 1552,
   "core_boost_clock": 1807,
   "memory": 8,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
+  "effective_memory_clock": 1750,
+  "memory_bus": 128,
   "tdp": 130,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x8",
+  "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 178,
+  "case_expansion_slot_width": 2,
   "total_slot_width": 2,
   "cooling": "1 Fan",
   "power_connectors": {
-    "pcie_6_pin": 0,
+    "pcie_6_pin": 1,
     "pcie_8_pin": 0,
     "pcie_12VHPWR": 0,
     "pcie_12V_2x6": 0
@@ -28,19 +31,46 @@
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
     "displayport_1_4a": 1,
-    "dvi_d": 0,
+    "dvi_d": 1,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "cccd7d5b-6a72-46eb-a6b5-02fb2e634199",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native"
+    },
+    {
+      "id": "08935645-06c4-454b-9c48-06364f60be08",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4a",
+      "video_signal": "displayport"
+    },
+    {
+      "id": "414cbda6-01a4-4fc8-8d16-61586579fdcf",
+      "connector": "dvi_d",
+      "count": 1,
+      "video_signal": "dvi",
+      "transport": "native"
+    }
+  ],
   "metadata": {
-    "name": "Asus GeForce RTX 3050 8GB Black 8GB GDDR6 Black",
+    "name": "Asus GeForce RTX 3050 Phoenix V2 Black 8GB GDDR6 Black",
     "manufacturer": "ASUS",
-    "part_numbers": ["PH-RTX3050-8G-V2", "90YV0GH8-M0AA00", "90YV0GH8-M0NA00"],
-    "series": "GeForce RTX 3050 8GB",
-    "variant": "Asus"
+    "series": "Default",
+    "variant": "Phoenix V2 (Single)",
+    "releaseYear": 2022,
+    "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.asus.com/motherboards-components/graphics-cards/phoenix/ph-rtx3050-8g-v2/"
+  },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "ean",
@@ -72,135 +102,97 @@
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0D38C8M5M",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D38C8M5M"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0D38C8M5M",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D38C8M5M"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0D38C8M5M",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D38C8M5M"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0D38C8M5M",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D38C8M5M"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0D38C8M5M",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D38C8M5M"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0D38C8M5M",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D38C8M5M"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0D38C8M5M",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D38C8M5M"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0D38C8M5M",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D38C8M5M"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0D38C8M5M",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D38C8M5M"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0D38C8M5M",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D38C8M5M"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0D38C8M5M",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D38C8M5M"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0D38C8M5M",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D38C8M5M"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0D38C8M5M",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D38C8M5M"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0D38C8M5M",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D38C8M5M"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0D38C8M5M",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D38C8M5M"
       },
       {
         "source": "bhphoto",
         "channel": "us",
-        "source_product_id": "ASPHR30508G2",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "ASPHR30508G2"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "N82E16814126730",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16814126730"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16814126730",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16814126730"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "6413617663",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "6413617663"
       }
     ]
   }

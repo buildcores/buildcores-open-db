@@ -1,5 +1,6 @@
 {
   "opendb_id": "54151946-5cff-492e-9d94-06b049ff083a",
+  "weight": 503,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 3060 12 GB",
   "core_count": 3584,
@@ -7,13 +8,15 @@
   "core_boost_clock": 1792,
   "memory": 12,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 15000,
-  "memory_bus": 0,
+  "effective_memory_clock": 1875,
+  "memory_bus": 192,
   "tdp": 170,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "G-Sync",
   "color": ["BLACK", "GREY"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 172,
+  "case_expansion_slot_width": 2,
   "total_slot_width": 2,
   "cooling": "1 Fan",
   "power_connectors": {
@@ -23,216 +26,106 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 0,
-    "hdmi_2_0": 1,
+    "hdmi_2_1": 1,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
     "displayport_1_4a": 3,
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "cb731a62-d2ea-4aa9-95cf-83e8b826e5bf",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "mode_claims": [
+        {
+          "id": "1609a2b5-5032-494d-86ec-9d56672ceff0",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    },
+    {
+      "id": "99599ef7-1f7b-4f6c-8e14-819f11d1e481",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4a",
+      "transport": "native"
+    }
+  ],
   "metadata": {
     "name": "MSI GeForce RTX 3060 12GB AERO ITX OC 12GB Black",
     "manufacturer": "MSI",
-    "part_numbers": [
-      "GeForce RTX 3060 AERO ITX 12G OC",
-      "RTX 3060 AERO ITX 12G OC",
-      "V809-3689R",
-      "912-V809-3689"
-    ],
-    "series": "AERO",
-    "variant": "ITX OC",
+    "series": "AERO ITX",
+    "variant": "OC",
+    "releaseYear": 2021,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-3060-AERO-ITX-12G-OC"
+  },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-12-02T13:56:09.120Z",
     "identifiers": [
       {
         "type": "ean",
+        "value": "0824142244302",
+        "region": "uk"
+      },
+      {
+        "type": "ean",
         "value": "4719072804619",
+        "region": "uk"
+      },
+      {
+        "type": "ean",
+        "value": "824142244302",
         "region": "all"
       },
       {
         "type": "mpn",
         "value": "912-V809-3689",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "GeForce RTX 3060 AERO ITX 12G OC",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "RTX 3060 AERO ITX 12G OC",
-        "region": "all"
+        "region": "uk"
       },
       {
         "type": "mpn",
         "value": "V809-3689R",
+        "region": "uk"
+      },
+      {
+        "type": "upc",
+        "value": "0824142244302",
         "region": "all"
       },
       {
         "type": "upc",
         "value": "824142244302",
-        "region": "all"
+        "region": "uk"
       }
     ],
     "retailer_listings": [
       {
         "source": "amazon",
-        "channel": "au",
-        "source_product_id": "B08Z83QKWX",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "be",
-        "source_product_id": "B08Z83QKWX",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "ca",
-        "source_product_id": "B08Z83QKWX",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "de",
-        "source_product_id": "B08Z83QKWX",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "es",
-        "source_product_id": "B08Z83QKWX",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "fr",
-        "source_product_id": "B08Z83QKWX",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "ie",
-        "source_product_id": "B08Z83QKWX",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "it",
-        "source_product_id": "B08Z83QKWX",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "jp",
-        "source_product_id": "B08Z83QKWX",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "nl",
-        "source_product_id": "B08Z83QKWX",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "pl",
-        "source_product_id": "B08Z83QKWX",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "se",
-        "source_product_id": "B08Z83QKWX",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "sg",
-        "source_product_id": "B08Z83QKWX",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B08Z83QKWX",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "amazon",
-        "channel": "us",
-        "source_product_id": "B08Z83QKWX",
-        "pricing_enabled": true,
-        "verified": true
-      },
-      {
-        "source": "cenowarka",
-        "channel": "pl",
-        "source_product_id": "2473955",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "cyberport",
-        "channel": "de",
-        "source_product_id": "2E12-3LY",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "geizhals",
-        "channel": "de",
-        "source_product_id": "2473955",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "newegg",
-        "channel": "ca",
-        "source_product_id": "N82E16814137758",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "B08Z83QKWX"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16814137758",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "skinflint",
-        "channel": "uk",
-        "source_product_id": "2473955",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16814137758"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "1601639553",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "1601639553"
       }
     ]
   }

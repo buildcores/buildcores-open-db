@@ -1,5 +1,40 @@
 {
   "opendb_id": "fd071db0-c961-432b-8538-fa56dde18d28",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD X870E",
@@ -108,19 +143,64 @@
   "back_panel_ports": [
     "1 x Q-Flash Plus button",
     "2 x USB 2.0/1.1 ports",
-    "1 x HDMI port (Note)",
+    "1 x HDMI port",
     "4 x USB 3.2 Gen 1 ports",
-    "2 x USB4® USB Type-C® port (DisplayPort (Note))",
+    "2 x USB4® USB Type-C® port (DisplayPort)",
     "3 x USB 3.2 Gen 2 Type-A ports (red)",
     "1 x RJ-45 port",
     "2 x antenna connectors (2T2R)",
     "1 x optical S/PDIF Out connector",
     "2 x audio jacks"
   ],
+  "display_outputs": [
+    {
+      "id": "acb631ac-ce22-4758-a574-e5d032fedb25",
+      "connector": "usb_c",
+      "count": 2,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "dp_alt_mode",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "8c1d7e73-c1ef-4759-bf34-009e2e1014b8",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 240,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Requires compatible CPU with integrated Radeon graphics"
+        }
+      ]
+    },
+    {
+      "id": "af3ceccf-4cfb-44ce-8827-61117bcce2d2",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "ef9e9bf3-e53e-4a3e-bf6f-c8fe47896d80",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Requires compatible CPU with integrated Radeon graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "GIGABYTE X870E AORUS PRO AM5 DDR5 ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["X870E AORUS PRO", "9MX87EPRO-00-10"],
     "series": "AORUS",
     "variant": "X870E PRO",
     "releaseYear": 2024,
@@ -130,7 +210,7 @@
     "manufacturer_url": "https://www.gigabyte.com/ph/Motherboard/X870E-AORUS-PRO-rev-10/sp"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-11-26T08:44:19.449Z",
     "identifiers": [
       {
         "type": "ean",
@@ -162,345 +242,257 @@
       {
         "source": "alternate",
         "channel": "de",
-        "source_product_id": "100076450",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100076450"
       },
       {
         "source": "alternate",
         "channel": "es",
-        "source_product_id": "100076450",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100076450"
       },
       {
         "source": "alternate",
         "channel": "fr",
-        "source_product_id": "100076450",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100076450"
       },
       {
         "source": "alternate",
         "channel": "it",
-        "source_product_id": "100076450",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100076450"
       },
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0DGVGV7YN",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVGV7YN"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0DGVGV7YN",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVGV7YN"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0DGVGV7YN",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVGV7YN"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0DGVGV7YN",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVGV7YN"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0DGVGV7YN",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVGV7YN"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0DGVGV7YN",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVGV7YN"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0DGVGV7YN",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVGV7YN"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0DGVGV7YN",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVGV7YN"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0DGVGV7YN",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVGV7YN"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0DGVGV7YN",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVGV7YN"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0DGVGV7YN",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVGV7YN"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0DGVGV7YN",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVGV7YN"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0DGVGV7YN",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVGV7YN"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0DGVGV7YN",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVGV7YN"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0DGVGV7YN",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVGV7YN"
       },
       {
         "source": "back-to-the-office",
         "channel": "uk",
-        "source_product_id": "57673080504702",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "57673080504702"
       },
       {
         "source": "bestbuy",
         "channel": "us",
-        "source_product_id": "6602851",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "6602851"
       },
       {
         "source": "bhphoto",
         "channel": "us",
-        "source_product_id": "GIX870EARPRO",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "GIX870EARPRO"
       },
       {
         "source": "box",
         "channel": "uk",
-        "source_product_id": "X870E AORUS PRO",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "X870E AORUS PRO"
       },
       {
         "source": "caseking",
         "channel": "de",
-        "source_product_id": "MBGB-617",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MBGB-617"
       },
       {
         "source": "caseking",
         "channel": "es",
-        "source_product_id": "X870E-AORUS-PRO",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "X870E-AORUS-PRO"
       },
       {
         "source": "ccl",
         "channel": "uk",
-        "source_product_id": "MBD3721",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MBD3721"
       },
       {
         "source": "cenowarka",
         "channel": "pl",
-        "source_product_id": "3287137",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3287137"
       },
       {
         "source": "computer-orbit",
         "channel": "uk",
-        "source_product_id": "X870E AORUS PRO",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "X870E AORUS PRO"
       },
       {
         "source": "cyberport",
         "channel": "de",
-        "source_product_id": "2305-8PC",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "2305-8PC"
       },
       {
         "source": "geizhals",
         "channel": "de",
-        "source_product_id": "3287137",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3287137"
       },
       {
         "source": "gigantec",
         "channel": "es",
-        "source_product_id": "29956",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "29956"
       },
       {
         "source": "globaldata",
         "channel": "pt",
-        "source_product_id": "X870E-AORUS-PRO",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "X870E-AORUS-PRO"
       },
       {
         "source": "jimms-pc",
         "channel": "fi",
-        "source_product_id": "205786",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "205786"
       },
       {
         "source": "laptop-outlet",
         "channel": "uk",
-        "source_product_id": "X870E AORUS PRO",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "X870E AORUS PRO"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3436796"
       },
       {
         "source": "neobyte",
         "channel": "es",
-        "source_product_id": "PB02GB145",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "PB02GB145"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "N82E16813145516",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "N82E16813145516"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813145516",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "N82E16813145516"
       },
       {
         "source": "overclockers",
         "channel": "uk",
-        "source_product_id": "MOT-GIG-03316",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MOT-GIG-03316"
       },
       {
         "source": "paradigit",
         "channel": "ie",
-        "source_product_id": "80067455",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "80067455"
       },
       {
         "source": "paradigit",
         "channel": "nl",
-        "source_product_id": "80067455",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "80067455"
       },
       {
         "source": "proshop",
         "channel": "de",
-        "source_product_id": "3295161",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3295161"
       },
       {
         "source": "proshop",
         "channel": "fi",
-        "source_product_id": "3295161",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3295161"
       },
       {
         "source": "proshop",
         "channel": "nl",
-        "source_product_id": "3295161",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3295161"
       },
       {
         "source": "proshop",
         "channel": "pl",
-        "source_product_id": "3295161",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3295161"
       },
       {
         "source": "quzo",
         "channel": "uk",
-        "source_product_id": "388768",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "388768"
       },
       {
         "source": "ruedecommerce",
         "channel": "fr",
-        "source_product_id": "AR202409250018",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "AR202409250018"
       },
       {
         "source": "scan-computer",
         "channel": "uk",
-        "source_product_id": "157828",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "157828"
       },
       {
         "source": "skinflint",
         "channel": "uk",
-        "source_product_id": "3287137",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3287137"
+      },
+      {
+        "source": "staples",
+        "channel": "us",
+        "source_product_id": "24700739"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "12703874877",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "12703874877"
       }
     ]
   }

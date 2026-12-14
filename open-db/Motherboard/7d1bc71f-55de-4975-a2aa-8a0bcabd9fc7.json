@@ -1,5 +1,26 @@
 {
   "opendb_id": "7d1bc71f-55de-4975-a2aa-8a0bcabd9fc7",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD A520",
@@ -9,7 +30,7 @@
     "slots": 2
   },
   "color": ["BLACK", "GREY"],
-  "lighting": [],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "3.0",
@@ -80,10 +101,33 @@
     "1 x RJ-45 port",
     "3 x audio jacks"
   ],
+  "display_outputs": [
+    {
+      "id": "1b49e1b7-f8d5-4083-ab82-19db236141f6",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "HDMI 2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "0e24bd94-25ab-441b-8f6f-6d86e1ef38f1",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Maximum 4096×2160 at 60 Hz; requires compatible AMD processor with integrated Radeon Graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "Gigabyte A520 M K AM4 DDR4 Micro ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["A520M K"],
     "series": "Ultra Durable",
     "variant": "A520M K",
     "releaseYear": 2023,
@@ -93,7 +137,7 @@
     "manufacturer_url": "https://www.gigabyte.com/Motherboard/A520M-K-rev-10/sp"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

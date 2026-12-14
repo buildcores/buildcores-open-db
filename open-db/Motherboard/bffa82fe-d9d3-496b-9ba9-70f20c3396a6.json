@@ -1,5 +1,40 @@
 {
   "opendb_id": "bffa82fe-d9d3-496b-9ba9-70f20c3396a6",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "ATX",
   "chipset": "AMD B550",
@@ -115,10 +150,41 @@
     "1 x HDMI",
     "5 x Audio jack(s)"
   ],
+  "display_outputs": [
+    {
+      "id": "8b370993-a3ab-4b17-9e42-61d467f06127",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.2",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated"
+    },
+    {
+      "id": "2639f321-dda0-413c-ac7d-6bfdc3bcb05f",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "a21b391b-7d9d-41b4-bcaf-109ec8f01bf3",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires compatible Ryzen processor with integrated graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "ASUS ROG STRIX B550-E GAMING AM4 DDR4 ATX",
     "manufacturer": "ASUS",
-    "part_numbers": [],
     "series": "ROG",
     "variant": "B550-E STRIX GAMING",
     "releaseYear": 2020,
@@ -128,26 +194,11 @@
     "manufacturer_url": "https://rog.asus.com/ph/motherboards/rog-strix/rog-strix-b550-e-gaming-model/spec/"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-12-05T20:22:26.577Z",
     "identifiers": [
       {
         "type": "ean",
         "value": "0192876750278",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1470-M0EAY0",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "ROG STRIX B550-E GAMING",
-        "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "STRIX B550-E GAMING",
         "region": "all"
       },
       {
@@ -160,135 +211,97 @@
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B088W4933P",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B088W4933P"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B088W4933P",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B088W4933P"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B088W4933P",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B088W4933P"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B088W4933P",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B088W4933P"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B088W4933P",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B088W4933P"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B088W4933P",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B088W4933P"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B088W4933P",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B088W4933P"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B088W4933P",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B088W4933P"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B088W4933P",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B088W4933P"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B088W4933P",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B088W4933P"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B088W4933P",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B088W4933P"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B088W4933P",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B088W4933P"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B088W4933P",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B088W4933P"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B088W4933P",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B088W4933P"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B088W4933P",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B088W4933P"
       },
       {
         "source": "bhphoto",
         "channel": "us",
-        "source_product_id": "ASROGSB550EG",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "ASROGSB550EG"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "9SIBWH3KA54759",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "9SIBWH3KA54759"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIBWH3KA54759",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "9SIBWH3KA54759"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "922500939",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "922500939"
       }
     ]
   }

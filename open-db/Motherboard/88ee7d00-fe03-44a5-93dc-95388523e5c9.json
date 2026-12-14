@@ -1,5 +1,26 @@
 {
   "opendb_id": "88ee7d00-fe03-44a5-93dc-95388523e5c9",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Micro ATX",
   "chipset": "Intel H470",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "Asus H510 PRIME M-E R2.0 DDR4 Micro ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME H510M-E R2.0"],
     "series": "H510",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

@@ -1,5 +1,40 @@
 {
   "opendb_id": "9b1825b1-d016-479b-bdff-0c3243a08c70",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD A620",
@@ -80,14 +115,13 @@
   "metadata": {
     "name": "Asus A620 TUF GAMING PRO WIFI DDR5 ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["TUF GAMING A620-PRO WIFI", "90MB1FR0-M0EAY0"],
     "series": "TUF GAMING",
     "variant": "A620-PRO WIFI",
     "manufacturer_color": "Black"
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -104,9 +138,7 @@
       {
         "source": "ccl",
         "channel": "uk",
-        "source_product_id": "MBD3521",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MBD3521"
       }
     ]
   }

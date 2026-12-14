@@ -1,5 +1,26 @@
 {
   "opendb_id": "2cf4572a-1dd9-4f3c-be03-03d9e6173691",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD B350",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "Biostar B350 B45M2 AM4 DDR4 Micro ATX",
     "manufacturer": "Biostar",
-    "part_numbers": ["B45M2"],
     "series": "B350",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

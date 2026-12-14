@@ -3,7 +3,7 @@
   "chipset_manufacturer": "AMD",
   "chipset": "Radeon RX 9060 XT 16 GB",
   "core_count": 2048,
-  "core_base_clock": 2220,
+  "core_base_clock": 1900,
   "core_boost_clock": 3320,
   "memory": 16,
   "memory_type": "GDDR6",
@@ -27,16 +27,34 @@
   "video_outputs": {
     "hdmi_2_1": 1,
     "hdmi_2_0": 0,
-    "displayport_2_1": 0,
-    "displayport_2_1a": 2,
+    "displayport_2_1": 2,
     "displayport_1_4a": 0,
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "6288eb92-57f8-4aee-865c-25872c0bb886",
+      "connector": "displayport",
+      "count": 2,
+      "version_label": "2.1",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "decd7b5a-c6c9-4ee5-bb45-d1ae0a625601",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "XFX Radeon RX 9060 XT Mercury OC 16GB GDDR6 White Edition",
     "manufacturer": "XFX",
-    "part_numbers": [],
     "series": "Mercury",
     "variant": "OC",
     "releaseYear": 2025,
@@ -46,7 +64,7 @@
     "manufacturer_url": "https://www.xfxforce.com/shop/xfx-mercury-amd-radeon-rx-9060-xt-oc-white-gaming-edition-16gb"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-10-06T15:30:33.011Z",
     "identifiers": [
       {
         "type": "ean",
@@ -68,23 +86,22 @@
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0FFNF5J8Y",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FFNF5J8Y"
       },
       {
         "source": "bestbuy",
         "channel": "us",
-        "source_product_id": "6647992",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "6647992"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD4349922"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIAD2CKGF0204",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIAD2CKGF0204"
       }
     ]
   }

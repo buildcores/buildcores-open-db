@@ -1,5 +1,26 @@
 {
   "opendb_id": "5586c51b-9f6e-4e54-b831-48a163273e32",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z390",
@@ -75,13 +96,12 @@
   "metadata": {
     "name": "Supermicro Z390 C9Z390-CG-IW LGA1151 DDR4 Mini ITX",
     "manufacturer": "Supermicro",
-    "part_numbers": ["MBD-C9Z390-CG-IW-O"],
     "series": "Z390",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

@@ -1,5 +1,40 @@
 {
   "opendb_id": "77a80cb5-c27c-45ff-a083-0b87884e75be",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD X870E",
@@ -9,7 +44,7 @@
     "slots": 4
   },
   "color": ["GREY", "WHITE"],
-  "lighting": ["ARGB"],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -120,10 +155,53 @@
     "USB 10Gbps Type-A",
     "Optical S/PDIF Out"
   ],
+  "display_outputs": [
+    {
+      "id": "d4b7dc22-9ed2-46d2-b7a0-c64daa889029",
+      "connector": "usb_c",
+      "count": 2,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "usb4",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "32c055ad-59bf-4c38-b177-32d54a7b603d",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires processor with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "e6eba883-8b17-4ba3-84e1-b3563401c60a",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "ad8b8353-e794-40a3-8243-4d0c8837872d",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires processor with integrated graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI MAG X870E TOMAHAWK MAX WIFI PZ",
     "manufacturer": "MSI",
-    "part_numbers": ["MS-7E84", "MAG X870E TOMAHAWK MAX WIFI PZ"],
     "series": "MAG",
     "variant": "X870E TOMAHAWK MAX WIFI PZ",
     "releaseYear": 2025,
@@ -134,7 +212,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI-PZ/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-12-05T20:14:16.503Z",
     "identifiers": [
       {
         "type": "ean",
@@ -142,9 +220,19 @@
         "region": "all"
       },
       {
+        "type": "ean",
+        "value": "0824142443835",
+        "region": "us"
+      },
+      {
         "type": "mpn",
         "value": "MAG X870E TOMAHAWK MAX WIFI PZ",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MAG X870E TOMAHAWK MAX WIFI PZ",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -155,260 +243,198 @@
         "type": "upc",
         "value": "824142443835",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142443835",
+        "region": "us"
       }
     ],
     "retailer_listings": [
       {
         "source": "alternate",
         "channel": "de",
-        "source_product_id": "100156888",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100156888"
       },
       {
         "source": "alternate",
         "channel": "es",
-        "source_product_id": "100156888",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100156888"
       },
       {
         "source": "alternate",
         "channel": "fr",
-        "source_product_id": "100156888",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100156888"
       },
       {
         "source": "alternate",
         "channel": "it",
-        "source_product_id": "100156888",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100156888"
       },
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0FVQ3NN4C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVQ3NN4C"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0FVQ3NN4C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVQ3NN4C"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0FVQ3NN4C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVQ3NN4C"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0FVQ3NN4C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVQ3NN4C"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0FVQ3NN4C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVQ3NN4C"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0FVQ3NN4C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVQ3NN4C"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0FVQ3NN4C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVQ3NN4C"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0FVQ3NN4C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVQ3NN4C"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0FVQ3NN4C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVQ3NN4C"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0FVQ3NN4C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVQ3NN4C"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0FVQ3NN4C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVQ3NN4C"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0FVQ3NN4C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVQ3NN4C"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0FVQ3NN4C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVQ3NN4C"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0FVQ3NN4C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVQ3NN4C"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0FVQ3NN4C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVQ3NN4C"
       },
       {
         "source": "back-to-the-office",
         "channel": "uk",
-        "source_product_id": "56463436251518",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "56463436251518"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "12895411"
       },
       {
         "source": "bhphoto",
         "channel": "us",
-        "source_product_id": "MSM87ETHMWPZ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "MSM87ETHMWPZ"
       },
       {
         "source": "box",
         "channel": "uk",
-        "source_product_id": "MAG X870E TOMAHAWK MAX WIFI PZ",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MAG X870E TOMAHAWK MAX WIFI PZ"
       },
       {
         "source": "laptop-outlet",
         "channel": "uk",
-        "source_product_id": "MAG X870E TOMAHAWK MAX WIFI PZ",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MAG X870E TOMAHAWK MAX WIFI PZ"
       },
       {
         "source": "msi",
         "channel": "de",
-        "source_product_id": "2854",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "2854"
       },
       {
         "source": "msi",
         "channel": "us",
-        "source_product_id": "2854",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "2854"
       },
       {
         "source": "mwave",
         "channel": "au",
-        "source_product_id": "AC95442",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "AC95442"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "9SIC1G3KPJ7612",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIC1G3KPJ7612"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIC1G3KPJ7612",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIC1G3KPJ7612"
       },
       {
         "source": "overclockers",
         "channel": "uk",
-        "source_product_id": "MOT-MSI-06609",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MOT-MSI-06609"
       },
       {
         "source": "proshop",
         "channel": "de",
-        "source_product_id": "3424283",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3424283"
       },
       {
         "source": "proshop",
         "channel": "fi",
-        "source_product_id": "3424283",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3424283"
       },
       {
         "source": "proshop",
         "channel": "nl",
-        "source_product_id": "3424283",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3424283"
       },
       {
         "source": "proshop",
         "channel": "pl",
-        "source_product_id": "3424283",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3424283"
       },
       {
         "source": "quzo",
         "channel": "uk",
-        "source_product_id": "415480",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "415480"
       },
       {
         "source": "scan-computer",
         "channel": "uk",
-        "source_product_id": "165210",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "165210"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "18206362524",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "18206362524"
       }
     ]
   }

@@ -1,5 +1,26 @@
 {
   "opendb_id": "6a828aec-6294-489b-89ae-9c76099b36de",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "EATX",
   "chipset": "Intel Z790",
@@ -97,13 +118,12 @@
   "metadata": {
     "name": "EVGA Z790 DARK K|NGP|N LGA1700 DDR5 EATX",
     "manufacturer": "EVGA",
-    "part_numbers": ["121-RL-E799-KR"],
     "series": "Z790",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

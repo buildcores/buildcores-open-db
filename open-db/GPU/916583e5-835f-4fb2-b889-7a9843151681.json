@@ -13,8 +13,8 @@
   "interface": "PCIe 5.0 x8",
   "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": [],
-  "length": 292,
+  "lighting": ["None"],
+  "length": 291.9,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
   "cooling": "3 Fans",
@@ -25,7 +25,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -34,20 +34,52 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "6b2415b4-287f-42e0-b4fb-e9bb5c68bbb5",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "745e7be3-dacd-4cc4-a2a3-46785a2e2123",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 480,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
+    },
+    {
+      "id": "bdcf330d-3858-435b-8b44-93af36307083",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "dp_alt_mode",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "Palit Infinity 3 OC GeForce RTX 5060 Ti 8GB GDDR7 Black",
     "manufacturer": "Palit",
-    "part_numbers": ["NE7506TS19P1-GB2062S"],
-    "series": "GeForce RTX 5060 Ti",
-    "variant": " Infinity 3 OC",
+    "series": "Infinity 3",
+    "variant": "OC",
     "releaseYear": 2025,
+    "manufacturer_color": "Black",
     "last_manually_spec_verified_at": "2025-12-02T00:05:59.457Z"
   },
   "general_product_information": {
     "manufacturer_url": "https://www.palit.com/palit/vgapro.php?id=5505&lang=en"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "ean",
@@ -64,247 +96,177 @@
       {
         "source": "alternate",
         "channel": "de",
-        "source_product_id": "100123947",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100123947"
       },
       {
         "source": "alternate",
         "channel": "es",
-        "source_product_id": "100123947",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100123947"
       },
       {
         "source": "alternate",
         "channel": "fr",
-        "source_product_id": "100123947",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100123947"
       },
       {
         "source": "alternate",
         "channel": "it",
-        "source_product_id": "100123947",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "100123947"
       },
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0F9SVG42C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F9SVG42C"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0F9SVG42C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F9SVG42C"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0F9SVG42C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F9SVG42C"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0F9SVG42C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F9SVG42C"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0F9SVG42C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F9SVG42C"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0F9SVG42C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F9SVG42C"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0F9SVG42C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F9SVG42C"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0F9SVG42C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F9SVG42C"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0F9SVG42C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F9SVG42C"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0F9SVG42C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F9SVG42C"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0F9SVG42C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F9SVG42C"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0F9SVG42C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F9SVG42C"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0F9SVG42C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F9SVG42C"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0F9SVG42C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F9SVG42C"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0F9SVG42C",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F9SVG42C"
       },
       {
         "source": "back-to-the-office",
         "channel": "uk",
-        "source_product_id": "57541949849982",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "57541949849982"
       },
       {
         "source": "box",
         "channel": "uk",
-        "source_product_id": "NE7506TS19P1-GB2062S",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "NE7506TS19P1-GB2062S"
       },
       {
         "source": "caseking",
         "channel": "de",
-        "source_product_id": "GCPI-144",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "GCPI-144"
       },
       {
         "source": "ccl",
         "channel": "uk",
-        "source_product_id": "VGA7389",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "VGA7389"
       },
       {
         "source": "cenowarka",
         "channel": "pl",
-        "source_product_id": "3473031",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3473031"
       },
       {
         "source": "cyberport",
         "channel": "de",
-        "source_product_id": "2E06-07P",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "2E06-07P"
       },
       {
         "source": "geizhals",
         "channel": "de",
-        "source_product_id": "3473031",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3473031"
       },
       {
         "source": "laptop-outlet",
         "channel": "uk",
-        "source_product_id": "NE7506TS19P1-GB2062S",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "NE7506TS19P1-GB2062S"
       },
       {
         "source": "overclockers",
         "channel": "uk",
-        "source_product_id": "GRA-PAL-04921",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "GRA-PAL-04921"
       },
       {
         "source": "proshop",
         "channel": "de",
-        "source_product_id": "3361264",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3361264"
       },
       {
         "source": "proshop",
         "channel": "fi",
-        "source_product_id": "3361264",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3361264"
       },
       {
         "source": "proshop",
         "channel": "nl",
-        "source_product_id": "3361264",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3361264"
       },
       {
         "source": "proshop",
         "channel": "pl",
-        "source_product_id": "3361264",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3361264"
       },
       {
         "source": "quzo",
         "channel": "uk",
-        "source_product_id": "402302",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "402302"
       },
       {
         "source": "scan-computer",
         "channel": "uk",
-        "source_product_id": "158077",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "158077"
       },
       {
         "source": "skinflint",
         "channel": "uk",
-        "source_product_id": "3473031",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3473031"
       }
     ]
   }

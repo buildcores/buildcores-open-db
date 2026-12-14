@@ -6,26 +6,87 @@
     "verticalRes": 1440
   },
   "refresh_rate": 280,
+  "native_refresh_activation": "automatic",
   "panel_type": "QD-OLED",
-  "color": [],
-  "lighting": [],
+  "response_time": 0.03,
+  "color": ["BLACK"],
+  "lighting": ["None"],
   "viewing_angle": "178° H x 178° V",
   "aspect_ratio": "16:9",
-  "max_brightness": 250,
-  "hdr": null,
-  "adaptive_sync": "VESA Adaptive-Sync",
+  "video_outputs": {
+    "hdmi_2_1": 2,
+    "displayport_1_4a": 1,
+    "usb_c": 1
+  },
+  "display_inputs": [
+    {
+      "id": "f1a84ee8-7e84-471b-b252-9e99e46d2091",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native"
+    },
+    {
+      "id": "66c5a047-c424-4ce6-8bf0-d5ac81f0a5fb",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native"
+    },
+    {
+      "id": "75d3d995-93a4-438a-b90b-69f40e7297a7",
+      "connector": "usb_c",
+      "count": 1,
+      "video_signal": "displayport",
+      "transport": "dp_alt_mode"
+    }
+  ],
+  "vesa_mounting": {
+    "support": "yes",
+    "options": [
+      {
+        "id": "9cbcee17-0645-497f-ac02-c01bc7a2c378",
+        "pattern": "100x100",
+        "mounted_weight_kg": 6.8,
+        "installation": "direct"
+      }
+    ]
+  },
+  "dimensions_with_stand_mm": {
+    "width": 611.1,
+    "height": 532.84,
+    "depth": 241.9
+  },
+  "dimensions_without_stand_mm": {
+    "width": 611.1,
+    "height": 357.2,
+    "depth": 69.3
+  },
+  "weight": {
+    "with_stand_kg": 6.8,
+    "without_stand_kg": 6.8
+  },
+  "power_consumption": {
+    "typical_w": 26
+  },
+  "max_brightness": 1000,
+  "hdr": "VESA DisplayHDR True Black 400",
+  "adaptive_sync": "FreeSync Premium Pro",
   "metadata": {
     "name": "MSI MAG 272QPW QD-OLED X28 26.5\" WQHD 280Hz",
     "manufacturer": "MSI",
-    "part_numbers": ["MAG 272QPW QD-OLED X28"],
     "series": "MAG",
-    "variant": "272QPW"
+    "variant": "272QPW",
+    "releaseYear": 2025,
+    "manufacturer_color": "Black"
   },
   "general_product_information": {
     "manufacturer_url": "https://www.msi.com/Monitor/MAG-272QPW-QD-OLED-X28/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-10-27T23:18:01.476Z",
     "identifiers": [
       {
         "type": "ean",
@@ -57,226 +118,187 @@
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0FKV4GHBL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FKV4GHBL"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0FKV4GHBL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FKV4GHBL"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0FKV4GHBL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FKV4GHBL"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0FKV4GHBL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FKV4GHBL"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0FKV4GHBL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FKV4GHBL"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0FKV4GHBL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FKV4GHBL"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0FKV4GHBL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FKV4GHBL"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0FKV4GHBL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FKV4GHBL"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0FKV4GHBL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FKV4GHBL"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0FKV4GHBL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FKV4GHBL"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0FKV4GHBL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FKV4GHBL"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0FKV4GHBL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FKV4GHBL"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0FKV4GHBL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FKV4GHBL"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0FKV4GHBL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FKV4GHBL"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0FKV4GHBL",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FKV4GHBL"
       },
       {
         "source": "back-to-the-office",
         "channel": "uk",
-        "source_product_id": "56098865054078",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "57161770303870"
       },
       {
         "source": "bestbuy",
         "channel": "us",
-        "source_product_id": "6643704",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "6643704"
       },
       {
         "source": "bhphoto",
         "channel": "us",
-        "source_product_id": "MS272QPWQD28",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MS272QPWQD28"
       },
       {
         "source": "box",
         "channel": "uk",
-        "source_product_id": "MAG 272QPW QD-OLED X28",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MAG 272QPW QD-OLED X28"
+      },
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "MON9819"
       },
       {
         "source": "cenowarka",
         "channel": "pl",
-        "source_product_id": "3567985",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3567985"
+      },
+      {
+        "source": "fnac",
+        "channel": "fr",
+        "source_product_id": "1-22719348"
       },
       {
         "source": "geizhals",
         "channel": "de",
-        "source_product_id": "3567985",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3567985"
       },
       {
         "source": "laptop-outlet",
         "channel": "uk",
-        "source_product_id": "MAG 272QPW QD-OLED X28",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MAG 272QPW QD-OLED X28"
       },
       {
         "source": "msi",
         "channel": "de",
-        "source_product_id": "2769",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "2769"
       },
       {
         "source": "msi",
         "channel": "us",
-        "source_product_id": "2769",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "2769"
       },
       {
         "source": "mwave",
         "channel": "au",
-        "source_product_id": "AC92483",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "AC92483"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "MO26MS03"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "N82E16824475502R",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16824475502R"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16824475502R",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16824475502R"
       },
       {
         "source": "overclockers",
         "channel": "uk",
-        "source_product_id": "MON-MSI-06104",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MON-MSI-06104"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21983186"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21983186"
       },
       {
         "source": "quzo",
         "channel": "uk",
-        "source_product_id": "409662",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "409662"
       },
       {
         "source": "scan-computer",
         "channel": "uk",
-        "source_product_id": "162923",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "162923"
       },
       {
         "source": "skinflint",
         "channel": "uk",
-        "source_product_id": "3567985",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3567985"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "17575315888",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "17575315888"
       }
     ]
   }

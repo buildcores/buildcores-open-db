@@ -1,5 +1,26 @@
 {
   "opendb_id": "5a9aa16d-2d95-4deb-a0ab-fdc345b2f6a3",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel H310",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "MSI H310M GAMING PLUS LGA1151 DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["H310M GAMING PLUS"],
     "series": "H310M",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

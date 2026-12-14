@@ -1,5 +1,40 @@
 {
   "opendb_id": "c13142f3-95c0-4de9-b12f-15f8bd62ce45",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "ATX",
   "chipset": "Intel Z790",
@@ -124,10 +159,33 @@
     "5x Audio jacks",
     "1x Optical S/PDIF out connector"
   ],
+  "display_outputs": [
+    {
+      "id": "54baa673-a87d-4384-af9e-3e7445fd4fdf",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "HDMI 2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "4746bc35-1785-4e03-a3f1-ebd4a1ddbd3b",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Maximum 3840×2160 at 60 Hz; requires processor integrated graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI Z790 MPG CARBON MAX WIFI II LGA 1700 DDR5 ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["MPG Z790 CARBON MAX WIFI II", "7D89-015R"],
     "series": "MPG",
     "variant": "Z790 CARBON MAX WIFI II",
     "releaseYear": 2024,
@@ -137,7 +195,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/MPG-Z790-CARBON-MAX-WIFI-II/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "ean",
@@ -164,170 +222,122 @@
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0D2FJKZPQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D2FJKZPQ"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0D2FJKZPQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D2FJKZPQ"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0D2FJKZPQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D2FJKZPQ"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0D2FJKZPQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D2FJKZPQ"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0D2FJKZPQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D2FJKZPQ"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0D2FJKZPQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D2FJKZPQ"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0D2FJKZPQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D2FJKZPQ"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0D2FJKZPQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D2FJKZPQ"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0D2FJKZPQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D2FJKZPQ"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0D2FJKZPQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D2FJKZPQ"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0D2FJKZPQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D2FJKZPQ"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0D2FJKZPQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D2FJKZPQ"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0D2FJKZPQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D2FJKZPQ"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0D2FJKZPQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D2FJKZPQ"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0D2FJKZPQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0D2FJKZPQ"
       },
       {
         "source": "bhphoto",
         "channel": "us",
-        "source_product_id": "MSZ790CRBMW3",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MSZ790CRBMW3"
       },
       {
         "source": "cenowarka",
         "channel": "pl",
-        "source_product_id": "3254263",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3254263"
       },
       {
         "source": "geizhals",
         "channel": "de",
-        "source_product_id": "3254263",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3254263"
       },
       {
         "source": "msi",
         "channel": "de",
-        "source_product_id": "2223",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "2223"
       },
       {
         "source": "msi",
         "channel": "us",
-        "source_product_id": "2223",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "2223"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "N82E16813144658",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16813144658"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813144658",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16813144658"
       },
       {
         "source": "skinflint",
         "channel": "uk",
-        "source_product_id": "3254263",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3254263"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "5555743425",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "5555743425"
       }
     ]
   }

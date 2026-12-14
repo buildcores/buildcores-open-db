@@ -1,5 +1,26 @@
 {
   "opendb_id": "f8560095-553c-4702-8938-a0ba314c9f7a",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Micro ATX",
   "chipset": "Intel H510",
@@ -65,13 +86,12 @@
   "metadata": {
     "name": "MSI H510 PRO H510M-B II LGA1200 DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO H510M-B II"],
     "series": "H510",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -83,9 +103,7 @@
       {
         "source": "gigantec",
         "channel": "es",
-        "source_product_id": "30742",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "30742"
       }
     ]
   }

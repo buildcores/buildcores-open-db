@@ -1,5 +1,26 @@
 {
   "opendb_id": "1367700d-a87e-4c09-84df-b858d78b3032",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel H370",
@@ -98,7 +119,6 @@
   "metadata": {
     "name": "ASROCK H370M-HDV/M.2 LGA1151 DDR4 MICRO-ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["H370M-HDV/M.2"],
     "variant": "H370M-HDV/M.2",
     "releaseYear": 2018,
     "manufacturer_color": "Black"
@@ -107,7 +127,7 @@
     "manufacturer_url": "https://www.asrock.com/MB/Intel/H370M-HDVM.2/index.asp#Specification"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

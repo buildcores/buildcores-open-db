@@ -1,5 +1,26 @@
 {
   "opendb_id": "0f43ea60-486a-400f-8e36-3a33ad802bcb",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B850",
@@ -88,10 +109,32 @@
     "1 x Realtek® 2.5Gb Ethernet port",
     "3 x Audio jacks"
   ],
+  "display_outputs": [
+    {
+      "id": "93cdfa28-9d19-4c00-bbb9-79cff814df23",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "cf02a3cf-42ec-47b5-8495-3dd16eb15142",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a compatible CPU with integrated graphics; graphics specifications vary by CPU"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "ASUS B850M-E AYW GAMING WIFI-CSM",
     "manufacturer": "ASUS",
-    "part_numbers": ["B850M-E-AYW-GAMING-WIFI-CSM"],
     "variant": "B850M-E AYW GAMING WIFI-CSM",
     "releaseYear": 2025,
     "manufacturer_color": "Black/White"
@@ -100,7 +143,7 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/csm/b850m-e-ayw-gaming-wifi-csm/"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

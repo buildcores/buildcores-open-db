@@ -1,5 +1,40 @@
 {
   "opendb_id": "4b703da6-acf2-48fd-803f-8c7661284198",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
@@ -151,7 +186,6 @@
   "metadata": {
     "name": "ASRock B760M PG Lightning Wifi DDR5 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["B760M PG Lightning Wifi90-MXBMT0-A0UAYZ"],
     "series": "Phantom Gaming",
     "variant": "B760M Lightning WiFi",
     "releaseYear": 2023,
@@ -161,21 +195,11 @@
     "manufacturer_url": "https://pg.asrock.com/mb/Intel/B760M%20PG%20Lightning%20WiFi/index.asp"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-12-05T21:07:41.510Z",
     "identifiers": [
       {
         "type": "ean",
         "value": "4710483943522",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "ASRock B760M PG Lightning WiFi",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "B760M PG LIGHTNING WIFI",
         "region": "us"
       },
       {
@@ -188,9 +212,7 @@
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0CGQ5169G",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CGQ5169G"
       }
     ]
   }

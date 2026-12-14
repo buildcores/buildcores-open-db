@@ -12,7 +12,7 @@ When a component has a canonical identity snapshot, it is stored in the top-leve
 {
   "opendb_id": "123e4567-e89b-42d3-a456-426614174000",
   "identifiers": {
-    "version": 3,
+    "revision": "2026-12-07T18:21:31.261Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -24,19 +24,18 @@ When a component has a canonical identity snapshot, it is stored in the top-leve
       {
         "source": "example-retailer",
         "channel": "us",
-        "source_product_id": "example-listing-123",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "example-listing-123"
       }
     ]
   }
 }
 ```
 
-- `version` is the current identity snapshot version. When editing an existing record, keep this value unchanged; BuildCores uses it to detect conflicting edits and creates the next version after a successful identity update.
+- `revision` is the timestamp of the latest pricing identity change. Keep the exported value when editing an existing part. Use `null` for a new part.
 - `identifiers` is the complete set of canonical product identifiers. Supported `type` values are `upc`, `ean`, `gtin`, and `mpn`. Use `region: "all"` when an identifier is not region-specific.
-- `retailer_listings` is the complete set of retailer product mappings. Each entry identifies a source, channel, and source-specific product ID. It may also contain `excluded_source_offer_ids`.
-- `pricing_enabled` and `verified` are required booleans on every retailer listing.
+- `retailer_listings` is the complete set of retailer product mappings. Each entry identifies a source, channel, and source-specific product ID, with one SKU per source and channel.
+
+Older exports with a numeric `version` remain valid. Keep their version and listing fields (`pricing_enabled`, `verified`, and any `excluded_source_offer_ids`) when editing those files.
 
 The two arrays are full snapshots, not partial patches. Preserve existing entries when adding or changing one. For an ordinary specification-only edit, leave the entire `identifiers` object unchanged. Components without a canonical identity snapshot may omit the top-level object.
 
@@ -52,6 +51,6 @@ The old top-level Storage product field `type` is deprecated and is no longer em
 
 ## Schema maintenance
 
-The repeated identity definition in every category schema is generated from the canonical BuildCores data model. Maintainers should regenerate and synchronize the schemas from BuildCoresBase instead of editing each generated schema by hand.
+The repeated identity definition in every category schema comes from the BuildCores data model. When synchronizing new schemas from BuildCoresBase, preserve both accepted identity formats while version-based files remain supported.
 
 The BuildCores exporter also treats each canonical category specification schema as a field allowlist. It recursively copies only declared `v2Fields` properties, including properties inside object arrays, before adding OpenDB-specific fields such as `opendb_id` and `identifiers`. Persisted database-only or removed fields are therefore omitted from the next generated seed without category-specific cleanup rules.

@@ -1,5 +1,40 @@
 {
   "opendb_id": "b47aaef7-cad6-46a4-816b-7510af8264bf",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "Micro ATX",
   "chipset": "Intel B860",
@@ -109,7 +144,6 @@
   "metadata": {
     "name": "ASUS PRIME B860M-A WIFI LGA1851 DDR5 Micro-ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME B860M-A WIFI", "90MB1JY0-M0EAY0"],
     "series": "PRIME",
     "variant": "B860M-A WIFI",
     "releaseYear": 2025,
@@ -120,7 +154,7 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b860m-a-wifi/techspec/"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -137,9 +171,7 @@
       {
         "source": "ccl",
         "channel": "uk",
-        "source_product_id": "MBD3802",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MBD3802"
       }
     ]
   }

@@ -1,5 +1,40 @@
 {
   "opendb_id": "f9f96edd-4828-4cc5-a88c-0e14ab0f8d6d",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "ATX",
   "chipset": "Intel Z790",
@@ -110,13 +145,12 @@
   "metadata": {
     "name": "ASRock Z790 Riptide WiFi DDR5 ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["Z790 Riptide WiFi", "90-MXBMD0-A0UAYZ"],
     "series": "Z790",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -133,23 +167,17 @@
       {
         "source": "ccl",
         "channel": "uk",
-        "source_product_id": "MBD3621",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MBD3621"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "N82E16813162149",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16813162149"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813162149",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16813162149"
       }
     ]
   }

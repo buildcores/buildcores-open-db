@@ -1,5 +1,26 @@
 {
   "opendb_id": "c1dc3964-acc7-4f8e-b66c-e58ffec463fb",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD A620",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "ASRock A620 AM-X WiFi AM5 DDR5 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["A620AM-X WiFi"],
     "series": "A620",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-11-15T17:06:33.225Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -84,6 +104,12 @@
         "region": "all"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "25207530"
+      }
+    ]
   }
 }

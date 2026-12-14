@@ -1,5 +1,40 @@
 {
   "opendb_id": "e9121839-92b5-4f46-9269-238a70a952a4",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD X870E",
@@ -111,10 +146,55 @@
     "2 x antenna connectors",
     "2 x audio jacks"
   ],
+  "display_outputs": [
+    {
+      "id": "b33dcd3e-01c1-4f02-b1f7-ae3aa24a257f",
+      "connector": "usb_c",
+      "count": 2,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "usb4",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "eba290cf-c510-4a97-87c8-09cdaf50b258",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 240,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Requires compatible CPU with integrated AMD Radeon Graphics"
+        }
+      ]
+    },
+    {
+      "id": "98ab7f61-c7e4-4396-b55d-b6948c661a65",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "e3228c6a-73ee-4951-b66e-85b76c108832",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Requires compatible CPU with integrated AMD Radeon Graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "GIGABYTE X870E EAGLE WIFI7",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["X870 EAGLE WIFI7", "X870EAGLEWIFI7"],
     "series": "EAGLE",
     "variant": "X870E WIFI7",
     "releaseYear": 2024,
@@ -124,7 +204,7 @@
     "manufacturer_url": "https://www.gigabyte.com/Motherboard/X870E-EAGLE-WIFI7/sp"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-11-26T15:09:01.937Z",
     "identifiers": [
       {
         "type": "ean",
@@ -132,9 +212,19 @@
         "region": "all"
       },
       {
+        "type": "ean",
+        "value": "0889523045312",
+        "region": "us"
+      },
+      {
         "type": "mpn",
         "value": "X870 EAGLE WIFI7",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "X870 EAGLE WIFI7",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -145,176 +235,133 @@
         "type": "upc",
         "value": "889523045312",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "889523045312",
+        "region": "us"
       }
     ],
     "retailer_listings": [
       {
         "source": "aaawave",
         "channel": "us",
-        "source_product_id": "52052800766273",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "52052800766273"
       },
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0DGVMYTW6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVMYTW6"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0DGVMYTW6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVMYTW6"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0DGVMYTW6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVMYTW6"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0DGVMYTW6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVMYTW6"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0DGVMYTW6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVMYTW6"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0DGVMYTW6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVMYTW6"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0DGVMYTW6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVMYTW6"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0DGVMYTW6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVMYTW6"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0DGVMYTW6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVMYTW6"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0DGVMYTW6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVMYTW6"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0DGVMYTW6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVMYTW6"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0DGVMYTW6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVMYTW6"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0DGVMYTW6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVMYTW6"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0DGVMYTW6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVMYTW6"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0DGVMYTW6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DGVMYTW6"
       },
       {
         "source": "bestbuy",
         "channel": "us",
-        "source_product_id": "6602648",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "6602648"
       },
       {
         "source": "bhphoto",
         "channel": "us",
-        "source_product_id": "GIX870EAGLW7",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "GIX870EAGLW7"
       },
       {
         "source": "ccl",
         "channel": "uk",
-        "source_product_id": "MBD3728",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MBD3728"
       },
       {
         "source": "computer-orbit",
         "channel": "uk",
-        "source_product_id": "X870 EAGLE WIFI7",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "X870 EAGLE WIFI7"
       },
       {
         "source": "mwave",
         "channel": "au",
-        "source_product_id": "AC80669",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "AC80669"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "N82E16813145521",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16813145521"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813145521",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16813145521"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "12727107693",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "12727107693"
       }
     ]
   }

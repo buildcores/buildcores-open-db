@@ -1,5 +1,26 @@
 {
   "opendb_id": "dc6bdd9c-d1e9-4c1e-a0f0-533e45a4147f",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel H170",
@@ -65,13 +86,12 @@
   "metadata": {
     "name": "Asus H170 I-PRO DDR4 Mini ITX",
     "manufacturer": "ASUS",
-    "part_numbers": ["H170I-PRO"],
     "series": "H170",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

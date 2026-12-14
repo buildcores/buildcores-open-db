@@ -1,5 +1,26 @@
 {
   "opendb_id": "ad1e11de-7049-4de2-baef-33a06ed919ed",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD B550",
@@ -26,7 +47,7 @@
     {
       "size": "2242/2260/2280",
       "key": "M",
-      "interface": "PCIe 4.0 x4 "
+      "interface": "PCIe 4.0 x4"
     }
   ],
   "storage_devices": {
@@ -81,20 +102,61 @@
     "2 x Wi-Fi Antenna connectors",
     "3 x audio jacks"
   ],
+  "display_outputs": [
+    {
+      "id": "9ca044d3-a7e6-4603-88b9-0e9ec85bef29",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "5bf51fc1-93bf-4580-b44a-24841ed6c3e1",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    },
+    {
+      "id": "bb23e6b1-bc1c-495e-8bc7-e44df64ae254",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.2",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "4b1df5d4-3fbe-4aa5-89e8-78ec9466e54b",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI MAG B550M VECTOR WIFI",
     "manufacturer": "MSI",
-    "part_numbers": ["MAG-B550M-VECTOR-WIFI"],
     "series": "MAG",
     "variant": "B550M VECTOR WIFI",
     "releaseYear": 2020,
     "manufacturer_color": "Black"
   },
   "general_product_information": {
-    "manufacturer_url": "https://www.msi.com/Motherboard/MAG-B550M-VECTOR-WIFI/support#manual"
+    "manufacturer_url": "https://www.msi.com/Motherboard/MAG-B550M-VECTOR-WIFI/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-11-24T05:30:20.029Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -102,6 +164,12 @@
         "region": "all"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "ae",
+        "source_product_id": "B08TTZBBWP"
+      }
+    ]
   }
 }

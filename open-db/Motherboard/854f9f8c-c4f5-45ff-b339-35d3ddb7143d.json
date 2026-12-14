@@ -1,5 +1,26 @@
 {
   "opendb_id": "854f9f8c-c4f5-45ff-b339-35d3ddb7143d",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel H370",
@@ -60,13 +81,12 @@
   "metadata": {
     "name": "EVGA H370 Stinger LGA1151 DDR4 Mini ITX",
     "manufacturer": "EVGA",
-    "part_numbers": ["111-CS-E371-KR"],
     "series": "H370",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

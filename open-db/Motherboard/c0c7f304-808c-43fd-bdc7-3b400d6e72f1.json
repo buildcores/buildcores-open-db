@@ -1,5 +1,26 @@
 {
   "opendb_id": "c0c7f304-808c-43fd-bdc7-3b400d6e72f1",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD A320",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "MSI AMD A320 A320M GAMING PRO AM4 DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["A320M GAMING PRO"],
     "series": "AMD",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

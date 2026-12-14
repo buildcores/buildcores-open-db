@@ -1,5 +1,26 @@
 {
   "opendb_id": "93fdee7b-45a6-4ac5-bd89-ee9228f0623f",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "ATX",
   "chipset": "AMD B550",
@@ -119,10 +140,32 @@
     "5x audio jacks",
     "1x Optical S/PDIF Out connector"
   ],
+  "display_outputs": [
+    {
+      "id": "e4d3015d-7561-49b0-b794-c0fefd53c500",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "b8c9b3b5-f904-4156-8ad1-b1ea86a14edf",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a processor with integrated graphics; graphics specifications may vary depending on the CPU"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI B550 MEG UNIFY-X AM4 DDR4 ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["MEG B550 UNIFY-X", "7D13-007R", "B550UNIFYX"],
     "series": "MEG",
     "variant": "B550 UNIFY-X",
     "releaseYear": 2020,
@@ -133,12 +176,17 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/MEG-B550-UNIFY-X/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-11-23T08:53:21.920Z",
     "identifiers": [
       {
         "type": "ean",
         "value": "0824142233238",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0824142233238",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -152,162 +200,135 @@
       },
       {
         "type": "mpn",
+        "value": "B550UNIFYX",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
         "value": "MEG B550 UNIFY-X",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MEG B550 UNIFY-X",
+        "region": "us"
       },
       {
         "type": "upc",
         "value": "824142233238",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142233238",
+        "region": "us"
       }
     ],
     "retailer_listings": [
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B08Q1RDYH7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B08Q1RDYH7"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B08Q1RDYH7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B08Q1RDYH7"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B08Q1RDYH7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B08Q1RDYH7"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B08Q1RDYH7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B08Q1RDYH7"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B08Q1RDYH7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B08Q1RDYH7"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B08Q1RDYH7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B08Q1RDYH7"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B08Q1RDYH7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B08Q1RDYH7"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B08Q1RDYH7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B08Q1RDYH7"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B08Q1RDYH7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B08Q1RDYH7"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B08Q1RDYH7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B08Q1RDYH7"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B08Q1RDYH7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B08Q1RDYH7"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B08Q1RDYH7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B08Q1RDYH7"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B08Q1RDYH7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B08Q1RDYH7"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B08Q1RDYH7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B08Q1RDYH7"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B08Q1RDYH7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B08Q1RDYH7"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "MSGB550UNFYX"
       },
       {
         "source": "cenowarka",
         "channel": "pl",
-        "source_product_id": "2430582",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "2430582"
       },
       {
         "source": "geizhals",
         "channel": "de",
-        "source_product_id": "2430582",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "2430582"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "9SIC3DRKN75381",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIC3DRKN75381"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIC3DRKN75381",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "N82E16813144374"
       },
       {
         "source": "skinflint",
         "channel": "uk",
-        "source_product_id": "2430582",
-        "pricing_enabled": true,
-        "verified": false
-      },
-      {
-        "source": "walmart",
-        "channel": "us",
-        "source_product_id": "631888732",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "2430582"
       }
     ]
   }

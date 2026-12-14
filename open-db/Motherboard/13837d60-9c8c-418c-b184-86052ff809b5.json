@@ -1,5 +1,26 @@
 {
   "opendb_id": "13837d60-9c8c-418c-b184-86052ff809b5",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z170",
@@ -65,13 +86,12 @@
   "metadata": {
     "name": "MSI Z170I GAMING PRO AC DDR4 Mini ITX",
     "manufacturer": "MSI",
-    "part_numbers": ["Z170I GAMING PRO AC"],
     "series": "Z170I",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

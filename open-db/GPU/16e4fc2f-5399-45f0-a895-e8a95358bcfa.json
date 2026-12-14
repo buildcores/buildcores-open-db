@@ -1,5 +1,6 @@
 {
   "opendb_id": "16e4fc2f-5399-45f0-a895-e8a95358bcfa",
+  "weight": 882,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 4070 Ti SUPER",
   "core_count": 8448,
@@ -7,14 +8,16 @@
   "core_boost_clock": 2625,
   "memory": 16,
   "memory_type": "GDDR6X",
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
+  "effective_memory_clock": 1313,
+  "memory_bus": 256,
   "tdp": 285,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "G-Sync",
   "color": ["GREY", "BLACK"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 242,
-  "total_slot_width": 3,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.5,
   "cooling": "2 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -23,7 +26,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -31,22 +34,50 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "0e94ea1d-e478-4154-908e-3abe3e93b942",
+      "connector": "hdmi",
+      "version_label": "2.1a",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "b40f4f08-5d0e-48b2-b40e-76b1f97d1fb6",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
+    },
+    {
+      "id": "3ed36022-6557-4827-9a1d-3ceab260ba4e",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "MSI GeForce RTX 4070 Ti SUPER VENTUS 2X 16GB GDDR6X Silver / Black",
     "manufacturer": "MSI",
-    "part_numbers": [
-      "RTX 4070 Ti SUPER 16G VENTUS 2X",
-      "GeForce RTX 4070 Ti SUPER 16G VENTUS 2X",
-      "G407TS16V2",
-      "G407TS16V2C"
-    ],
     "series": "VENTUS",
     "variant": "2X",
+    "releaseYear": 2024,
     "manufacturer_color": "Black / Silver"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4070-Ti-SUPER-16G-VENTUS-2X/Specification"
+  },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "ean",
@@ -88,156 +119,112 @@
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0CSG8NYT3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CSG8NYT3"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0CSG8NYT3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CSG8NYT3"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0CSG8NYT3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CSG8NYT3"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0CSG8NYT3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CSG8NYT3"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0CSG8NYT3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CSG8NYT3"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0CSG8NYT3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CSG8NYT3"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0CSG8NYT3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CSG8NYT3"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0CSG8NYT3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CSG8NYT3"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0CSG8NYT3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CSG8NYT3"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0CSG8NYT3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CSG8NYT3"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0CSG8NYT3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CSG8NYT3"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0CSG8NYT3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CSG8NYT3"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0CSG8NYT3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CSG8NYT3"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0CSG8NYT3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CSG8NYT3"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0CSG8NYT3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CSG8NYT3"
       },
       {
         "source": "back-to-the-office",
         "channel": "uk",
-        "source_product_id": "56940691095934",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "56940691095934"
       },
       {
         "source": "bhphoto",
         "channel": "us",
-        "source_product_id": "MS407V16GOC",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MS407V16GOC"
       },
       {
         "source": "ccl",
         "channel": "uk",
-        "source_product_id": "VGA6907XB",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "VGA6907XB"
       },
       {
         "source": "cenowarka",
         "channel": "pl",
-        "source_product_id": "3101577",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3101577"
       },
       {
         "source": "geizhals",
         "channel": "de",
-        "source_product_id": "3101577",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3101577"
       },
       {
         "source": "skinflint",
         "channel": "uk",
-        "source_product_id": "3101577",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3101577"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "5291436773",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "5291436773"
       }
     ]
   }

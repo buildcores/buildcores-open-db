@@ -1,5 +1,26 @@
 {
   "opendb_id": "83726409-ca09-45e5-8d2d-49dfcff483c9",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "Micro ATX",
   "chipset": "Intel H810",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "ASRock H810 M-X WiFi DDR5 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["H810M-X WiFi"],
     "series": "H810",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

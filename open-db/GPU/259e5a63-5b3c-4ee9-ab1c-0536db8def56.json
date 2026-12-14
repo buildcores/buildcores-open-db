@@ -1,31 +1,32 @@
 {
   "opendb_id": "259e5a63-5b3c-4ee9-ab1c-0536db8def56",
+  "weight": 972,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 4070 SUPER",
   "core_count": 7168,
-  "core_base_clock": 2640,
+  "core_base_clock": 1980,
   "core_boost_clock": 2640,
   "memory": 12,
   "memory_type": "GDDR6X",
-  "effective_memory_clock": 21000,
+  "effective_memory_clock": 1313,
   "memory_bus": 192,
   "tdp": 245,
   "interface": "PCIe 4.0 x16",
   "frame_sync": "G-Sync",
-  "color": [],
-  "lighting": [],
+  "color": ["WHITE"],
+  "lighting": ["RGB"],
   "length": 307,
-  "case_expansion_slot_width": 0,
-  "total_slot_width": 0,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.3,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 0,
-    "pcie_12VHPWR": 0,
+    "pcie_12VHPWR": 1,
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -33,14 +34,75 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "caea4e26-4978-4501-a42b-4d1074a5f0fa",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "2e2c94d9-61b7-41ad-b33f-0560b0cb8bca",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1a",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "5c52fed8-4f17-40c6-80b0-0aa09c9d3810",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "8K at 60Hz HDR; 4K at 120Hz HDR; Variable Refresh Rate supported"
+        }
+      ]
+    }
+  ],
   "metadata": {
-    "name": "GeForce RTX 4070 SUPER 12G GAMING X SLIM",
+    "name": "MSI GeForce RTX™ 4070 SUPER 12G GAMING X SLIM WHITE",
     "manufacturer": "MSI",
-    "part_numbers": [],
     "series": "GAMING",
     "variant": "X SLIM",
     "releaseYear": 2023,
     "manufacturer_color": "White"
   },
-  "general_product_information": {}
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4070-SUPER-12G-GAMING-X-SLIM-WHITE/Specification"
+  },
+  "identifiers": {
+    "revision": "2026-12-09T10:50:06.285Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4711377171625",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "4711377171625",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "V513-632R",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0CQRTXCNY"
+      }
+    ]
+  }
 }

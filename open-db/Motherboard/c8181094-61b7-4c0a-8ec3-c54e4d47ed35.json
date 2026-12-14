@@ -1,5 +1,40 @@
 {
   "opendb_id": "c8181094-61b7-4c0a-8ec3-c54e4d47ed35",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "EATX",
   "chipset": "AMD X570",
@@ -8,8 +43,8 @@
     "ram_type": "DDR4",
     "slots": 4
   },
-  "color": [],
-  "lighting": [],
+  "color": ["BLACK", "GREY"],
+  "lighting": ["RGB", "ARGB", "Display"],
   "pcie_slots": [
     {
       "gen": "4.0",
@@ -24,27 +59,27 @@
   ],
   "m2_slots": [
     {
-      "size": "2280",
+      "size": "2242/2260/2280",
       "key": "M",
       "interface": "PCIe 4.0 x4 & SATA"
     },
     {
-      "size": "2280",
+      "size": "2242/2260/2280",
       "key": "M",
       "interface": "PCIe 4.0 x4"
     },
     {
-      "size": "2280",
+      "size": "2242/2260/2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2242/2260/2280/22110",
       "key": "M",
       "interface": "PCIe 4.0 x4 & SATA"
     },
     {
-      "size": "22110",
-      "key": "M",
-      "interface": "PCIe 4.0 x4 & SATA"
-    },
-    {
-      "size": "22110",
+      "size": "2242/2260/2280/22110",
       "key": "M",
       "interface": "PCIe 4.0 x4 & SATA"
     }
@@ -64,6 +99,7 @@
       "controller": "Intel I225-V"
     }
   ],
+  "wireless_networking": "Wifi 6E",
   "usb_headers": {
     "usb_2_0": 2,
     "usb_3_2_gen_1": 2,
@@ -71,8 +107,28 @@
     "usb_3_2_gen_2x2": 1,
     "usb_4": 0
   },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 2,
+    "pump": 2,
+    "cpu_opt": 1
+  },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 1
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 1
+  },
   "power_connectors": {
-    "cpu_power": []
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
   },
   "ecc_support": false,
   "raid_support": true,
@@ -97,18 +153,30 @@
     "1 x BIOS FlashBack button",
     "1 x Clear CMOS button"
   ],
+  "display_outputs": [
+    {
+      "id": "2b504ca6-201c-442e-8019-74541a78c10b",
+      "connector": "usb_c",
+      "count": 2,
+      "version_label": "Thunderbolt 4",
+      "video_signal": "displayport",
+      "transport": "thunderbolt",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
     "name": "ASUS ROG Crosshair VIII Extreme",
     "manufacturer": "ASUS",
-    "part_numbers": ["ROG CROSSHAIR VIII EXTREME"],
     "series": "ROG",
     "variant": "X570 CROSSHAIR VIII EXTREME",
     "releaseYear": 2020,
     "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-viii-extreme-model/"
+  },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-12-05T20:23:37.463Z",
     "identifiers": [
       {
         "type": "ean",
@@ -116,9 +184,9 @@
         "region": "all"
       },
       {
-        "type": "mpn",
-        "value": "ROG CROSSHAIR VIII E",
-        "region": "all"
+        "type": "ean",
+        "value": "0195553375856",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -126,137 +194,111 @@
         "region": "all"
       },
       {
+        "type": "mpn",
+        "value": "ROG CROSSHAIR VIII EXTREME",
+        "region": "us"
+      },
+      {
         "type": "upc",
         "value": "195553375856",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "195553375856",
+        "region": "us"
       }
     ],
     "retailer_listings": [
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B09D7M81TD",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09D7M81TD"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B09D7M81TD",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09D7M81TD"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B09D7M81TD",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09D7M81TD"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B09D7M81TD",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09D7M81TD"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B09D7M81TD",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09D7M81TD"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B09D7M81TD",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09D7M81TD"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B09D7M81TD",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09D7M81TD"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B09D7M81TD",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09D7M81TD"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B09D7M81TD",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09D7M81TD"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B09D7M81TD",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09D7M81TD"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B09D7M81TD",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09D7M81TD"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B09D7M81TD",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09D7M81TD"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B09D7M81TD",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09D7M81TD"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B09D7M81TD",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09D7M81TD"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B09D7M81TD",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09D7M81TD"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "9SIBWH3K9T8312",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "9SIBWH3K9T8312"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIBWH3K9T8312",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16813119497"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "678350583",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "678350583"
       }
     ]
   }

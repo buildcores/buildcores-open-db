@@ -1,5 +1,26 @@
 {
   "opendb_id": "9d7adb28-e123-4257-bfaf-9fc92aa6e3d8",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B850",
@@ -89,10 +110,31 @@
     "1 x Realtek 5Gb Ethernet port",
     "3 x Audio jacks"
   ],
+  "display_outputs": [
+    {
+      "id": "e5716a7f-f454-4d93-a6a9-7feb9fbdac72",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "153366f6-b07b-442f-b839-1c90921c8eb4",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "ASUS EX-B850M-V7-CSM",
     "manufacturer": "ASUS",
-    "part_numbers": ["EX-B850M-V7-CSM"],
     "series": "Expedition",
     "variant": "B850M-V7-CSM",
     "releaseYear": 2025,
@@ -102,7 +144,7 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/csm/ex-b850m-v7-csm/"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

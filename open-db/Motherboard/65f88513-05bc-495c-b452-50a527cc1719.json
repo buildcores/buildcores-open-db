@@ -1,5 +1,40 @@
 {
   "opendb_id": "65f88513-05bc-495c-b452-50a527cc1719",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "ATX",
   "chipset": "Intel Z890",
@@ -102,20 +137,84 @@
     "2 x Wi-Fi antenna connectors",
     "3 x Audio jacks"
   ],
+  "display_outputs": [
+    {
+      "id": "3c3169e2-c386-45dd-a70f-5d1418485360",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "b38ac010-3d07-4ff9-8adc-9d9b29b270fa",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a processor with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "93ff9acf-f22c-4376-b531-fde175d9026c",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "f6a45570-a567-48c4-8f3c-2fcf1abce81a",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a processor with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "c00d029d-2537-45d3-92cf-c4ba0a84c743",
+      "connector": "usb_c",
+      "count": 1,
+      "version_label": "DisplayPort 2.1 (UHBR20)",
+      "video_signal": "displayport",
+      "transport": "thunderbolt",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "174d6dc1-f747-4ef7-b9cb-ec6cedb15851",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a processor with integrated graphics"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI PRO Z890-S WIFI WHITE",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO-Z890-S-WIFI-WHITE", "PRO Z890-S WIFI WHITE"],
     "series": "PRO",
     "variant": "Z890-S WIFI WHITE",
     "releaseYear": 2024,
     "manufacturer_color": "White"
   },
   "general_product_information": {
-    "manufacturer_url": "https://www.msi.com/Motherboard/PRO-Z890-S-WIFI-WHITE/Gallery"
+    "manufacturer_url": "https://www.msi.com/Motherboard/PRO-Z890-S-WIFI-WHITE/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "ean",
@@ -142,184 +241,132 @@
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0DPY5WKGF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPY5WKGF"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0DPY5WKGF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPY5WKGF"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0DPY5WKGF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPY5WKGF"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0DPY5WKGF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPY5WKGF"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0DPY5WKGF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPY5WKGF"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0DPY5WKGF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPY5WKGF"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0DPY5WKGF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPY5WKGF"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0DPY5WKGF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPY5WKGF"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0DPY5WKGF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPY5WKGF"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0DPY5WKGF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPY5WKGF"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0DPY5WKGF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPY5WKGF"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0DPY5WKGF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPY5WKGF"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0DPY5WKGF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPY5WKGF"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0DPY5WKGF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPY5WKGF"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0DPY5WKGF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0DPY5WKGF"
       },
       {
         "source": "bestbuy",
         "channel": "us",
-        "source_product_id": "11233359",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "11233359"
       },
       {
         "source": "bhphoto",
         "channel": "us",
-        "source_product_id": "MSZ890SWHTWF",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MSZ890SWHTWF"
       },
       {
         "source": "cenowarka",
         "channel": "pl",
-        "source_product_id": "3386856",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3386856"
       },
       {
         "source": "geizhals",
         "channel": "de",
-        "source_product_id": "3386856",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3386856"
       },
       {
         "source": "msi",
         "channel": "de",
-        "source_product_id": "2536",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "2536"
       },
       {
         "source": "msi",
         "channel": "us",
-        "source_product_id": "2536",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "2536"
       },
       {
         "source": "mwave",
         "channel": "au",
-        "source_product_id": "AC87514",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "AC87514"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "9SIA6ZPKD92521",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIA6ZPKD92521"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIA6ZPKD92521",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIA6ZPKD92521"
       },
       {
         "source": "skinflint",
         "channel": "uk",
-        "source_product_id": "3386856",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "3386856"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "15023224313",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "15023224313"
       }
     ]
   }

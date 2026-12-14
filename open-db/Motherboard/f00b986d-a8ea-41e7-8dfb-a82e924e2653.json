@@ -1,5 +1,40 @@
 {
   "opendb_id": "f00b986d-a8ea-41e7-8dfb-a82e924e2653",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD B550",
@@ -9,7 +44,7 @@
     "slots": 4
   },
   "color": ["BLACK"],
-  "lighting": ["ARGB"],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "4.0",
@@ -103,16 +138,72 @@
     "2x Wi-Fi Antenna connectors",
     "3x Audio jack"
   ],
+  "display_outputs": [
+    {
+      "id": "f30df9ed-7ec5-4240-806d-6c85f7f8a313",
+      "connector": "vga",
+      "count": 1,
+      "video_signal": "vga",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "7b48de2a-cdb1-453d-821c-4e73621d275b",
+          "resolution": {
+            "horizontalRes": 2048,
+            "verticalRes": 1536
+          },
+          "refresh_rate": 50,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a processor with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "e477e3d1-e39d-4096-b5b1-6806e1c79150",
+      "connector": "displayport",
+      "count": 1,
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "69e732fe-7dee-4f64-95a1-e41e4f39b29d",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a processor with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "768609b7-f052-4690-a26c-fe93ed23ec2b",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "84752cfd-b021-499a-92bc-ff3b04243894",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires a processor with integrated graphics; specifications may vary by CPU"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI PRO B550M-VC WIFI",
     "manufacturer": "MSI",
-    "part_numbers": [
-      "PRO B550M-VC WIFI",
-      "B550M-VC WIFI",
-      "B550MPROVCWIFI",
-      "9B13-144-548",
-      "PRO B550M-VC WiFi"
-    ],
     "series": "PRO",
     "variant": "B550M-VC WIFI",
     "releaseYear": 2022,
@@ -123,7 +214,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/PRO-B550M-VC-WIFI/Specification"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-11-23T08:33:02.020Z",
     "identifiers": [
       {
         "type": "ean",
@@ -165,156 +256,112 @@
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0BDCZRBD6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BDCZRBD6"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0BDCZRBD6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BDCZRBD6"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0BDCZRBD6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BDCZRBD6"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0BDCZRBD6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BDCZRBD6"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0BDCZRBD6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BDCZRBD6"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0BDCZRBD6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BDCZRBD6"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0BDCZRBD6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BDCZRBD6"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0BDCZRBD6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BDCZRBD6"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0BDCZRBD6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BDCZRBD6"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0BDCZRBD6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BDCZRBD6"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0BDCZRBD6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BDCZRBD6"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0BDCZRBD6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BDCZRBD6"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0BDCZRBD6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BDCZRBD6"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0BDCZRBD6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BDCZRBD6"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0BDCZRBD6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BDCZRBD6"
       },
       {
         "source": "bestbuy",
         "channel": "us",
-        "source_product_id": "6629572",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "6629572"
       },
       {
         "source": "bhphoto",
         "channel": "us",
-        "source_product_id": "MSPRB550MVCW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "MSPRB550MVCW"
       },
       {
         "source": "msi",
         "channel": "de",
-        "source_product_id": "1727",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "1727"
       },
       {
         "source": "msi",
         "channel": "us",
-        "source_product_id": "1727",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "1727"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "N82E16813144548",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "N82E16813144548"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813144548",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "N82E16813144548"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "1442417939",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "1442417939"
       }
     ]
   }
