@@ -39,24 +39,34 @@
   "form_factor": "Micro ATX",
   "chipset": "Intel Z890",
   "memory": {
-    "max": 192,
+    "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
   "color": ["BLACK", "GREY"],
-  "lighting": [],
+  "lighting": ["None"],
   "pcie_slots": [
     {
-      "gen": "4.0",
-      "quantity": 4,
+      "gen": "5.0",
+      "quantity": 1,
       "lanes": 16
+    },
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 4
+    },
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 2
     }
   ],
   "m2_slots": [
     {
       "size": "2280",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 5.0 x4"
     },
     {
       "size": "2280",
@@ -70,7 +80,7 @@
     }
   ],
   "storage_devices": {
-    "sata_6_gb_s": 0,
+    "sata_6_gb_s": 6,
     "sata_3_gb_s": 0,
     "u2": 0
   },
@@ -80,28 +90,80 @@
       "controller": "Realtek"
     }
   ],
+  "wireless_networking": "Wi-Fi 7 Bluetooth 5.4",
   "usb_headers": {
     "usb_2_0": 2,
-    "usb_3_2_gen_1": 1,
-    "usb_3_2_gen_2": 1,
+    "usb_3_2_gen_1": 2,
+    "usb_3_2_gen_2": 0,
     "usb_3_2_gen_2x2": 0,
-    "usb_4": 0
+    "usb_4": 1
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 4,
+    "pump": 1,
+    "cpu_opt": 1
+  },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 1
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "thunderbolt": 1,
+    "com_port": 1
   },
   "power_connectors": {
-    "cpu_power": []
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "4-pin"]
   },
   "ecc_support": false,
   "raid_support": true,
   "back_connect_connectors": false,
   "bios_features": {
-    "flashback": false,
-    "clear_cmos": false
+    "flashback": true,
+    "clear_cmos": true
   },
   "audio": {
     "chipset": "Realtek",
     "channels": "7.1"
   },
-  "back_panel_ports": ["1 x 2.5 Gb/s Ports (Realtek)"],
+  "back_panel_ports": [
+    "1 x USB Type-C with DP Alt mode",
+    "1 x USB 10Gbps (1 x Type-A)",
+    "4 x USB 5Gbps (4 x Type-A",
+    "2 x USB 2.0 (2 x Type-A)",
+    "1 x DisplayPort 1.4",
+    "1 x HDMI 2.1",
+    "1 x Wi-Fi module",
+    "1 x Realtek 2.5Gb Ethernet",
+    "3 x Audio jacks",
+    "1 x BIOS FlashBack button"
+  ],
+  "display_outputs": [
+    {
+      "id": "7d5576ea-27da-43e1-a348-3dc0384e4efc",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated"
+    },
+    {
+      "id": "eae0a5b9-d3b6-4a15-ba80-01a9707359e5",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native"
+    }
+  ],
   "metadata": {
     "name": "Asus Z890 PRIME Z890M-PLUS WIFI DDR5 Micro ATX",
     "manufacturer": "ASUS",
@@ -109,10 +171,17 @@
     "variant": "Z890-M PLUS WIFI",
     "manufacturer_color": "Black/Silver"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.asus.com/in/motherboards-components/motherboards/prime/prime-z890m-plus-wifi/techspec/"
+  },
   "identifiers": {
-    "revision": "2026-08-18T00:00:00.000Z",
+    "revision": "2026-12-13T04:00:34.543Z",
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "0197105755413",
+        "region": "us"
+      },
       {
         "type": "ean",
         "value": "4711387755419",
@@ -129,9 +198,19 @@
         "region": "all"
       },
       {
+        "type": "mpn",
+        "value": "PRIME Z890M-PLUS WIFI",
+        "region": "us"
+      },
+      {
         "type": "upc",
         "value": "197105755413",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "197105755413",
+        "region": "us"
       }
     ],
     "retailer_listings": [
@@ -228,7 +307,7 @@
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0DJDFDYSN"
+        "source_product_id": "B0CRDMX2SV"
       },
       {
         "source": "back-to-the-office",

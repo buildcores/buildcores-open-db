@@ -1,20 +1,23 @@
 {
   "opendb_id": "355fee30-0bd5-4ae5-8a47-8adda2b1ba64",
+  "weight": 919,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 4060 Ti 16 GB",
   "core_count": 4352,
   "core_base_clock": 2310,
-  "core_boost_clock": 2550,
+  "core_boost_clock": 2535,
   "memory": 16,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
+  "effective_memory_clock": 2250,
+  "memory_bus": 128,
   "tdp": 165,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x8",
+  "frame_sync": "G-Sync",
   "color": ["BLACK"],
-  "lighting": [],
+  "lighting": ["ARGB"],
   "length": 307,
-  "total_slot_width": 3,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.3,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
@@ -23,7 +26,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -31,15 +34,51 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "feed4bf7-e94c-489a-ba3d-b83950e3f985",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "5c0b94dd-d380-47ae-b87e-2c0f0e7f9fd1",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1a",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "77a3eb8a-dad9-42d7-a268-d1674842ed61",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "8K at 60Hz HDR; 4K at 120Hz HDR; Variable Refresh Rate supported"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI GAMING SLIM GeForce RTX 4060 Ti 16GB GDDR6 Black",
     "manufacturer": "MSI",
     "series": "GAMING SLIM",
-    "manufacturer_color": "BLACK"
+    "releaseYear": 2023,
+    "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4060-Ti-GAMING-SLIM-16G/Specification"
+  },
   "identifiers": {
-    "revision": "2026-08-18T00:00:00.000Z",
+    "revision": "2026-12-09T12:25:45.576Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -52,6 +91,12 @@
         "region": "all"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "5091642995"
+      }
+    ]
   }
 }

@@ -7,46 +7,93 @@
   "core_boost_clock": 2250,
   "memory": 16,
   "memory_type": "GDDR6",
-  "effective_memory_clock": 16000,
-  "memory_bus": 0,
+  "effective_memory_clock": 2000,
+  "memory_bus": 256,
   "tdp": 300,
-  "interface": "PCIe x16",
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "FreeSync",
   "color": ["BLACK", "GREY"],
-  "lighting": [],
+  "lighting": ["RGB"],
   "length": 267,
-  "total_slot_width": 3,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.5,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
-    "pcie_8_pin": 0,
+    "pcie_8_pin": 2,
     "pcie_12VHPWR": 0,
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 0,
-    "hdmi_2_0": 1,
+    "hdmi_2_1": 1,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
     "displayport_1_4a": 2,
+    "usb_c": 1,
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "b28d201c-8d1f-4acf-85f2-c89dd1eee2cb",
+      "connector": "displayport",
+      "count": 2,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "46828d97-0f4a-4824-bf51-bbd7e9cf5f45",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete"
+    }
+  ],
   "metadata": {
-    "name": "Gigabyte Radeon RX 6900 XT Black / Silver 16GB GDDR6",
+    "name": "Gigabyte Radeon RX 6900 XT 16GB GDDR6",
     "manufacturer": "Gigabyte",
     "series": "Radeon RX 6900 XT",
-    "variant": "Gigabyte"
+    "variant": "Gigabyte",
+    "releaseYear": 2020,
+    "manufacturer_color": "Black / Silver"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.gigabyte.com/us/Graphics-Card/GV-R69XT-16GC-B"
+  },
   "identifiers": {
-    "revision": "2026-08-18T00:00:00.000Z",
+    "revision": "2026-12-16T06:03:08.798Z",
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "0889523026021",
+        "region": "us"
+      },
       {
         "type": "mpn",
         "value": "GV-R69XT-16GC-B",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "889523026021",
+        "region": "us"
       }
     ],
-    "retailer_listings": []
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B08Q3292PD"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814932384"
+      }
+    ]
   }
 }

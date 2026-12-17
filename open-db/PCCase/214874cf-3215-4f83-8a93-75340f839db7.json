@@ -1,6 +1,6 @@
 {
   "opendb_id": "214874cf-3215-4f83-8a93-75340f839db7",
-  "form_factor": "ATX Mid Tower",
+  "form_factor": "EATX Mid Tower",
   "supported_motherboard_form_factors": [
     "ATX",
     "Micro ATX",
@@ -9,11 +9,11 @@
     "Mini DTX",
     "SSI CEB"
   ],
-  "color": ["BLACK"],
+  "color": ["BLACK", "GREY"],
   "lighting": ["None"],
   "power_supply": "None",
   "power_supply_included": false,
-  "supported_power_supply_form_factors": ["ATX"],
+  "supported_power_supply_form_factors": ["ATX", "Mini-ITX"],
   "side_panel": "Tempered Glass",
   "has_transparent_side_panel": true,
   "front_usb_ports": ["2 x USB 3.2 Gen 1 Type A", "1 x USB 3.2 Gen 2x2 Type C"],
@@ -35,6 +35,8 @@
   "metadata": {
     "name": "Cooler Master MasterFrame 500 Mesh Black Non-ARGB",
     "manufacturer": "Cooler Master",
+    "series": "MasterFrame 500",
+    "variant": "Mesh",
     "releaseYear": 2025,
     "manufacturer_color": "Black"
   },
@@ -42,8 +44,24 @@
     "manufacturer_url": "https://www.coolermaster.com/en-global/products/masterframe-500-mesh.html"
   },
   "identifiers": {
-    "revision": "2026-12-03T22:44:56.012Z",
-    "identifiers": [],
+    "revision": "2026-12-15T10:26:23.581Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0884102132599",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "MF500M-KHNN-S00",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "884102132599",
+        "region": "us"
+      }
+    ],
     "retailer_listings": [
       {
         "source": "amazon",
@@ -51,9 +69,19 @@
         "source_product_id": "B0FLN3BYB7"
       },
       {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "11081509"
+      },
+      {
         "source": "newegg",
         "channel": "us",
         "source_product_id": "N82E16811119468"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "18236317120"
       }
     ]
   }
