@@ -9,6 +9,174 @@
       "type": ["string", "null"],
       "description": "Unique identifier for the document (UUID v4)"
     },
+    "physicalCaseLayouts": {
+      "description": "Sourced case configurations",
+      "type": ["object", "null"],
+      "properties": {
+        "complete": {
+          "type": ["boolean", "null"]
+        },
+        "items": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": ["string", "null"],
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "when": {
+                "type": ["object", "null"],
+                "properties": {
+                  "hddCageInstalled": {
+                    "type": ["boolean", "null"]
+                  },
+                  "side120RadiatorInstalled": {
+                    "type": ["boolean", "null"]
+                  },
+                  "spinePosition": {
+                    "type": ["integer", "null"],
+                    "minimum": 1,
+                    "maximum": 9007199254740991
+                  }
+                }
+              },
+              "clearancesComplete": {
+                "type": ["boolean", "null"]
+              },
+              "clearancesCompleteFor": {
+                "type": ["array", "null"],
+                "items": {
+                  "type": "string",
+                  "enum": ["gpuLengthMm", "psuLengthMm", "airCoolerHeightMm"]
+                }
+              },
+              "clearances": {
+                "type": ["object", "null"],
+                "properties": {
+                  "gpuLengthMm": {
+                    "type": ["number", "null"],
+                    "minimum": 0
+                  },
+                  "psuLengthMm": {
+                    "type": ["number", "null"],
+                    "minimum": 0
+                  },
+                  "airCoolerHeightMm": {
+                    "type": ["number", "null"],
+                    "minimum": 0
+                  }
+                }
+              },
+              "mounts": {
+                "type": ["object", "null"],
+                "properties": {
+                  "complete": {
+                    "type": ["boolean", "null"]
+                  },
+                  "items": {
+                    "type": ["array", "null"],
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": ["string", "null"],
+                          "minLength": 1,
+                          "maxLength": 200
+                        },
+                        "location": {
+                          "type": ["string", "null"],
+                          "minLength": 1
+                        },
+                        "resources": {
+                          "minItems": 1,
+                          "type": ["array", "null"],
+                          "items": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          }
+                        },
+                        "fanSizesMm": {
+                          "type": ["array", "null"],
+                          "items": {
+                            "type": "number",
+                            "exclusiveMinimum": 0
+                          }
+                        },
+                        "maxFanThicknessMm": {
+                          "type": ["number", "null"],
+                          "minimum": 0
+                        },
+                        "radiators": {
+                          "type": ["array", "null"],
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "sizeMm": {
+                                "type": ["number", "null"],
+                                "exclusiveMinimum": 0
+                              },
+                              "maxDepthMm": {
+                                "type": ["number", "null"],
+                                "minimum": 0
+                              },
+                              "maxWidthMm": {
+                                "type": ["number", "null"],
+                                "minimum": 0
+                              },
+                              "unverifiedConditions": {
+                                "type": ["array", "null"],
+                                "items": {
+                                  "type": "string",
+                                  "minLength": 1
+                                }
+                              }
+                            },
+                            "required": ["sizeMm"]
+                          }
+                        },
+                        "alternative": {
+                          "type": ["object", "null"],
+                          "properties": {
+                            "group": {
+                              "type": ["string", "null"],
+                              "minLength": 1,
+                              "maxLength": 200
+                            },
+                            "option": {
+                              "type": ["string", "null"],
+                              "minLength": 1,
+                              "maxLength": 200
+                            }
+                          },
+                          "required": ["group", "option"]
+                        },
+                        "unverifiedConditions": {
+                          "type": ["array", "null"],
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "source": {
+                          "type": ["string", "null"]
+                        }
+                      },
+                      "required": ["id", "location", "source"]
+                    }
+                  }
+                },
+                "required": ["complete", "items"]
+              }
+            },
+            "required": ["id"]
+          }
+        }
+      },
+      "required": ["complete", "items"]
+    },
     "form_factor": {
       "description": "The form factor of the case (e.g., ATX Mid Tower, Full Tower, Mini-ITX)",
       "type": ["string", "null"],

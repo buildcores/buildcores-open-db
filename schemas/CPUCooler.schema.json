@@ -9,6 +9,21 @@
       "type": ["string", "null"],
       "description": "Unique identifier for the document (UUID v4)"
     },
+    "radiator_thickness": {
+      "description": "Radiator body thickness without fans, in millimeters.",
+      "type": ["number", "null"],
+      "minimum": 0
+    },
+    "radiator_width": {
+      "description": "Radiator body width in millimeters.",
+      "type": ["number", "null"],
+      "minimum": 0
+    },
+    "fan_thickness": {
+      "description": "Stock radiator fan frame thickness in millimeters.",
+      "type": ["number", "null"],
+      "minimum": 0
+    },
     "weight": {
       "description": "Product weight in grams for one complete, usable unit of this exact variant. Exclude retail packaging, shipping materials, multipack totals, and load capacity. Leave unset when the product is digital, the weight is unknown, or the source does not clearly identify product weight.",
       "type": ["number", "null"],

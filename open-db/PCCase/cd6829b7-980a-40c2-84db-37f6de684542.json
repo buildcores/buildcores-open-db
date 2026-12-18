@@ -1,5 +1,57 @@
 {
   "opendb_id": "cd6829b7-980a-40c2-84db-37f6de684542",
+  "physicalCaseLayouts": {
+    "complete": true,
+    "items": [
+      {
+        "id": "stock",
+        "mounts": {
+          "complete": true,
+          "items": [
+            {
+              "id": "top",
+              "location": "top",
+              "fanSizesMm": [120],
+              "radiators": [{ "sizeMm": 120 }, { "sizeMm": 240 }, { "sizeMm": 360 }],
+              "unverifiedConditions": [
+                "The top radiator body must be 30 mm thick or less, excluding fans."
+              ],
+              "source": "https://hyte.com/store/y60/cs-hyte-y60-bw"
+            },
+            {
+              "id": "side",
+              "location": "side",
+              "fanSizesMm": [120, 140],
+              "radiators": [
+                { "sizeMm": 120 },
+                { "sizeMm": 140 },
+                { "sizeMm": 240 },
+                { "sizeMm": 280 }
+              ],
+              "unverifiedConditions": [
+                "HYTE specifies up to 150 mm of side radiator thickness with a standard ATX motherboard. Check clearance with other motherboard sizes."
+              ],
+              "source": "https://hyte.com/store/y60/cs-hyte-y60-bw"
+            },
+            {
+              "id": "rear",
+              "location": "rear",
+              "fanSizesMm": [120],
+              "radiators": [{ "sizeMm": 120 }],
+              "source": "https://hyte.com/store/y60/cs-hyte-y60-bw"
+            },
+            {
+              "id": "bottom",
+              "location": "bottom",
+              "fanSizesMm": [120, 140],
+              "radiators": [],
+              "source": "https://hyte.com/store/y60/cs-hyte-y60-bw"
+            }
+          ]
+        }
+      }
+    ]
+  },
   "form_factor": "ATX Mid Tower",
   "supported_motherboard_form_factors": ["ATX", "Micro ATX", "Mini-ITX", "EATX"],
   "color": ["WHITE", "BLACK"],
