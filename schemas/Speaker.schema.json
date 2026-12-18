@@ -145,6 +145,12 @@
         "required": ["role", "quantity"]
       }
     },
+    "included_audio_unit_count": {
+      "description": "System-computed count of included physical speaker, satellite, subwoofer, and soundbar enclosures. Derived from Included Components; do not enter or infer from channels or drivers.",
+      "type": ["integer", "null"],
+      "exclusiveMinimum": 0,
+      "maximum": 9007199254740991
+    },
     "channel_configuration_claims": {
       "description": "Exact channel labels for the sold system, with discrete versus virtualized basis. Do not infer the count or placement of physical enclosures.",
       "minItems": 1,
