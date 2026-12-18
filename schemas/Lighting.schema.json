@@ -14,6 +14,12 @@
       "type": ["number", "null"],
       "exclusiveMinimum": 0
     },
+    "quantity": {
+      "description": "Number of separately placeable light fixtures or panels included in one purchased package. Use 1 for a single complete fixture. Exclude internal LEDs, built-in light segments, controllers, power adapters, and mounting hardware. Leave unknown quantities empty.",
+      "type": ["integer", "null"],
+      "exclusiveMinimum": 0,
+      "maximum": 9007199254740991
+    },
     "fixture_kind": {
       "description": "Primary marketed kind of the exact sold fixture. A light panel mounted on a desk is still a Light Panel. Use Other only for a known kind outside the list, with fixture_kind_other.",
       "type": ["string", "null"],
