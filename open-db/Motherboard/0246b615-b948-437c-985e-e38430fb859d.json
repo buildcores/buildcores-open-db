@@ -1,5 +1,26 @@
 {
   "opendb_id": "0246b615-b948-437c-985e-e38430fb859d",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD A520",
@@ -143,7 +164,6 @@
   "metadata": {
     "name": "GIGABYTE Ultra Durable A520M H AM4 DDR4 Micro-ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["A520M H", "GA-A520M-H"],
     "series": "Ultra Durable",
     "variant": "A520M H",
     "releaseYear": 2020,
@@ -153,7 +173,7 @@
     "manufacturer_url": "https://www.gigabyte.com/ph/Motherboard/A520M-H-rev-1x/sp"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-09-07T16:58:22.853Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -170,9 +190,7 @@
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIC02WM3E0060",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "9SIC02WM3E0060"
       }
     ]
   }

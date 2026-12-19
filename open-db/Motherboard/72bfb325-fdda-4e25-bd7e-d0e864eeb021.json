@@ -1,5 +1,40 @@
 {
   "opendb_id": "72bfb325-fdda-4e25-bd7e-d0e864eeb021",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "ATX",
   "chipset": "Intel B760",
@@ -155,7 +190,6 @@
   "metadata": {
     "name": "ASUS PRIME B760-PLUS-CSM",
     "manufacturer": "ASUS",
-    "part_numbers": ["prime-b760-plus-csm"],
     "series": "PRIME",
     "variant": "B760-PLUS-CSM",
     "releaseYear": 2023,
@@ -165,7 +199,7 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b760-plus-csm/techspec/"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-11-25T13:53:01.874Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -177,9 +211,7 @@
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SICANDMAY9429",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SICANDMAY9429"
       }
     ]
   }

@@ -1,5 +1,26 @@
 {
   "opendb_id": "555ce190-3754-4d2b-8bce-403b72b65b99",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z370",
@@ -65,13 +86,12 @@
   "metadata": {
     "name": "MSI Z370I GAMING PRO CARBON AC DDR4 Mini ITX",
     "manufacturer": "MSI",
-    "part_numbers": ["Z370I GAMING PRO CARBON AC"],
     "series": "Z370I",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

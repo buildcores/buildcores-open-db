@@ -1,5 +1,40 @@
 {
   "opendb_id": "19d3d97d-02b8-4bdd-a9e3-20eb961cd4b0",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "ATX",
   "chipset": "Intel Z790",
@@ -105,13 +140,12 @@
   "metadata": {
     "name": "ASRock Z790 PG Lightning/D4 LGA1700 DDR4 ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["Z790 PG Lightning", "D4", "90-MXBJM0-A0UAYZ"],
     "series": "Z790",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -133,9 +167,7 @@
       {
         "source": "gigantec",
         "channel": "es",
-        "source_product_id": "26320",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "26320"
       }
     ]
   }

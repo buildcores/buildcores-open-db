@@ -1,5 +1,26 @@
 {
   "opendb_id": "64cd3ebb-fd41-4dc6-a0eb-095104b5fa1a",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel H310",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "Asus H310 PRIME H310M-E DDR4 Micro ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME H310M-E"],
     "series": "H310",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

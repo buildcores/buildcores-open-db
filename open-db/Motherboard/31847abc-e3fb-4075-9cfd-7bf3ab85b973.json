@@ -1,5 +1,26 @@
 {
   "opendb_id": "31847abc-e3fb-4075-9cfd-7bf3ab85b973",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z690",
@@ -136,7 +157,6 @@
   "metadata": {
     "name": "Gigabyte Z690I AORUS ULTRA PLUS (rev. 1.0) LGA1700 DDR5 Mini ITX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["Z690I AORUS ULTRA PLUS (rev. 1.0)", "Z690I AORUS ULTRA PLUS"],
     "series": "AORUS",
     "variant": "Z690I ULTRA PLUS",
     "releaseYear": 2022,
@@ -146,7 +166,7 @@
     "manufacturer_url": "https://www.gigabyte.com/ph/Motherboard/Z690I-AORUS-ULTRA-PLUS-rev-10/sp"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-11-29T02:52:41.196Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -163,9 +183,7 @@
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813145395",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "N82E16813145395"
       }
     ]
   }

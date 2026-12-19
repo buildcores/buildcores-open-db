@@ -1,5 +1,26 @@
 {
   "opendb_id": "fe895a34-8e85-437d-a2af-bde84495003e",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "Micro ATX",
   "chipset": "Intel H810",
@@ -75,13 +96,12 @@
   "metadata": {
     "name": "Asus H810 PRIME H810M-E DDR5 Micro ATX LGA1851",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME H810M-E"],
     "series": "H810",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

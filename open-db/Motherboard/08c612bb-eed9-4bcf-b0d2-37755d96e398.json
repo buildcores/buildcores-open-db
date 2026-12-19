@@ -1,5 +1,26 @@
 {
   "opendb_id": "08c612bb-eed9-4bcf-b0d2-37755d96e398",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel H610",
@@ -80,13 +101,12 @@
   "metadata": {
     "name": "Asus H610 PRIME H610M-E LGA1700 DDR5 Micro ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME H610M-E"],
     "series": "H610",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

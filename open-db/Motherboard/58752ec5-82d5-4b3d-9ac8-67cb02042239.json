@@ -1,5 +1,40 @@
 {
   "opendb_id": "58752ec5-82d5-4b3d-9ac8-67cb02042239",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "ATX",
   "chipset": "Intel Z790",
@@ -80,13 +115,12 @@
   "metadata": {
     "name": "Gigabyte Z790 D AX DDR5 ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["Z790 D AX"],
     "series": "Z790",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-11-29T03:05:00.176Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -98,23 +132,22 @@
       {
         "source": "ccl",
         "channel": "uk",
-        "source_product_id": "MBD3670",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MBD3670"
       },
       {
         "source": "computer-orbit",
         "channel": "uk",
-        "source_product_id": "Z790 D AX",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "Z790 D AX"
+      },
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "20498711"
       },
       {
         "source": "mwave",
         "channel": "au",
-        "source_product_id": "AC86475",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "AC86475"
       }
     ]
   }

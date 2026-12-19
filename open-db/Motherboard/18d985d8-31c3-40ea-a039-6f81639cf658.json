@@ -1,5 +1,26 @@
 {
   "opendb_id": "18d985d8-31c3-40ea-a039-6f81639cf658",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Mini-ITX",
   "chipset": "Intel B460",
@@ -65,13 +86,12 @@
   "metadata": {
     "name": "Colorful B460I CVN GAMING FROZEN V20 DDR4 Mini ITX",
     "manufacturer": "Colorful",
-    "part_numbers": ["CVN B460I GAMING FROZEN V20"],
     "series": "B460I",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

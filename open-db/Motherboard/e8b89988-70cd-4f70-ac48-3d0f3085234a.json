@@ -1,5 +1,26 @@
 {
   "opendb_id": "e8b89988-70cd-4f70-ac48-3d0f3085234a",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z170",
@@ -60,13 +81,12 @@
   "metadata": {
     "name": "EVGA Z170 Stinger LGA1151 DDR4 Mini ITX",
     "manufacturer": "EVGA",
-    "part_numbers": ["111-SS-E172-KR"],
     "series": "Z170",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

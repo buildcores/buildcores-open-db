@@ -1,5 +1,26 @@
 {
   "opendb_id": "fc1b74b6-f6b7-4605-9bb1-d0826f1752d3",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z270",
@@ -65,13 +86,12 @@
   "metadata": {
     "name": "Gigabyte Z270 GA-Z270N-Gaming 5 LGA1151 DDR4 Mini ITX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["GA-Z270N-Gaming 5"],
     "series": "Z270",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

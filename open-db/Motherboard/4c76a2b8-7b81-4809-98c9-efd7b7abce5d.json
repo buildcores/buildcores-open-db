@@ -1,5 +1,26 @@
 {
   "opendb_id": "4c76a2b8-7b81-4809-98c9-efd7b7abce5d",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
@@ -70,14 +91,13 @@
   "metadata": {
     "name": "Gigabyte B760M D2H DDR4 Micro ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["B760M D2H DDR4"],
     "series": "UD",
     "variant": "B760M D2H",
     "manufacturer_color": "Black"
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -89,9 +109,7 @@
       {
         "source": "gigantec",
         "channel": "es",
-        "source_product_id": "28308",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "28308"
       }
     ]
   }

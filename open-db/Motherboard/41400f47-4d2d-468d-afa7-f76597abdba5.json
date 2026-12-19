@@ -1,5 +1,26 @@
 {
   "opendb_id": "41400f47-4d2d-468d-afa7-f76597abdba5",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Mini-ITX",
   "chipset": "AMD B450",
@@ -70,14 +91,13 @@
   "metadata": {
     "name": "Gigabyte B450 I AORUS PRO WIFI DDR4 Mini ITX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["B450 I AORUS PRO WIFI", "GA-B450I-AORUS-PRO-WIFI"],
     "series": "AORUS",
     "variant": "B450 I PRO WIFI",
     "manufacturer_color": "Black / Silver"
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

@@ -1,5 +1,40 @@
 {
   "opendb_id": "38364410-ea73-4af6-897d-d211c3ac2740",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD B850",
@@ -148,7 +183,6 @@
   "metadata": {
     "name": "ASUS PRIME B850-PLUS-CSM",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME B850-PLUS-CSM"],
     "series": "PRIME",
     "variant": "B850-PLUS-CSM",
     "releaseYear": 2025,
@@ -158,21 +192,11 @@
     "manufacturer_url": "https://www.asus.com/in/motherboards-components/motherboards/csm/prime-b850-plus-csm/"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-12-05T20:10:44.309Z",
     "identifiers": [
       {
         "type": "ean",
         "value": "4711387982037",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1LC0-M0EAY0",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1LC0-M0EAYC",
         "region": "us"
       },
       {
@@ -185,9 +209,12 @@
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0F1Z541PW",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0F1Z541PW"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3504258"
       }
     ]
   }

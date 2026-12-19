@@ -1,5 +1,26 @@
 {
   "opendb_id": "bb3c0394-701a-42b9-84d3-726efa175a25",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel H610",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "Gigabyte H610M K LGA1700 DDR4 Micro ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["H610M K DDR4"],
     "series": "H610M",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-11-15T17:06:33.225Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -88,16 +108,17 @@
       {
         "source": "ccl",
         "channel": "uk",
-        "source_product_id": "MBD3582",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MBD3582"
+      },
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "9513134"
       },
       {
         "source": "gigantec",
         "channel": "es",
-        "source_product_id": "27011",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "27011"
       }
     ]
   }

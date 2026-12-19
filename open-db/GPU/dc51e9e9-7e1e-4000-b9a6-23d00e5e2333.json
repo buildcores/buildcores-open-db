@@ -7,12 +7,12 @@
   "core_boost_clock": 1386,
   "memory": 8,
   "memory_type": "GDDR5",
-  "effective_memory_clock": 8100,
+  "effective_memory_clock": 2000,
   "memory_bus": 256,
   "tdp": 185,
   "interface": "PCIe 3.0 x16",
   "frame_sync": "FreeSync",
-  "color": ["BLACK", "RED"],
+  "color": ["BLACK", "RED", "WHITE"],
   "lighting": ["None"],
   "length": 280,
   "case_expansion_slot_width": 2,
@@ -26,11 +26,11 @@
   },
   "video_outputs": {
     "hdmi_2_1": 0,
-    "hdmi_2_0": 1,
+    "hdmi_2_0b": 1,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
     "displayport_1_4a": 3,
-    "dvi_d": 0,
+    "dvi_d": 1,
     "vga": 0
   },
   "display_outputs": [
@@ -38,7 +38,7 @@
       "id": "ef255c88-82e2-4857-ade5-7415321d4cf9",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.0",
+      "version_label": "2.0b",
       "video_signal": "hdmi",
       "transport": "native",
       "graphics_route": "switchable"
@@ -51,22 +51,26 @@
       "video_signal": "displayport",
       "transport": "native",
       "graphics_route": "switchable"
+    },
+    {
+      "id": "84400065-87dd-4d27-bec3-13dc6e0ef862",
+      "connector": "dvi_d",
+      "video_signal": "dvi"
     }
   ],
   "metadata": {
     "name": "XFX GTR XXX Radeon RX 580 8GB GDDR5 Black / White",
     "manufacturer": "XFX",
-    "part_numbers": ["RX-580P8DFWR"],
-    "series": "Radeon RX 580",
-    "variant": "XFX",
+    "series": "GTR",
+    "variant": "XXX Edition",
     "releaseYear": 2017,
-    "manufacturer_color": "Black / Red"
+    "manufacturer_color": "Black / White"
   },
   "general_product_information": {
     "manufacturer_url": "https://www.xfxforce.com/gpus/amd-radeon-tm-rx-580-gtr-xxx-edition-8gb-white"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

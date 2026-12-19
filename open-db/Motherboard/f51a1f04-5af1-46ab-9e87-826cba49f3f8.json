@@ -1,5 +1,26 @@
 {
   "opendb_id": "f51a1f04-5af1-46ab-9e87-826cba49f3f8",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Mini-ITX",
   "chipset": "AMD B350",
@@ -65,13 +86,12 @@
   "metadata": {
     "name": "Biostar B350 GTN AM4 DDR4 Mini ITX",
     "manufacturer": "Biostar",
-    "part_numbers": ["B350GTN"],
     "series": "B350",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

@@ -1,5 +1,26 @@
 {
   "opendb_id": "3d882ee3-b0b5-450e-8095-f556ec49a2ac",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Mini-ITX",
   "chipset": "AMD B550",
@@ -114,7 +135,6 @@
   "metadata": {
     "name": "MSI MPG B550I GAMING EDGE MAX WIFI",
     "manufacturer": "MSI",
-    "part_numbers": ["MPG B550I GAMING EDGE MAX WIFI"],
     "series": "MPG",
     "variant": "B550I GAMING EDGE MAX WIFI",
     "releaseYear": 2021,
@@ -124,21 +144,11 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/MPG-B550I-GAMING-EDGE-MAX-WIFI/Overview"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-12-05T20:12:00.765Z",
     "identifiers": [
       {
         "type": "ean",
         "value": "0656942161981",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "B550IGEDWIFIMAX-cr",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "MPG B550I Gaming Edge MAX WiFi",
         "region": "us"
       },
       {
@@ -156,23 +166,17 @@
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B09818DCC3",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09818DCC3"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813144376",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "N82E16813144376"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "5316882502",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "5316882502"
       }
     ]
   }

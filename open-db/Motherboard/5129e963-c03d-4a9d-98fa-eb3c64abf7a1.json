@@ -1,5 +1,26 @@
 {
   "opendb_id": "5129e963-c03d-4a9d-98fa-eb3c64abf7a1",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
@@ -123,7 +144,6 @@
   "metadata": {
     "name": "ASUS PRIME B760M-F LGA1700 DDR5 Micro-ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME B760M-F"],
     "series": "PRIME",
     "variant": "B760M-F",
     "releaseYear": 2023,
@@ -134,7 +154,7 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b760m-f/techspec/"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-11-25T02:35:31.966Z",
     "identifiers": [
       {
         "type": "ean",
@@ -156,16 +176,12 @@
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "9SIC4RPKRT1946",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIC4RPKRT1946"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIBTK0KR91754",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIBTK0KR91754"
       }
     ]
   }

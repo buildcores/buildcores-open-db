@@ -1,5 +1,26 @@
 {
   "opendb_id": "2d004a60-7a83-43bb-9061-398636af4287",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD X870E",
@@ -170,7 +191,6 @@
   "metadata": {
     "name": "MSI MEG X870E UNIFY-X MAX",
     "manufacturer": "MSI",
-    "part_numbers": [],
     "series": "MEG",
     "variant": "X870E UNIFY-X MAX",
     "releaseYear": 2026,
@@ -180,15 +200,13 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/MEG-X870E-UNIFY-X-MAX/Specification"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-11-27T04:39:47.229Z",
     "identifiers": [],
     "retailer_listings": [
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIC5BHM8R5215",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIC5BHM8R5215"
       }
     ]
   }

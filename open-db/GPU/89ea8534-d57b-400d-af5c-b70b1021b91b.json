@@ -12,18 +12,18 @@
   "tdp": 250,
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
-  "color": ["BLACK"],
-  "lighting": ["RGB"],
+  "color": ["BLACK", "GREY"],
+  "lighting": ["ARGB"],
   "length": 332,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 3,
+  "total_slot_width": 2.5,
   "cooling": "3 Fans",
   "power_connectors": {
-    "pcie_8_pin": 2
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
     "hdmi_2_2": 0,
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -37,7 +37,7 @@
       "id": "e506fa7d-13c3-4e48-8d92-5aacf9081233",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.1",
+      "version_label": "2.1a",
       "video_signal": "hdmi",
       "transport": "native",
       "graphics_route": "switchable"
@@ -55,7 +55,6 @@
   "metadata": {
     "name": "Palit GeForce RTX 5070 GamingPro-S",
     "manufacturer": "Palit",
-    "part_numbers": ["NE75070019K9-GB2050U"],
     "series": "GamingPro",
     "variant": "S",
     "releaseYear": 2025,
@@ -66,8 +65,13 @@
     "manufacturer_url": "https://www.palit.com/palit/vgapro.php?id=5645&lang=en&pn=NE75070019K9-GB2050U&tab=ov"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-12-09T06:57:00.958Z",
     "identifiers": [
+      {
+        "type": "ean",
+        "value": "4710562245523",
+        "region": "us"
+      },
       {
         "type": "ean",
         "value": "4710562245561",
@@ -77,113 +81,88 @@
         "type": "mpn",
         "value": "NE75070019K9-GB2050U",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "NE7507T019T2-GB2031U",
+        "region": "us"
       }
     ],
     "retailer_listings": [
       {
         "source": "amazon",
         "channel": "au",
-        "source_product_id": "B0FF3Z655H",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FF3Z655H"
       },
       {
         "source": "amazon",
         "channel": "be",
-        "source_product_id": "B0FF3Z655H",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FF3Z655H"
       },
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B0FF3Z655H",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FF3Z655H"
       },
       {
         "source": "amazon",
         "channel": "de",
-        "source_product_id": "B0FF3Z655H",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FF3Z655H"
       },
       {
         "source": "amazon",
         "channel": "es",
-        "source_product_id": "B0FF3Z655H",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FF3Z655H"
       },
       {
         "source": "amazon",
         "channel": "fr",
-        "source_product_id": "B0FF3Z655H",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FF3Z655H"
       },
       {
         "source": "amazon",
         "channel": "ie",
-        "source_product_id": "B0FF3Z655H",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FF3Z655H"
       },
       {
         "source": "amazon",
         "channel": "it",
-        "source_product_id": "B0FF3Z655H",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FF3Z655H"
       },
       {
         "source": "amazon",
         "channel": "jp",
-        "source_product_id": "B0FF3Z655H",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FF3Z655H"
       },
       {
         "source": "amazon",
         "channel": "nl",
-        "source_product_id": "B0FF3Z655H",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FF3Z655H"
       },
       {
         "source": "amazon",
         "channel": "pl",
-        "source_product_id": "B0FF3Z655H",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FF3Z655H"
       },
       {
         "source": "amazon",
         "channel": "se",
-        "source_product_id": "B0FF3Z655H",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FF3Z655H"
       },
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0FF3Z655H",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FF3Z655H"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B0FF3Z655H",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FF3Z655H"
       },
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0FF3Z655H",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FCKZJCQK"
       }
     ]
   }

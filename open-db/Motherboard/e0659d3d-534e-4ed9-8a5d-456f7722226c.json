@@ -1,5 +1,40 @@
 {
   "opendb_id": "e0659d3d-534e-4ed9-8a5d-456f7722226c",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B840",
@@ -75,13 +110,12 @@
   "metadata": {
     "name": "Asus B840M-A PRIME WIFI-CSM AM5 DDR5 Micro ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME B840M-A WIFI-CSM", "90MB1J20-MVAAYC"],
     "series": "B840M-A",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -98,9 +132,7 @@
       {
         "source": "mwave",
         "channel": "au",
-        "source_product_id": "AC81514",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "AC81514"
       }
     ]
   }

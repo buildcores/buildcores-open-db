@@ -1,5 +1,26 @@
 {
   "opendb_id": "22746036-375a-4034-b13a-3ae78c4b8915",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel H110",
@@ -59,13 +80,12 @@
   "metadata": {
     "name": "MSI H110 H110M PRO-VD PLUS DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["H110M PRO-VD PLUS"],
     "series": "H110",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

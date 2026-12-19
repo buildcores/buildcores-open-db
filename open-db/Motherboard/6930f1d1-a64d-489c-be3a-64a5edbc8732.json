@@ -1,5 +1,40 @@
 {
   "opendb_id": "6930f1d1-a64d-489c-be3a-64a5edbc8732",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "ATX",
   "chipset": "AMD B550",
@@ -159,7 +194,6 @@
   "metadata": {
     "name": "MSI PRO B550-P GEN3",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO B550-P GEN3", "7B86-051R"],
     "series": "PRO",
     "variant": "B550-P GEN3",
     "releaseYear": 2022,
@@ -169,7 +203,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/PRO-B550-P-GEN3"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-11-23T12:11:11.161Z",
     "identifiers": [
       {
         "type": "ean",
@@ -196,9 +230,7 @@
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B09Z2MW3HF",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09Z2MW3HF"
       }
     ]
   }

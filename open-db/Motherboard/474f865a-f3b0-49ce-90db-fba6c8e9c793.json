@@ -1,5 +1,26 @@
 {
   "opendb_id": "474f865a-f3b0-49ce-90db-fba6c8e9c793",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
@@ -133,7 +154,6 @@
   "metadata": {
     "name": "ASUS PRIME B760M-F WIFI",
     "manufacturer": "ASUS",
-    "part_numbers": ["prime-b760m-f-wifi"],
     "series": "PRIME",
     "variant": "B760M-F WIFI",
     "releaseYear": 2025,
@@ -143,7 +163,7 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b760m-f-wifi/helpdesk_manual?model2Name=PRIME-B760M-F-WIFI"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-12-05T21:11:51.712Z",
     "identifiers": [
       {
         "type": "ean",
@@ -157,18 +177,8 @@
       },
       {
         "type": "mpn",
-        "value": "90MB1N00-M0EAY0",
-        "region": "ca"
-      },
-      {
-        "type": "mpn",
         "value": "prime-b760m-f-wifi",
         "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "ZHANGJIN",
-        "region": "ca"
       },
       {
         "type": "upc",
@@ -180,16 +190,12 @@
       {
         "source": "amazon",
         "channel": "ca",
-        "source_product_id": "B09CMG1NG7",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09CMG1NG7"
       },
       {
         "source": "amazon",
         "channel": "in",
-        "source_product_id": "B09CMFHMCS",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09CMFHMCS"
       }
     ]
   }

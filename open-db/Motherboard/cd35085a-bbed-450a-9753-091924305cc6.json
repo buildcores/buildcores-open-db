@@ -1,5 +1,40 @@
 {
   "opendb_id": "cd35085a-bbed-450a-9753-091924305cc6",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD B550",
@@ -70,14 +105,13 @@
   "metadata": {
     "name": "Gigabyte B550M GAMING X WIFI6 AM4 DDR4 Micro ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["B550M GAMING X WIFI6"],
     "series": "GAMING",
     "variant": "B550M X WIFI6",
     "manufacturer_color": "Black"
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-11-15T17:06:33.225Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -89,9 +123,17 @@
       {
         "source": "computer-orbit",
         "channel": "uk",
-        "source_product_id": "B550M GAMING X WIFI6",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "B550M GAMING X WIFI6"
+      },
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "24135251"
+      },
+      {
+        "source": "fnac",
+        "channel": "fr",
+        "source_product_id": "1-22423362"
       }
     ]
   }

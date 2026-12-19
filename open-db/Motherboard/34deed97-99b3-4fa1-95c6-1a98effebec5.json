@@ -1,5 +1,26 @@
 {
   "opendb_id": "34deed97-99b3-4fa1-95c6-1a98effebec5",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "ATX",
   "chipset": "Intel H310",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "Asus H310 TUF-Plus Gaming DDR4 ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["H310-PLUS GAMING", "TUF H310-PLUS GAMING", "90MB0WY0-M0EAY0"],
     "series": "H310",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

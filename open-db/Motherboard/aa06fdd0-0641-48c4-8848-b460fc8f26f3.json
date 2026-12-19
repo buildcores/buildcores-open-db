@@ -1,5 +1,26 @@
 {
   "opendb_id": "aa06fdd0-0641-48c4-8848-b460fc8f26f3",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD A320",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "ECS A320 A320AM4-M3D AM4 DDR4 Micro ATX",
     "manufacturer": "ECS",
-    "part_numbers": ["A320AM4-M3D"],
     "series": "A320",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

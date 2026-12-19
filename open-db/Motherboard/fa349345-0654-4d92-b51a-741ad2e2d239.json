@@ -1,5 +1,40 @@
 {
   "opendb_id": "fa349345-0654-4d92-b51a-741ad2e2d239",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD X670E",
@@ -107,13 +142,12 @@
   "metadata": {
     "name": "ASRock X670E Steel Legend ATX AM5",
     "manufacturer": "ASRock",
-    "part_numbers": ["X670E Steel Legend", "90-MXBJ4-A0UAYZ", "90-MXBJ40-A0UAYZ"],
     "series": "X670E",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -135,23 +169,17 @@
       {
         "source": "gigantec",
         "channel": "es",
-        "source_product_id": "24580",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "24580"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "N82E16813162070",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16813162070"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813162070",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16813162070"
       }
     ]
   }

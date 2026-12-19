@@ -1,5 +1,26 @@
 {
   "opendb_id": "9a3f3b19-a3a9-453c-aa1c-dfd5f365898f",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD B650",
@@ -90,14 +111,13 @@
   "metadata": {
     "name": "MSI PRO B650-VC WIFI II DDR5 ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO B650-VC WIFI II"],
     "series": "PRO",
     "variant": "B650-VC WIFI II",
     "manufacturer_color": "Black"
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

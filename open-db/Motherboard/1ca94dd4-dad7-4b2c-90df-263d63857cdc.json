@@ -1,5 +1,26 @@
 {
   "opendb_id": "1ca94dd4-dad7-4b2c-90df-263d63857cdc",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "EATX",
   "chipset": "Intel Z690",
@@ -95,13 +116,12 @@
   "metadata": {
     "name": "EVGA Z690 DARK K|NGP|N DDR5 EATX",
     "manufacturer": "EVGA",
-    "part_numbers": ["121-AL-E699-KR"],
     "series": "Z690",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

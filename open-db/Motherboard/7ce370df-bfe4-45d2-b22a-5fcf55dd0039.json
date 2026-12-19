@@ -1,5 +1,40 @@
 {
   "opendb_id": "7ce370df-bfe4-45d2-b22a-5fcf55dd0039",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD B650",
@@ -70,14 +105,13 @@
   "metadata": {
     "name": "Gigabyte B650 EAGLE AM5 DDR5 ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["B650 EAGLE"],
     "series": "EAGLE",
     "variant": "B650",
     "manufacturer_color": "Black"
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-10-27T23:18:01.476Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -89,9 +123,12 @@
       {
         "source": "computer-orbit",
         "channel": "uk",
-        "source_product_id": "B650 EAGLE",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "B650 EAGLE"
+      },
+      {
+        "source": "fnac",
+        "channel": "fr",
+        "source_product_id": "1-21848623"
       }
     ]
   }

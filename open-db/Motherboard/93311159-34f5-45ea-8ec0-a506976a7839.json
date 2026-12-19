@@ -1,5 +1,26 @@
 {
   "opendb_id": "93311159-34f5-45ea-8ec0-a506976a7839",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD A620",
@@ -80,13 +101,12 @@
   "metadata": {
     "name": "MSI A620 PRO A620M-C EX AM5 DDR5 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO A620M-C EX"],
     "series": "A620",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

@@ -1,5 +1,26 @@
 {
   "opendb_id": "9045299b-7e0d-4d49-8bda-285dfd999984",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B840",
@@ -65,13 +86,12 @@
   "metadata": {
     "name": "Gigabyte B840M EAGLE WIFI6 AM5 DDR5 Micro ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["B840M EAGLE WIFI6"],
     "series": "B840M",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -83,9 +103,7 @@
       {
         "source": "mwave",
         "channel": "au",
-        "source_product_id": "AC93237",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "AC93237"
       }
     ]
   }

@@ -1,5 +1,40 @@
 {
   "opendb_id": "1c369c6f-37e2-406b-8b97-a72cd6f831b8",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel Z690",
@@ -93,7 +128,6 @@
   "metadata": {
     "name": "Gigabyte Z690M DS3H DDR4 (rev. 1.0)",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["Z690M-DS3H-DDR4-rev-10"],
     "series": "Ultra Durable",
     "variant": "Z690M DS3H",
     "releaseYear": 2021,
@@ -103,16 +137,11 @@
     "manufacturer_url": "https://www.gigabyte.com/Motherboard/Z690M-DS3H-DDR4-rev-10"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-12-05T21:04:56.548Z",
     "identifiers": [
       {
         "type": "ean",
         "value": "4719331830625",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "Z690M DS3H DDR4",
         "region": "us"
       },
       {
@@ -125,9 +154,7 @@
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B09QFS18B9",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B09QFS18B9"
       }
     ]
   }

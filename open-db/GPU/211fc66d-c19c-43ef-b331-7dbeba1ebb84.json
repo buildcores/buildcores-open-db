@@ -13,7 +13,7 @@
   "tdp": 250,
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
-  "color": ["WHITE"],
+  "color": ["WHITE", "ORANGE"],
   "lighting": ["ARGB"],
   "length": 304.4,
   "case_expansion_slot_width": 2,
@@ -34,7 +34,20 @@
       "version_label": "2.1b",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "graphics_route": "switchable",
+      "mode_claims": [
+        {
+          "id": "f47e6dfa-7424-480d-8ec3-4393bbb80fb2",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 480,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "hdr": "supported"
+        }
+      ]
     },
     {
       "id": "f12ba062-4061-4fa3-bce9-90d7b0db2ae1",
@@ -43,7 +56,19 @@
       "version_label": "2.1b",
       "video_signal": "displayport",
       "transport": "native",
-      "graphics_route": "switchable"
+      "mode_claims": [
+        {
+          "id": "1a55ce92-6319-4467-a862-9c8f83868528",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 480,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "hdr": "supported"
+        }
+      ]
     }
   ],
   "metadata": {
@@ -57,7 +82,7 @@
     "manufacturer_url": "https://www.zotac.com/us/product/graphics_card/zotac-gaming-geforce-rtx-5070-amp-white-edition"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-12-09T14:24:27.525Z",
     "identifiers": [
       {
         "type": "ean",
@@ -65,9 +90,19 @@
         "region": "us"
       },
       {
+        "type": "ean",
+        "value": "8886307700544",
+        "region": "all"
+      },
+      {
         "type": "mpn",
         "value": "ZT-B50700FQ-10A",
         "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "ZT-B50700FQ-10P",
+        "region": "all"
       },
       {
         "type": "upc",
@@ -79,16 +114,17 @@
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0GK8WHH7V",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0GK8WHH7V"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIC4WSKY84173",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIC4WSKY84173"
+      },
+      {
+        "source": "staples",
+        "channel": "us",
+        "source_product_id": "24764613"
       }
     ]
   }

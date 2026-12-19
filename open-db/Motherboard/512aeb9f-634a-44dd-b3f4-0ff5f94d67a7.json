@@ -1,5 +1,26 @@
 {
   "opendb_id": "512aeb9f-634a-44dd-b3f4-0ff5f94d67a7",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B850",
@@ -139,7 +160,6 @@
   "metadata": {
     "name": "ASUS PRIME B850M-K AM5 DDR5 MICRO-ATX",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME B850M-K"],
     "series": "PRIME",
     "variant": "B850M-K",
     "releaseYear": 2025,
@@ -149,16 +169,11 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850m-k/techspec/"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-12-05T20:11:28.594Z",
     "identifiers": [
       {
         "type": "ean",
         "value": "4711636005517",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1LV0-M0EAY0",
         "region": "us"
       },
       {
@@ -171,9 +186,12 @@
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0CQ2TC142",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CQ2TC142"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3504261"
       }
     ]
   }

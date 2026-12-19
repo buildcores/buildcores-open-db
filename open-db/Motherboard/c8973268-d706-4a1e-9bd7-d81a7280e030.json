@@ -1,5 +1,26 @@
 {
   "opendb_id": "c8973268-d706-4a1e-9bd7-d81a7280e030",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel H310",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "MSI H310M GAMING ARCTIC LGA1151 DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["H310M GAMING ARCTIC"],
     "series": "H310M",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

@@ -1,5 +1,40 @@
 {
   "opendb_id": "cb8264c5-4850-4007-b245-ce454dc7cf45",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
@@ -147,7 +182,6 @@
   "metadata": {
     "name": "ASUS TUF GAMING B760M-PLUS II",
     "manufacturer": "ASUS",
-    "part_numbers": ["tuf-gaming-b760m-plus-ii"],
     "series": "TUF GAMING",
     "variant": "B760M-PLUS II",
     "releaseYear": 2024,
@@ -157,7 +191,7 @@
     "manufacturer_url": "https://www.asus.com/in/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b760m-plus-ii/"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-12-05T21:22:17.331Z",
     "identifiers": [
       {
         "type": "ean",
@@ -171,16 +205,6 @@
       },
       {
         "type": "mpn",
-        "value": "90MB1HD0-M0EAY0",
-        "region": "sg"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1HD0-M0EAY0",
-        "region": "uk"
-      },
-      {
-        "type": "mpn",
         "value": "tuf-gaming-b760m-plus-ii",
         "region": "all"
       }
@@ -189,30 +213,22 @@
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B086ZSQNPP",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B086ZSQNPP"
       },
       {
         "source": "amazon",
         "channel": "uk",
-        "source_product_id": "B086ZSQNPP",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B086ZSQNPP"
       },
       {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "9SIBTK0KR91747",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIBTK0KR91747"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIA4REKB19791",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIA4REKB19791"
       }
     ]
   }

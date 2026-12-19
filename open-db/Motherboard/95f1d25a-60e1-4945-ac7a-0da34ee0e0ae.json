@@ -1,5 +1,26 @@
 {
   "opendb_id": "95f1d25a-60e1-4945-ac7a-0da34ee0e0ae",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B650",
@@ -70,14 +91,13 @@
   "metadata": {
     "name": "MSI B650 PRO B650M-B DDR5 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO B650M-B", "7E28-005R"],
     "series": "PRO",
     "variant": "B650M-B",
     "manufacturer_color": "Black"
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -94,9 +114,7 @@
       {
         "source": "gigantec",
         "channel": "es",
-        "source_product_id": "30739",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "30739"
       }
     ]
   }

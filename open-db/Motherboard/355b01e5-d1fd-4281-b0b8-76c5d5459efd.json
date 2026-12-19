@@ -1,5 +1,26 @@
 {
   "opendb_id": "355b01e5-d1fd-4281-b0b8-76c5d5459efd",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Mini-ITX",
   "chipset": "Intel H470",
@@ -77,13 +98,12 @@
   "metadata": {
     "name": "Gigabyte H470I AORUS PRO AX DDR4 Mini ITX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["H470I AORUS PRO AX"],
     "series": "H470I",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

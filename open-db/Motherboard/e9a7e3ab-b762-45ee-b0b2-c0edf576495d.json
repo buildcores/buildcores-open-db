@@ -1,5 +1,26 @@
 {
   "opendb_id": "e9a7e3ab-b762-45ee-b0b2-c0edf576495d",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "Micro ATX",
   "chipset": "Intel B860",
@@ -80,13 +101,12 @@
   "metadata": {
     "name": "MSI B860 PRO B860M-C EX DDR5 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["PRO B860M-C EX"],
     "series": "B860",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

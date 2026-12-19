@@ -1,5 +1,26 @@
 {
   "opendb_id": "f061f9c6-05cb-4c82-8882-7c79b286dfa3",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B850",
@@ -131,7 +152,6 @@
   "metadata": {
     "name": "MSI B850 MPOWER AM5 DDR5 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": [],
     "series": "Default",
     "variant": "B850 MPOWER",
     "releaseYear": 2025,
@@ -142,35 +162,23 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/B850MPOWER/Specification"
   },
   "identifiers": {
-    "version": 2,
-    "identifiers": [
-      {
-        "type": "mpn",
-        "value": "B850MPOWER",
-        "region": "all"
-      }
-    ],
+    "revision": "2026-12-05T21:23:47.658Z",
+    "identifiers": [],
     "retailer_listings": [
       {
         "source": "amazon",
         "channel": "sg",
-        "source_product_id": "B0G6XWC641",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0G6XWC641"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIBP4YKY52756",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIBP4YKY52756"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "18861904270",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "18861904270"
       }
     ]
   }

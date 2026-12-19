@@ -1,5 +1,26 @@
 {
   "opendb_id": "95b716e7-f002-4257-9b72-c165bd3cc258",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B650",
@@ -137,7 +158,6 @@
   "metadata": {
     "name": "Asus PRIME B650M-K-CSM",
     "manufacturer": "ASUS",
-    "part_numbers": ["PRIME B650M-K", "90MB1F60-M0EAY0"],
     "series": "PRIME",
     "variant": "B650M-K-CSM",
     "releaseYear": 2023,
@@ -147,7 +167,7 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b650m-k-csm/techspec/"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-11-24T10:45:06.215Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -162,11 +182,14 @@
     ],
     "retailer_listings": [
       {
+        "source": "fnac",
+        "channel": "fr",
+        "source_product_id": "1-21856262"
+      },
+      {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIC5S4KWC1232",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIC5S4KWC1232"
       }
     ]
   }

@@ -1,5 +1,40 @@
 {
   "opendb_id": "626aa752-8a2b-4f35-b910-9c94c3d65cc1",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B850",
@@ -149,7 +184,6 @@
   "metadata": {
     "name": "ASUS B850M MAX GAMING WIFI",
     "manufacturer": "ASUS",
-    "part_numbers": ["B850M MAX GAMING WIFI"],
     "variant": "B850M MAX GAMING WIFI",
     "releaseYear": 2025,
     "manufacturer_color": "Black"
@@ -158,16 +192,11 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-12-05T20:14:36.467Z",
     "identifiers": [
       {
         "type": "ean",
         "value": "4711636062343",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1LL0-M0EAY0",
         "region": "us"
       },
       {
@@ -180,16 +209,22 @@
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0CT2LH9V6",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0CT2LH9V6"
+      },
+      {
+        "source": "asus",
+        "channel": "us",
+        "source_product_id": "90MB1LL0-MVAAY0"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3561359"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813119745",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "N82E16813119745"
       }
     ]
   }

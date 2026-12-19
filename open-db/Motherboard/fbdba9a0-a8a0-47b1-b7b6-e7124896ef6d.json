@@ -1,5 +1,26 @@
 {
   "opendb_id": "fbdba9a0-a8a0-47b1-b7b6-e7124896ef6d",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel H610",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "ASRock H610 H610M-HVS/M.2 R2.0 DDR4 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["H610M-HVS", "M.2 R2.0", "90-MXBJJ0-A0UAYZ"],
     "series": "H610",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -98,16 +118,12 @@
       {
         "source": "ccl",
         "channel": "uk",
-        "source_product_id": "MBD3329",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MBD3329"
       },
       {
         "source": "gigantec",
         "channel": "es",
-        "source_product_id": "22823",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "22823"
       }
     ]
   }

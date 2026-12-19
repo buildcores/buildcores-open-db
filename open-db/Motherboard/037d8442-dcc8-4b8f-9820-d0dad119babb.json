@@ -1,5 +1,26 @@
 {
   "opendb_id": "037d8442-dcc8-4b8f-9820-d0dad119babb",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel B360",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "Gigabyte B360M HD3 DDR4 Micro ATX LGA1151",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["B360M HD3"],
     "series": "B360M",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

@@ -1,5 +1,26 @@
 {
   "opendb_id": "b1f880ef-2da7-4580-9c9d-0f0713783c18",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Micro ATX",
   "chipset": "Intel B460",
@@ -75,13 +96,12 @@
   "metadata": {
     "name": "ASRock B460 M-HDV LGA1200 DDR4 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["B460M-HDV", "90-MXBD30-A0UAYZ"],
     "series": "B460",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

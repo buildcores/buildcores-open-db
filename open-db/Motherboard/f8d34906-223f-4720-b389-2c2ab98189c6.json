@@ -1,5 +1,26 @@
 {
   "opendb_id": "f8d34906-223f-4720-b389-2c2ab98189c6",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "Micro ATX",
   "chipset": "Intel H810",
@@ -65,13 +86,12 @@
   "metadata": {
     "name": "Gigabyte H810M H DDR5 Micro ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["H810M H"],
     "series": "H810M",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -83,9 +103,7 @@
       {
         "source": "ccl",
         "channel": "uk",
-        "source_product_id": "MBD3935",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MBD3935"
       }
     ]
   }

@@ -1,5 +1,40 @@
 {
   "opendb_id": "29c16b62-f3fc-4e0a-a393-80a4e80b39d0",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "ATX",
   "chipset": "Intel Z890",
@@ -152,7 +187,6 @@
   "metadata": {
     "name": "MSI MAG Z890 TOMAHAWK WIFI II",
     "manufacturer": "MSI",
-    "part_numbers": ["MAG-Z890-TOMAHAWK-WIFI-II"],
     "series": "MAG",
     "variant": "Z890 TOMAHAWK WIFI II",
     "releaseYear": 2026,
@@ -162,7 +196,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/MAG-Z890-TOMAHAWK-WIFI-II/Specification"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-12-05T20:12:39.602Z",
     "identifiers": [
       {
         "type": "ean",
@@ -171,18 +205,8 @@
       },
       {
         "type": "mpn",
-        "value": "MAG Z890 TOMAHAWK WIFI II",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
         "value": "MAG-Z890-TOMAHAWK-WIFI-II",
         "region": "all"
-      },
-      {
-        "type": "mpn",
-        "value": "Z890TOMAHAWKWIFIII",
-        "region": "us"
       },
       {
         "type": "upc",
@@ -194,30 +218,27 @@
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0H2B5NTL5",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0H2B5NTL5"
       },
       {
         "source": "bestbuy",
         "channel": "us",
-        "source_product_id": "13174359",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "13174359"
+      },
+      {
+        "source": "msi",
+        "channel": "us",
+        "source_product_id": "3035"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813144757",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "N82E16813144757"
       },
       {
         "source": "walmart",
         "channel": "us",
-        "source_product_id": "20301569173",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "20301569173"
       }
     ]
   }

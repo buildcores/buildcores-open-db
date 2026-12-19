@@ -1,5 +1,26 @@
 {
   "opendb_id": "50de6a33-7682-44fc-b72d-fbeac2176f18",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
@@ -70,14 +91,13 @@
   "metadata": {
     "name": "Gigabyte B760M GAMING DDR4 Micro ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["B760M GAMING DDR4"],
     "series": "GAMING",
     "variant": "B760M",
     "manufacturer_color": "Black / Red"
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -89,9 +109,7 @@
       {
         "source": "gigantec",
         "channel": "es",
-        "source_product_id": "26043",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "26043"
       }
     ]
   }

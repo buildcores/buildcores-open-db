@@ -1,5 +1,26 @@
 {
   "opendb_id": "1287d587-5d9f-43bc-9f55-6f2fdee96b0c",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel C246",
@@ -60,13 +81,12 @@
   "metadata": {
     "name": "Gigabyte C246 N-WU2 LGA1151 DDR4 Mini ITX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["C246N-WU2"],
     "series": "C246",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

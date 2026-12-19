@@ -1,5 +1,26 @@
 {
   "opendb_id": "b53edae7-cd44-4600-8eb5-99c6fcd43764",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Mini-ITX",
   "chipset": "Intel B760",
@@ -72,13 +93,12 @@
   "metadata": {
     "name": "MAXSUN Challenger B760ITX D5 WIFI DDR5 Mini ITX",
     "manufacturer": "MAXSUN",
-    "part_numbers": ["MS-Challenger B760ITX D5 WIFI"],
     "series": "Challenger",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

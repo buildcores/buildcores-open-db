@@ -1,5 +1,40 @@
 {
   "opendb_id": "cb7d5d4c-e251-4433-a048-4c25e2bd3aed",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel Z690",
@@ -145,7 +180,6 @@
   "metadata": {
     "name": "Gigabyte Z690M AORUS ELITE DDR4",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["Z690M AORUS ELITE DDR4", "Z690M AORUS ELITE DDR4 (rev. 1.0)"],
     "series": "AORUS",
     "variant": "Z690M ELITE DDR4",
     "releaseYear": 2021,
@@ -155,16 +189,11 @@
     "manufacturer_url": "https://www.gigabyte.com/ph/Motherboard/Z690M-AORUS-ELITE-DDR4-rev-10/sp"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-12-05T21:22:09.884Z",
     "identifiers": [
       {
         "type": "ean",
         "value": "9308655556684",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "KUETFBVC34",
         "region": "us"
       },
       {
@@ -182,9 +211,7 @@
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0FVVCSDNM",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FVVCSDNM"
       }
     ]
   }

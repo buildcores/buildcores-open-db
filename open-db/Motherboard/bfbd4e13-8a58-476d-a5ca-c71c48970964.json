@@ -1,5 +1,26 @@
 {
   "opendb_id": "bfbd4e13-8a58-476d-a5ca-c71c48970964",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR3",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR3",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel H110",
@@ -59,13 +80,12 @@
   "metadata": {
     "name": "Gigabyte Intel H110 GA-H110M-S2PV LGA1151 (rev. 1.0) DDR3 Micro ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["GA-H110M-S2PV DDR3 (rev. 1.0)"],
     "series": "Intel",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

@@ -1,5 +1,26 @@
 {
   "opendb_id": "39ad1824-3abd-4459-97b4-bc21fb4f5b3e",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Micro ATX",
   "chipset": "Intel B150",
@@ -59,13 +80,12 @@
   "metadata": {
     "name": "MSI B150 B150M Pro-VD DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["B150M Pro-VD"],
     "series": "B150",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

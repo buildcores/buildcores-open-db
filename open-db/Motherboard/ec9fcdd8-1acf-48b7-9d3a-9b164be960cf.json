@@ -1,5 +1,26 @@
 {
   "opendb_id": "ec9fcdd8-1acf-48b7-9d3a-9b164be960cf",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD B350",
@@ -59,13 +80,12 @@
   "metadata": {
     "name": "Biostar B350 ET2 AM4 DDR4 Micro ATX",
     "manufacturer": "Biostar",
-    "part_numbers": ["B350ET2"],
     "series": "B350",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

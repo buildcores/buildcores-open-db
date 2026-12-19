@@ -1,5 +1,26 @@
 {
   "opendb_id": "0b175949-3a70-41c0-9783-12705372fb69",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD A520",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "MSI A520M MAG VECTOR WIFI AM4 DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["MAG A520M VECTOR WIFI", "7D14-008R"],
     "series": "A520M",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -93,16 +113,12 @@
       {
         "source": "ccl",
         "channel": "uk",
-        "source_product_id": "MBD2926XB",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MBD2926XB"
       },
       {
         "source": "computer-orbit",
         "channel": "uk",
-        "source_product_id": "MAG A520M VECTOR WIFI",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "MAG A520M VECTOR WIFI"
       }
     ]
   }

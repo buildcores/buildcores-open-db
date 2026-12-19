@@ -1,5 +1,26 @@
 {
   "opendb_id": "ce4902f3-18fd-4fcd-9f9e-e27469c878fe",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1200",
   "form_factor": "Micro ATX",
   "chipset": "Intel H410",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "Gigabyte H410M S2H LGA1200 DDR4 Micro ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["H410M S2HGAH41MS2H-00-GGA-H410M-S2H"],
     "series": "H410M",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

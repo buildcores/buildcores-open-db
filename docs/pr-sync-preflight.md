@@ -4,8 +4,8 @@ The existing **Validate JSON Against Schemas** workflow now checks the sync cont
 
 For catalog changes it checks:
 
-- Updates retain the base identity version, using `expected_version` ahead of `version`, as the importer does. Do not increment versions speculatively: the API owns version increments.
-- Part-number edits include the full identity snapshot and version.
+- Updates retain the base identity `revision` or the legacy `version`. For legacy files, preflight uses `expected_version` ahead of `version`, as the importer does. A freshly exported timestamp can update a file whose base still uses a numeric version. In that case, the API compares the timestamp with the current revision.
+- New parts using the revision format start with `revision: null`. Part-number edits include the full identity snapshot and its revision or version.
 - An update does not replace its OpenDB ID. Same-ID category moves are flagged across the complete diff, including heavily edited moves that Git represents as separate additions and deletions. The current importer does not guarantee a successful destination create before deleting the original.
 - For each updated, deleted, or renamed base file, the latest run of the main import workflow for its last change on main completed successfully. Failed, canceled, pending, missing, malformed, or inaccessible run evidence blocks the PR. A later documentation-only commit or successful import of unrelated parts cannot hide an earlier failed creation. Checks are deduplicated by commit.
 

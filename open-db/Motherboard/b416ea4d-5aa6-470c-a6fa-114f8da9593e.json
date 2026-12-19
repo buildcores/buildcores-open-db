@@ -1,5 +1,40 @@
 {
   "opendb_id": "b416ea4d-5aa6-470c-a6fa-114f8da9593e",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B840",
@@ -127,16 +162,6 @@
   "metadata": {
     "name": "MSI B840M GAMING PLUS WIFI6E AM5 DDR5 M-ATX",
     "manufacturer": "MSI",
-    "part_numbers": [
-      "B840M GAMING PLUS WIFI6E",
-      "911-7E77-003",
-      "7E77-003R",
-      "10892281",
-      "MPG B850I EDGE TI WIFI",
-      "10891880",
-      "911-7E79-04S",
-      "B850I EDGE TI WIFI"
-    ],
     "series": "MPG",
     "variant": "B840M GAMING PLUS WIFI6E",
     "releaseYear": 2025,
@@ -147,8 +172,18 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/B840M-GAMING-PLUS-WIFI6E/Specification"
   },
   "identifiers": {
-    "version": 3,
+    "revision": "2026-12-05T20:20:29.321Z",
     "identifiers": [
+      {
+        "type": "mpn",
+        "value": "10891880",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "10892281",
+        "region": "all"
+      },
       {
         "type": "mpn",
         "value": "7E77-003R",
@@ -156,7 +191,27 @@
       },
       {
         "type": "mpn",
+        "value": "911-7E77-003",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "911-7E79-04S",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
         "value": "B840M GAMING PLUS WIFI6E",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "B850I EDGE TI WIFI",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MPG B850I EDGE TI WIFI",
         "region": "all"
       }
     ],
@@ -164,16 +219,12 @@
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0FCYDN9QQ",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FCYDN9QQ"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SICANDMAY9396",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SICANDMAY9396"
       }
     ]
   }

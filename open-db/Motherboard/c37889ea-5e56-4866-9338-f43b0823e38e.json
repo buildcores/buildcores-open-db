@@ -1,5 +1,26 @@
 {
   "opendb_id": "c37889ea-5e56-4866-9338-f43b0823e38e",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel B360",
@@ -65,13 +86,12 @@
   "metadata": {
     "name": "Gigabyte B360N WIFI DDR4 Mini ITX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["B360N WIFI"],
     "series": "B360N",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

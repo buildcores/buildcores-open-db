@@ -1,5 +1,26 @@
 {
   "opendb_id": "d3424d6b-f138-4e0f-90ab-9d2aa1a6ea0f",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "Mini-ITX",
   "chipset": "Intel Z270",
@@ -65,13 +86,12 @@
   "metadata": {
     "name": "Gigabyte Z270 GA-Z270N-WIFI LGA1151 DDR4 Mini ITX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["GA-Z270N-WIFI"],
     "series": "Z270",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

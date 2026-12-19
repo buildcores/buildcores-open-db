@@ -1,5 +1,40 @@
 {
   "opendb_id": "9fbe1839-a86b-41d6-8a39-e4f7950f7f45",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
@@ -148,7 +183,6 @@
   "metadata": {
     "name": "ASUS TUF GAMING B760M-PLUS D4",
     "manufacturer": "ASUS",
-    "part_numbers": ["TUF GAMING B760M-PLUS D490MB1DI0-M0EAY0"],
     "series": "TUF GAMING",
     "variant": "B760M-PLUS D4",
     "releaseYear": 2023,
@@ -158,18 +192,8 @@
     "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b760m-plus-d4/techspec/"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-12-05T20:16:16.109Z",
     "identifiers": [
-      {
-        "type": "mpn",
-        "value": "90MB1DI0-M0EAY0",
-        "region": "us"
-      },
-      {
-        "type": "mpn",
-        "value": "90MB1DI0-M1EAY0",
-        "region": "us"
-      },
       {
         "type": "mpn",
         "value": "TUF GAMING B760M-PLUS D490MB1DI0-M0EAY0",
@@ -180,16 +204,12 @@
       {
         "source": "amazon",
         "channel": "us",
-        "source_product_id": "B0BNQCP9P8",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0BNQCP9P8"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "9SIAGBAK7G1058",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "9SIAGBAK7G1058"
       }
     ]
   }

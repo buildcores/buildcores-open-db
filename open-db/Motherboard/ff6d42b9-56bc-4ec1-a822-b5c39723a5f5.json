@@ -1,5 +1,40 @@
 {
   "opendb_id": "ff6d42b9-56bc-4ec1-a822-b5c39723a5f5",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1851",
   "form_factor": "Micro ATX",
   "chipset": "Intel B860",
@@ -85,13 +120,12 @@
   "metadata": {
     "name": "ASRock B860M Pro RS WiFi DDR5 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["B860M Pro RS WiFi"],
     "series": "B860M",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-11-15T17:06:33.225Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -101,18 +135,19 @@
     ],
     "retailer_listings": [
       {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "24120665"
+      },
+      {
         "source": "newegg",
         "channel": "ca",
-        "source_product_id": "N82E16813162213",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16813162213"
       },
       {
         "source": "newegg",
         "channel": "us",
-        "source_product_id": "N82E16813162213",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "N82E16813162213"
       }
     ]
   }

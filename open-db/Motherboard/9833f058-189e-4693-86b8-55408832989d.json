@@ -1,5 +1,26 @@
 {
   "opendb_id": "9833f058-189e-4693-86b8-55408832989d",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1151",
   "form_factor": "ATX",
   "chipset": "Intel B250",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "Biostar B250 TB250-BTC LGA1151 DDR4 ATX",
     "manufacturer": "Biostar",
-    "part_numbers": ["TB250-BTC"],
     "series": "B250",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",

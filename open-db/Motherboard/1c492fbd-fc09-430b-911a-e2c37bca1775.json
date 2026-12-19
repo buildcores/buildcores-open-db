@@ -1,5 +1,40 @@
 {
   "opendb_id": "1c492fbd-fc09-430b-911a-e2c37bca1775",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "Micro ATX",
   "chipset": "Intel B760",
@@ -85,14 +120,13 @@
   "metadata": {
     "name": "MSI B760M GAMING PLUS WIFI DDR4 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["B760M GAMING PLUS WIFI DDR4"],
     "series": "GAMING",
     "variant": "B760M PLUS WIFI",
     "manufacturer_color": "Black / Silver"
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -104,9 +138,7 @@
       {
         "source": "computer-orbit",
         "channel": "uk",
-        "source_product_id": "B760M GAMING PLUS WIFI DDR4",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "B760M GAMING PLUS WIFI DDR4"
       }
     ]
   }

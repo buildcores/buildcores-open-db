@@ -13,17 +13,17 @@
   "interface": "PCIe 5.0 x16",
   "frame_sync": "G-Sync",
   "color": ["WHITE"],
-  "lighting": ["RGB"],
+  "lighting": ["ARGB"],
   "length": 291.9,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
-  "cooling": "2 Fans",
+  "cooling": "3 Fans",
   "power_connectors": {
-    "pcie_8_pin": 2
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
     "hdmi_2_2": 0,
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -37,7 +37,7 @@
       "id": "05f856db-f596-4470-b65d-7c758bfa6b5d",
       "connector": "hdmi",
       "count": 1,
-      "version_label": "2.1",
+      "version_label": "2.1a",
       "video_signal": "hdmi",
       "transport": "native",
       "graphics_route": "switchable"
@@ -55,7 +55,6 @@
   "metadata": {
     "name": "Palit GeForce RTX 5070 White OC",
     "manufacturer": "Palit",
-    "part_numbers": ["NE75070U19K9-GB2050W"],
     "series": "Default",
     "variant": "OC",
     "releaseYear": 2025,
@@ -66,7 +65,7 @@
     "manufacturer_url": "https://www.palit.com/palit/vgapro.php?id=5715&lang=en&pn=NE75070U19K9-GB2050W&tab=sp"
   },
   "identifiers": {
-    "version": 1,
+    "revision": "2026-12-04T03:05:00.174Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -76,18 +75,24 @@
     ],
     "retailer_listings": [
       {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "VGA7639"
+      },
+      {
         "source": "computer-orbit",
         "channel": "uk",
-        "source_product_id": "NE75070U19K9-GB2050W",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "NE75070U19K9-GB2050W"
+      },
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "24624803"
       },
       {
         "source": "mwave",
         "channel": "au",
-        "source_product_id": "AC88916",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "AC88916"
       }
     ]
   }

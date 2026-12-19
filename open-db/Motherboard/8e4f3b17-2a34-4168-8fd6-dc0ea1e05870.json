@@ -1,5 +1,40 @@
 {
   "opendb_id": "8e4f3b17-2a34-4168-8fd6-dc0ea1e05870",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "LGA 1700",
   "form_factor": "ATX",
   "chipset": "Intel Z790",
@@ -80,14 +115,13 @@
   "metadata": {
     "name": "Gigabyte Z790 EAGLE DDR5 ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["Z790 EAGLE"],
     "series": "EAGLE",
     "variant": "Z790",
     "manufacturer_color": "Black"
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -99,9 +133,7 @@
       {
         "source": "gigantec",
         "channel": "es",
-        "source_product_id": "21667",
-        "pricing_enabled": true,
-        "verified": false
+        "source_product_id": "21667"
       }
     ]
   }

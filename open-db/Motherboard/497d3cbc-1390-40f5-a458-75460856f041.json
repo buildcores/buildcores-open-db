@@ -1,5 +1,26 @@
 {
   "opendb_id": "497d3cbc-1390-40f5-a458-75460856f041",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM5",
   "form_factor": "Micro ATX",
   "chipset": "AMD B850",
@@ -146,7 +167,6 @@
   "metadata": {
     "name": "MSI B850M GAMING WIFI AM5 DDR5 Micro ATX",
     "manufacturer": "MSI",
-    "part_numbers": ["B850M GAMING WIFI"],
     "series": "GAMING",
     "variant": "B850M-WIFI",
     "releaseYear": 2025,
@@ -156,7 +176,7 @@
     "manufacturer_url": "https://www.msi.com/Motherboard/B850M-GAMING-WIFI/Specification"
   },
   "identifiers": {
-    "version": 2,
+    "revision": "2026-11-29T07:30:40.598Z",
     "identifiers": [
       {
         "type": "mpn",
@@ -168,9 +188,7 @@
       {
         "source": "amazon",
         "channel": "in",
-        "source_product_id": "B0FW4Q8M7Y",
-        "pricing_enabled": true,
-        "verified": true
+        "source_product_id": "B0FW4Q8M7Y"
       }
     ]
   }

@@ -1,5 +1,26 @@
 {
   "opendb_id": "06a51008-73fa-465c-9614-af0a8cdd4461",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
   "socket": "AM4",
   "form_factor": "Micro ATX",
   "chipset": "AMD B350",
@@ -70,13 +91,12 @@
   "metadata": {
     "name": "ASRock B350 AB350M-HDV DDR4 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["AB350M-HDV", "90-MXB3P0-A0UAYZ"],
     "series": "B350",
     "variant": ""
   },
   "general_product_information": {},
   "identifiers": {
-    "version": 1,
+    "revision": "2026-08-18T00:00:00.000Z",
     "identifiers": [
       {
         "type": "mpn",
