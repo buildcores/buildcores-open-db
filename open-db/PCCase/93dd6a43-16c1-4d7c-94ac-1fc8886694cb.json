@@ -1,5 +1,28 @@
 {
   "opendb_id": "93dd6a43-16c1-4d7c-94ac-1fc8886694cb",
+  "requirements": {
+    "complete": false,
+    "items": [],
+    "scopeTypes": ["fanHeader", "power", "directConnector"],
+    "completeTypes": ["fanHeader", "directConnector", "power"]
+  },
+  "electricalRouting": {
+    "inputsComplete": false,
+    "outputsComplete": false,
+    "nodes": [],
+    "approvedCableFamilies": {
+      "complete": false,
+      "values": []
+    }
+  },
+  "physicalCaseLayouts": {
+    "complete": false,
+    "items": []
+  },
+  "physicalRearConnectSupport": {
+    "complete": false,
+    "boards": []
+  },
   "form_factor": "ATX Full Tower",
   "supported_motherboard_form_factors": ["ATX", "Micro ATX", "Mini-ITX", "EATX"],
   "color": ["BLACK"],
@@ -40,12 +63,17 @@
     "manufacturer_url": "https://www.fractal-design.com/products/cases/pop-series/pop-xl-air/pop-xl-air-rgb-black-tg-clear-tint/"
   },
   "identifiers": {
-    "revision": "2026-10-27T23:18:01.476Z",
+    "revision": "2026-12-23T07:06:57.478Z",
     "identifiers": [
       {
         "type": "ean",
         "value": "0843276103637",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0843276103637",
+        "region": "us"
       },
       {
         "type": "ean",
@@ -63,14 +91,29 @@
         "region": "all"
       },
       {
+        "type": "ean",
+        "value": "7340172703631",
+        "region": "us"
+      },
+      {
         "type": "mpn",
         "value": "FD-C-POR1X-06",
         "region": "all"
       },
       {
+        "type": "mpn",
+        "value": "FD-C-POR1X-06",
+        "region": "us"
+      },
+      {
         "type": "upc",
         "value": "843276103637",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "843276103637",
+        "region": "us"
       }
     ],
     "retailer_listings": [
