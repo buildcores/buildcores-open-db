@@ -1,61 +1,50 @@
 {
   "opendb_id": "a3057e43-fed4-4171-a86b-013839da1a25",
-  "memory": {
-    "ram_type": "DDR5",
-    "max": 256,
-    "slots": 4
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
   },
-  "storage_devices": {
-    "sata_6_gb_s": 4
-  },
-  "usb_headers": {
-    "usb_2_0": 3,
-    "usb_3_2_gen_1": 3,
-    "usb_3_2_gen_2x2": 1
-  },
-  "fan_headers": {
-    "case_fan": 5,
-    "cpu_fan": 1,
-    "cpu_opt": 1,
-    "pump": 1
-  },
-  "rgb_headers": {
-    "argb_5v": 3
-  },
-  "front_panel_headers": {
-    "hdd_led": true,
-    "power_button": true,
-    "power_led": true,
-    "reset_button": true
-  },
-  "other_headers": {
-    "temperature_sensor": 1
-  },
-  "power_connectors": {
-    "cpu_power": ["8-pin", "8-pin"],
-    "main_power": "24-pin"
-  },
-  "bios_features": {
-    "clear_cmos": true,
-    "flashback": true
-  },
-  "audio": {
-    "channels": "7.1",
-    "chipset": "Realtek ALC4080"
-  },
-  "metadata": {
-    "name": "ASUS ROG STRIX X870E-A GAMING WIFI7 NEO",
-    "manufacturer": "ASUS",
-    "series": "ROG STRIX",
-    "variant": "X870E-A GAMING WIFI7 NEO",
-    "manufacturer_color": "White",
-    "part_numbers": ["ROG STRIX X870E-A GAMING WIFI7 NEO"],
-    "releaseYear": 2026,
-    "last_manually_spec_verified_at": "2026-04-27T14:45:31.000Z"
-  },
+  "socket": "AM5",
   "form_factor": "ATX",
   "chipset": "AMD X870E",
-  "color": ["WHITE", "RGB"],
+  "memory": {
+    "max": 256,
+    "ram_type": "DDR5",
+    "slots": 4
+  },
+  "color": ["WHITE"],
+  "lighting": ["ARGB"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -90,12 +79,62 @@
       "interface": "PCIe 4.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 4,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "5 Gb/s",
       "controller": "Realtek"
     }
   ],
+  "wireless_networking": "Wi-Fi 7",
+  "usb_headers": {
+    "usb_2_0": 3,
+    "usb_3_2_gen_1": 2,
+    "usb_3_2_gen_2": 0,
+    "usb_3_2_gen_2x2": 1,
+    "usb_4": 0,
+    "usb_4_80g": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 5,
+    "pump": 1,
+    "cpu_opt": 1
+  },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 0
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 1,
+    "thunderbolt": 0,
+    "com_port": 0
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
+  },
+  "ecc_support": true,
+  "raid_support": true,
+  "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": true
+  },
+  "audio": {
+    "chipset": "Realtek ALC4080",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
     "2 x USB4 (40Gbps) ports (2 x USB Type-C with DP Alt mode)",
     "6 x USB 10Gbps ports (5 x Type-A + 1 x USB Type-C with up to 30W PD)",
@@ -108,16 +147,187 @@
     "1 x BIOS FlashBack button",
     "1 x Clear CMOS button"
   ],
-  "back_connect_connectors": false,
-  "ecc_support": true,
-  "raid_support": true,
-  "socket": "AM5",
-  "wireless_networking": "Wi-Fi 7 Bluetooth 5.4",
-  "lighting": [],
+  "display_outputs": [
+    {
+      "id": "d299eb64-0d90-439d-b205-92a1985a5236",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "f4bfed94-7882-4517-a82b-389c465f31ba",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Supports 4K at 60Hz as specified in HDMI 2.1. Requires a processor with integrated graphics."
+        }
+      ]
+    },
+    {
+      "id": "7b6a2bfd-9530-4da0-bf6b-49d2d934ed6e",
+      "connector": "usb_c",
+      "count": 2,
+      "version_label": "USB4 (40 Gbps)",
+      "video_signal": "displayport",
+      "transport": "usb4",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "6943f353-b9c4-4007-959a-5af1c9f461a5",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Supports maximum 4K at 60Hz using DisplayPort 1.4a over USB4 Type-C. Requires a processor with integrated graphics."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "ASUS ROG STRIX X870E-A GAMING WIFI7 NEO",
+    "manufacturer": "ASUS",
+    "series": "ROG",
+    "variant": "X870E-A STRIX GAMING WIFI7 NEO",
+    "releaseYear": 2026,
+    "manufacturer_color": "White / Silver",
+    "last_manually_spec_verified_at": "2026-04-27T14:45:31.000Z"
+  },
   "general_product_information": {
-    "amazon_sku": "B0GS3JDMGD",
-    "newegg_sku": "N82E16813119776",
-    "walmart_sku": 19984755404,
-    "manufacturer_url": "https://rog.asus.com/us/motherboards/rog-strix/rog-strix-x870e-a-gaming-wifi7-neo/spec/"
+    "manufacturer_url": "https://rog.asus.com/motherboards/rog-strix/rog-strix-x870e-a-gaming-wifi7-neo/spec/"
+  },
+  "identifiers": {
+    "revision": "2026-11-06T03:26:46.121Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0199291491618",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "ROG STRIX X870E-A GAMING WIFI7 NEO",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "199291491618",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0GS3JDMGD"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0GS3JDMGD"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0GS3JDMGD"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0GS3JDMGD"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0GS3JDMGD"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0GS3JDMGD"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0GS3JDMGD"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0GS3JDMGD"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0GS3JDMGD"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0GS3JDMGD"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0GS3JDMGD"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0GS3JDMGD"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0GS3JDMGD"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0GS3JDMGD"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0GS3JDMGD"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "ASX870EAGW7N"
+      },
+      {
+        "source": "mwave",
+        "channel": "au",
+        "source_product_id": "AC96819"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813119776"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813119776"
+      },
+      {
+        "source": "staples",
+        "channel": "us",
+        "source_product_id": "24700722"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "19984755404"
+      }
+    ]
   }
 }

@@ -1,62 +1,50 @@
 {
   "opendb_id": "e2c207a7-8b7b-47b4-926e-9571592fe3ca",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM5",
+  "form_factor": "EATX",
+  "chipset": "AMD X870E",
   "memory": {
     "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
-  "storage_devices": {
-    "sata_6_gb_s": 2
-  },
-  "usb_headers": {
-    "usb_2_0": 2,
-    "usb_3_2_gen_1": 2,
-    "usb_3_2_gen_2": 1,
-    "usb_3_2_gen_2x2": 1
-  },
-  "fan_headers": {
-    "cpu_fan": 1,
-    "pump": 1,
-    "case_fan": 1
-  },
-  "rgb_headers": {
-    "argb_5v": 4,
-    "rgb_12v": 1
-  },
-  "front_panel_headers": {
-    "power_button": true,
-    "power_led": true,
-    "reset_button": true
-  },
-  "other_headers": {
-    "temperature_sensor": 2
-  },
-  "power_connectors": {
-    "cpu_power": ["8-pin", "8-pin"],
-    "main_power": "24-pin"
-  },
-  "bios_features": {
-    "flashback": true,
-    "clear_cmos": true
-  },
-  "audio": {
-    "chipset": "ES9280AC",
-    "channels": "2.0"
-  },
-  "metadata": {
-    "name": "Gigabyte X870E AORUS XTREME X3D AI TOP",
-    "part_numbers": [
-      "X870E A XTR X AI TOP",
-      "X870E AORUS XTREME AI TOP",
-      "X870E AORUS XTREME X3D AI TOP"
-    ],
-    "manufacturer": "Gigabyte",
-    "variant": "X870E XTREME X3D AI TOP",
-    "series": "AORUS",
-    "manufacturer_color": "Black",
-    "last_manually_spec_verified_at": "2026-04-10T22:27:31.998Z"
-  },
   "color": ["BLACK", "GREY"],
+  "lighting": ["ARGB", "Display"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -101,7 +89,65 @@
       "interface": "PCIe 4.0 x2"
     }
   ],
-  "onboard_ethernet": [],
+  "storage_devices": {
+    "sata_6_gb_s": 2,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
+  "onboard_ethernet": [
+    {
+      "speed": "10 Gb/s",
+      "controller": "Realtek"
+    },
+    {
+      "speed": "10 Gb/s",
+      "controller": "Realtek"
+    }
+  ],
+  "wireless_networking": "Wi-Fi 7",
+  "usb_headers": {
+    "usb_2_0": 1,
+    "usb_3_2_gen_1": 2,
+    "usb_3_2_gen_2": 1,
+    "usb_3_2_gen_2x2": 1,
+    "usb_4": 0,
+    "usb_4_80g": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 2,
+    "pump": 1,
+    "cpu_opt": 0
+  },
+  "rgb_headers": {
+    "argb_5v": 4,
+    "rgb_12v": 1
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 2,
+    "thunderbolt": 0,
+    "com_port": 0
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
+  },
+  "ecc_support": false,
+  "raid_support": true,
+  "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": true
+  },
+  "audio": {
+    "chipset": "ESS ES9280AC DAC chip+2 ESS ES9080",
+    "channels": "2.0"
+  },
   "back_panel_ports": [
     "1 x Q-Flash Plus button",
     "1 x OC Ignition button",
@@ -115,16 +161,328 @@
     "2 x Audio jacks",
     "1 x Optical S/PDIF Out connector"
   ],
-  "socket": "AM5",
-  "form_factor": "EATX",
-  "chipset": "AMD X870E",
-  "wireless_networking": "Wi-Fi 7 Bluetooth 5.4",
-  "raid_support": true,
-  "lighting": [],
+  "display_outputs": [
+    {
+      "id": "663d8025-b0fa-4092-88bf-9530cb67efbb",
+      "connector": "usb_c",
+      "count": 2,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "usb4",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "b7c0588d-9aeb-40b9-92ac-43b048792d62",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 240,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Requires compatible CPU with integrated AMD Radeon Graphics"
+        }
+      ]
+    },
+    {
+      "id": "d1d8be07-5ea9-41a5-ba0c-8f7aa008fd1e",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "1673949f-571f-4514-af25-1c6fac9d1601",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported"
+        }
+      ]
+    },
+    {
+      "id": "d538528c-62ad-4736-8a49-c2cde211ad77",
+      "connector": "usb_c",
+      "count": 1,
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "ac41fe91-9c53-47ff-9a02-fd3530113990",
+          "resolution": {
+            "horizontalRes": 1920,
+            "verticalRes": 1080
+          },
+          "refresh_rate": 30,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires compatible CPU; USB 2.0 port with DisplayPort video output"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "GIGABYTE X870E AORUS XTREME X3D AI TOP AM5 DDR5 E-ATX",
+    "manufacturer": "Gigabyte",
+    "series": "AORUS",
+    "variant": "X870E XTREME X3D AI TOP",
+    "releaseYear": 2026,
+    "manufacturer_color": "Black",
+    "last_manually_spec_verified_at": "2026-04-10T22:27:31.998Z"
+  },
   "general_product_information": {
-    "amazon_sku": "B0GDMLX6YN",
-    "newegg_sku": "N82E16813145602",
-    "walmart_sku": 19261353261,
-    "manufacturer_url": "https://www.gigabyte.com/Motherboard/X870E-AORUS-XTREME-X3D-AI-TOP/sp"
+    "manufacturer_url": "https://www.gigabyte.com/ph/Motherboard/X870E-AORUS-XTREME-X3D-AI-TOP/sp"
+  },
+  "identifiers": {
+    "revision": "2026-11-26T17:36:23.852Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0889523055946",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4719331878061",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "X870E A XTR X AI TOP",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "X870E AORUS XTREME AI TOP",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "X870E AORUS XTREME X3D AI TOP",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "889523055946",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100175446"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100175446"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100175446"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100175446"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0GDMLX6YN"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0GDMLX6YN"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0GDMLX6YN"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0GDMLX6YN"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0GDMLX6YN"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0GDMLX6YN"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0GDMLX6YN"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0GDMLX6YN"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0GDMLX6YN"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0GDMLX6YN"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0GDMLX6YN"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0GDMLX6YN"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0GDMLX6YN"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0GDMLX6YN"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0GDMLX6YN"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55306972430718"
+      },
+      {
+        "source": "caseking",
+        "channel": "de",
+        "source_product_id": "MBGB-615"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3660228"
+      },
+      {
+        "source": "computer-orbit",
+        "channel": "uk",
+        "source_product_id": "X870E AORUS XTREME AI TOP"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2305-8S2"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3660228"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "213400"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3641481"
+      },
+      {
+        "source": "mwave",
+        "channel": "au",
+        "source_product_id": "AC94774"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813145602"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813145602"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "MOT-GIG-07205"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21861510"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21861510"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3429448"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3429448"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3429448"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3429448"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "392692"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202602120118"
+      },
+      {
+        "source": "scan-computer",
+        "channel": "uk",
+        "source_product_id": "152086"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3660228"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "19261353261"
+      }
+    ]
   }
 }

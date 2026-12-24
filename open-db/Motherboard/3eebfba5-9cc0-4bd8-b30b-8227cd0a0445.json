@@ -1,44 +1,36 @@
 {
   "opendb_id": "3eebfba5-9cc0-4bd8-b30b-8227cd0a0445",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "LGA 1700",
+  "form_factor": "ATX",
+  "chipset": "Intel B760",
   "memory": {
     "max": 96,
     "ram_type": "DDR5",
     "slots": 2
   },
-  "storage_devices": {
-    "sata_6_gb_s": 2,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 1,
-    "usb_3_2_gen_1": 1,
-    "usb_3_2_gen_2": 1,
-    "usb_3_2_gen_2x2": 0,
-    "usb_4": 0
-  },
-  "power_connectors": {
-    "cpu_power": []
-  },
-  "bios_features": {
-    "flashback": false,
-    "clear_cmos": false
-  },
-  "audio": {
-    "chipset": "Realtek",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "ASUS B760M-AYW PRO WIFI",
-    "manufacturer": "ASUS",
-    "part_numbers": ["B760M-AYW PRO WIFI"],
-    "variant": "B760M-AYW PRO WIFI",
-    "manufacturer_color": "Black/Silver"
-  },
-  "socket": "LGA 1700",
-  "form_factor": "ATX",
-  "chipset": "Intel B760",
   "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "4.0",
@@ -63,16 +55,129 @@
       "interface": "PCIe 4.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 2,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "2.5 Gb/s",
       "controller": "Realtek"
     }
   ],
+  "wireless_networking": "WiFi 6 Bluetooth 5.3",
+  "usb_headers": {
+    "usb_2_0": 1,
+    "usb_3_2_gen_1": 1,
+    "usb_3_2_gen_2": 1,
+    "usb_3_2_gen_2x2": 0,
+    "usb_4": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 2,
+    "pump": 1
+  },
+  "rgb_headers": {
+    "argb_5v": 3
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "com_port": 1
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin"]
+  },
   "ecc_support": false,
   "raid_support": true,
   "back_connect_connectors": false,
-  "back_panel_ports": ["1 x 2.5 Gb/s (Realtek)"],
-  "lighting": [],
-  "general_product_information": {}
+  "bios_features": {
+    "flashback": false,
+    "clear_cmos": false
+  },
+  "audio": {
+    "chipset": "Realtek",
+    "channels": "7.1"
+  },
+  "back_panel_ports": [
+    "1 x DisplayPort",
+    "1 x HDMI",
+    "2 x USB 10Gbps Type-A",
+    "4 x USB 5Gbps Type-A",
+    "2 x USB 2.0 Type-A",
+    "1 x Wi-Fi Module",
+    "1 x Realtek 2.5Gb Ethernet",
+    "3 x Audio Jacks"
+  ],
+  "display_outputs": [
+    {
+      "id": "b054b7df-cedd-4fe3-b326-12de9a128336",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "ae66cad6-7ee1-4d12-80f1-f27742a1a333",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    },
+    {
+      "id": "0b405e11-fe1b-423b-8ef4-30e5cce487a0",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "ba160348-01f2-4062-88cb-ae236065e5da",
+          "resolution": {
+            "horizontalRes": 3,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "ASUS B760M-AYW PRO WIFI",
+    "manufacturer": "ASUS",
+    "series": "AYW",
+    "variant": "B760M-AYW PRO WIFI",
+    "releaseYear": 2023,
+    "manufacturer_color": "Black/Silver"
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/others/b760m-ayw-pro-wifi/techspec/"
+  },
+  "identifiers": {
+    "revision": "2026-12-05T20:12:13.614Z",
+    "identifiers": [],
+    "retailer_listings": [
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SIC6E1M4Z3323"
+      }
+    ]
+  }
 }

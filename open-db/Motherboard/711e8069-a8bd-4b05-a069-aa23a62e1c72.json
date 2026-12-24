@@ -1,15 +1,71 @@
 {
   "opendb_id": "711e8069-a8bd-4b05-a069-aa23a62e1c72",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM4",
+  "form_factor": "Micro ATX",
+  "chipset": "AMD B550",
   "memory": {
     "max": 64,
     "ram_type": "DDR4",
     "slots": 2
   },
+  "color": ["BLACK"],
+  "lighting": [],
+  "pcie_slots": [
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 16
+    },
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 1
+    }
+  ],
+  "m2_slots": [
+    {
+      "size": "2242-2260",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    }
+  ],
   "storage_devices": {
     "sata_6_gb_s": 0,
     "sata_3_gb_s": 0,
     "u2": 0
   },
+  "onboard_ethernet": [
+    {
+      "speed": "1 Gb/s",
+      "controller": "Realtek RTL8111H"
+    }
+  ],
   "usb_headers": {
     "usb_2_0": 2,
     "usb_3_2_gen_1": 1,
@@ -20,6 +76,9 @@
   "power_connectors": {
     "cpu_power": []
   },
+  "ecc_support": false,
+  "raid_support": true,
+  "back_connect_connectors": false,
   "bios_features": {
     "flashback": false,
     "clear_cmos": false
@@ -28,60 +87,254 @@
     "chipset": "Realtek",
     "channels": "7.1"
   },
+  "back_panel_ports": ["1 x 1 Gb/s Ports (Realtek RTL8111H)"],
   "metadata": {
     "name": "ASRock B550 M-HDV AM4 DDR4 Micro ATX",
     "manufacturer": "ASRock",
-    "part_numbers": ["B550M-HDV", "90-MXBDJ0-A0UAYZ"],
     "series": "B550",
     "variant": ""
   },
-  "socket": "AM4",
-  "form_factor": "Micro ATX",
-  "chipset": "AMD B550",
-  "color": ["BLACK"],
-  "pcie_slots": [
-    {
-      "gen": "4.0",
-      "quantity": 1,
-      "lanes": 16,
-      "_id": "69b3abe8fe073ff824ef7f9b"
-    },
-    {
-      "gen": "4.0",
-      "quantity": 1,
-      "lanes": 1,
-      "_id": "69b3abe8fe073ff824ef7f9c"
-    }
-  ],
-  "m2_slots": [
-    {
-      "size": "2242-2260",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3abe8fe073ff824ef7f9d"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3abe8fe073ff824ef7f9e"
-    }
-  ],
-  "onboard_ethernet": [
-    {
-      "speed": "1 Gb/s",
-      "controller": "Realtek RTL8111H",
-      "_id": "69b3abe8fe073ff824ef7f9f"
-    }
-  ],
-  "ecc_support": false,
-  "raid_support": true,
-  "back_connect_connectors": false,
-  "back_panel_ports": ["1 x 1 Gb/s Ports (Realtek RTL8111H)"],
-  "lighting": [],
-  "general_product_information": {
-    "amazon_sku": "B089W26FCB",
-    "newegg_sku": "N82E16813157953",
-    "walmart_sku": 533774559
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-11-15T17:06:33.225Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4710483931635",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90-MXBDJ0-A0UAYZ",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "B550M-HDV",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "4710483931635",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "1648316"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "1648316"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "1648316"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "1648316"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B089W26FCB"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B089W26FCB"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B089W26FCB"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B089W26FCB"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B089W26FCB"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B089W26FCB"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B089W26FCB"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B089W26FCB"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B089W26FCB"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B089W26FCB"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B089W26FCB"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B089W26FCB"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B089W26FCB"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B089W26FCB"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B089W26FCB"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55308195955070"
+      },
+      {
+        "source": "caseking",
+        "channel": "de",
+        "source_product_id": "MBAR-340"
+      },
+      {
+        "source": "caseking",
+        "channel": "es",
+        "source_product_id": "90-MXBDJ0-A0UAYZ"
+      },
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "MBD2869"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "2298964"
+      },
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "6466600"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2310-1ME"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "2298964"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "162826"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "347-0227"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "PB02AK38"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813157953"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813157953"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21862523"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21862523"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "2861101"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "2861101"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "2861101"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "2861101"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "248477"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202006100080"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "2298964"
+      },
+      {
+        "source": "slg-store",
+        "channel": "it",
+        "source_product_id": "5U9RB550M-HDV"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "533774559"
+      }
+    ]
   }
 }

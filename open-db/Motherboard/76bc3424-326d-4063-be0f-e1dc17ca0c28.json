@@ -1,62 +1,50 @@
 {
   "opendb_id": "76bc3424-326d-4063-be0f-e1dc17ca0c28",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "LGA 1700",
+  "form_factor": "ATX",
+  "chipset": "Intel B760",
   "memory": {
     "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
-  "storage_devices": {
-    "sata_6_gb_s": 4,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 1,
-    "usb_3_2_gen_1": 1,
-    "usb_3_2_gen_2": 1,
-    "usb_3_2_gen_2x2": 0,
-    "usb_4": 0
-  },
-  "fan_headers": {
-    "cpu_fan": 1,
-    "pump": 1,
-    "case_fan": 5
-  },
-  "rgb_headers": {
-    "argb_5v": 2,
-    "rgb_12v": 2
-  },
-  "front_panel_headers": {
-    "power_button": true,
-    "power_led": true,
-    "reset_button": true,
-    "hdd_led": true
-  },
-  "power_connectors": {
-    "cpu_power": ["8-pin", "8-pin"],
-    "main_power": "24-pin"
-  },
-  "bios_features": {
-    "flashback": true,
-    "clear_cmos": false
-  },
-  "audio": {
-    "chipset": "Realtek ALC897",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "ASRock B760 Pro RS LGA1700 DDR5 ATX",
-    "manufacturer": "ASRock",
-    "part_numbers": ["B760 Pro RS", "90-MXBKS0-A0UAYZ", "B760 PRO RS"],
-    "variant": "B760 RS",
-    "releaseYear": 2023,
-    "manufacturer_color": "Black/White",
-    "series": "Pro",
-    "last_manually_spec_verified_at": "2026-04-09T23:04:51.221Z"
-  },
-  "socket": "LGA 1700",
-  "form_factor": "ATX",
-  "chipset": "Intel B760",
   "color": ["GREY", "BLACK"],
+  "lighting": ["RGB", "ARGB"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -70,7 +58,7 @@
     },
     {
       "gen": "3.0",
-      "quantity": 1,
+      "quantity": 2,
       "lanes": 1
     }
   ],
@@ -89,17 +77,69 @@
       "size": "2260/2280",
       "key": "M",
       "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2230",
+      "key": "E",
+      "interface": "PCIe/CNVi"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 4,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "2.5 Gb/s",
       "controller": "Realtek"
     }
   ],
+  "wireless_networking": "None",
+  "usb_headers": {
+    "usb_2_0": 1,
+    "usb_3_2_gen_1": 1,
+    "usb_3_2_gen_2": 1,
+    "usb_3_2_gen_2x2": 0,
+    "usb_4": 0,
+    "usb_4_80g": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 5,
+    "pump": 1,
+    "cpu_opt": 0
+  },
+  "rgb_headers": {
+    "argb_5v": 2,
+    "rgb_12v": 2
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 0,
+    "thunderbolt": 1,
+    "com_port": 0
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
+  },
   "ecc_support": false,
   "raid_support": true,
   "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": false,
+    "clear_cmos": false
+  },
+  "audio": {
+    "chipset": "Realtek ALC897",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
     "1 x HDMI Port",
     "1 x DisplayPort 1.4",
@@ -110,10 +150,298 @@
     "1 x RJ-45 LAN Port",
     "HD Audio Jacks: Line in / Front Speaker / Microphone"
   ],
-  "lighting": [],
+  "display_outputs": [
+    {
+      "id": "4d3f1381-e527-4ed6-ad35-d674a88951b7",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "HDMI 2.1 TMDS Compatible",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "597bea92-dfd3-4e7f-a11b-e39df8dda4a6",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Maximum 4K at 60Hz. Requires a processor with integrated graphics."
+        }
+      ]
+    },
+    {
+      "id": "7bd3ffa8-e27d-40ae-807a-f489bd6dc5e8",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "6657eb99-1986-4013-9c9b-a8aaf04191fd",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "conditions": "Maximum 8K at 60Hz or 5K at 120Hz with DSC. Requires a processor with integrated graphics."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "ASROCK B760 PRO RS LGA1700 DDR5 ATX",
+    "manufacturer": "ASRock",
+    "series": "Pro",
+    "variant": "B760 RS",
+    "releaseYear": 2023,
+    "manufacturer_color": "Black / Silver",
+    "last_manually_spec_verified_at": "2026-04-09T23:04:51.221Z"
+  },
   "general_product_information": {
-    "amazon_sku": "B0BQWRCNT8",
-    "newegg_sku": "N82E16813162103",
-    "manufacturer_url": "https://www.asrock.com/mb/Intel/B760%20Pro%20RS/"
+    "manufacturer_url": "https://www.asrock.com/mb/Intel/B760%20Pro%20RS/#Specification"
+  },
+  "identifiers": {
+    "revision": "2026-12-05T21:13:45.314Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4710483942044",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4710483942044",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "1888721"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "1888721"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "1888721"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "1888721"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0BQWRCNT8"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0BQWRCNT8"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0BQWRCNT8"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0BQWRCNT8"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0BQWRCNT8"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0BQWRCNT8"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0BQWRCNT8"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0BQWRCNT8"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0BQWRCNT8"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0BQWRCNT8"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0BQWRCNT8"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0BQWRCNT8"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0BQWRCNT8"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0BQWRCNT8"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0BQWRCNT8"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "57013268283774"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "B760 PRO RS"
+      },
+      {
+        "source": "caseking",
+        "channel": "de",
+        "source_product_id": "MBAR-440"
+      },
+      {
+        "source": "caseking",
+        "channel": "es",
+        "source_product_id": "90-MXBKS0-A0UAYZ"
+      },
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "MBD3435"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "2873136"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2310-1KT"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "2873136"
+      },
+      {
+        "source": "globaldata",
+        "channel": "pt",
+        "source_product_id": "90-MXBKS0-A0UAYZ"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "189479"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "B760 PRO RS"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "347-0376"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "PB01AK22"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813162103"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813162103"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21263718"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21263718"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3146566"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3146566"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3146566"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3146566"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "331595"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202212080068"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "2873136"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "2785736503"
+      }
+    ]
   }
 }

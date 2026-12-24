@@ -1,5 +1,24 @@
 {
   "opendb_id": "39d3ada7-c546-4c78-ad41-8dd62157a625",
+  "weight": 982,
+  "chipset_manufacturer": "NVIDIA",
+  "chipset": "GeForce RTX 4070 SUPER",
+  "core_count": 7168,
+  "core_base_clock": 1980,
+  "core_boost_clock": 2490,
+  "memory": 12,
+  "memory_type": "GDDR6X",
+  "effective_memory_clock": 1313,
+  "memory_bus": 192,
+  "tdp": 220,
+  "interface": "PCIe 4.0 x16",
+  "frame_sync": "G-Sync",
+  "color": ["BLACK", "RED"],
+  "lighting": ["ARGB"],
+  "length": 307,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2,
+  "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 0,
@@ -7,7 +26,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -15,30 +34,46 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "7066fb2d-4830-4ad4-ad8b-7f0d9f486e4a",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1a",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "dcce015d-b56b-430a-8e9a-e9b9bfafb1c2",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    }
+  ],
   "metadata": {
     "name": "MSI GeForce RTX 4070 SUPER GAMING SLIM MLG 12GB GDDR6X Black Red",
     "manufacturer": "MSI",
-    "part_numbers": [
-      "GeForce RTX 4070 SUPER 12G GAMING SLIM MLGRTX 4070 SUPER 12G GAMING SLIM MLG"
-    ],
-    "series": "GeForce RTX 4070 SUPER",
-    "variant": "MSI"
+    "series": "GAMING SLIM",
+    "variant": "MLG",
+    "releaseYear": 2024,
+    "manufacturer_color": "Black / Red"
   },
-  "chipset_manufacturer": "NVIDIA",
-  "chipset": "GeForce RTX 4070 SUPER",
-  "memory": 12,
-  "memory_type": "GDDR6X",
-  "core_base_clock": 1980,
-  "core_boost_clock": 2490,
-  "effective_memory_clock": 21000,
-  "memory_bus": 0,
-  "interface": "PCIe x16",
-  "color": ["BLACK", "RED"],
-  "length": 307,
-  "tdp": 220,
-  "total_slot_width": 2,
-  "cooling": "3 Fans",
-  "core_count": 7168,
-  "lighting": [],
-  "general_product_information": {}
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4070-SUPER-12G-GAMING-SLIM-MLG"
+  },
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "GeForce RTX 4070 SUPER 12G GAMING SLIM MLGRTX 4070 SUPER 12G GAMING SLIM MLG",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
+  }
 }

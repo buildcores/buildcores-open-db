@@ -1,15 +1,100 @@
 {
   "opendb_id": "575a8ec3-f798-42ab-bb6e-b452e866f6e8",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "LGA 1851",
+  "form_factor": "ATX",
+  "chipset": "Intel B860",
   "memory": {
     "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
+  "color": ["WHITE", "GREY"],
+  "lighting": [],
+  "pcie_slots": [
+    {
+      "gen": "4.0",
+      "quantity": 3,
+      "lanes": 16
+    }
+  ],
+  "m2_slots": [
+    {
+      "size": "2580-25110",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2280-22110",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2280-22110",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    }
+  ],
   "storage_devices": {
     "sata_6_gb_s": 0,
     "sata_3_gb_s": 0,
     "u2": 0
   },
+  "onboard_ethernet": [
+    {
+      "speed": "2.5 Gb/s",
+      "controller": "Realtek"
+    }
+  ],
   "usb_headers": {
     "usb_2_0": 2,
     "usb_3_2_gen_1": 1,
@@ -20,6 +105,9 @@
   "power_connectors": {
     "cpu_power": []
   },
+  "ecc_support": false,
+  "raid_support": true,
+  "back_connect_connectors": false,
   "bios_features": {
     "flashback": false,
     "clear_cmos": false
@@ -28,78 +116,159 @@
     "chipset": "Realtek",
     "channels": "7.1"
   },
+  "back_panel_ports": ["1 x 2.5 Gb/s Ports (Realtek)"],
   "metadata": {
     "name": "Gigabyte B860 AORUS ELITE WIFI7 ICE DDR5 ATX",
     "manufacturer": "Gigabyte",
-    "part_numbers": ["B860 AORUS ELITE WIFI7 ICE", "B860 A ELITE WF7 ICE"],
     "series": "B860",
     "variant": ""
   },
-  "socket": "LGA 1851",
-  "form_factor": "ATX",
-  "chipset": "Intel B860",
-  "color": ["WHITE", "GREY"],
-  "pcie_slots": [
-    {
-      "gen": "4.0",
-      "quantity": 3,
-      "lanes": 16,
-      "_id": "69b3abca4fd4af70a349d57b"
-    }
-  ],
-  "m2_slots": [
-    {
-      "size": "2580-25110",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3abca4fd4af70a349d57c"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3abca4fd4af70a349d57d"
-    },
-    {
-      "size": "2280-22110",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3abca4fd4af70a349d57e"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3abca4fd4af70a349d57f"
-    },
-    {
-      "size": "2280-22110",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3abca4fd4af70a349d580"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4",
-      "_id": "69b3abca4fd4af70a349d581"
-    }
-  ],
-  "onboard_ethernet": [
-    {
-      "speed": "2.5 Gb/s",
-      "controller": "Realtek",
-      "_id": "69b3abca4fd4af70a349d582"
-    }
-  ],
-  "ecc_support": false,
-  "raid_support": true,
-  "back_connect_connectors": false,
-  "back_panel_ports": ["1 x 2.5 Gb/s Ports (Realtek)"],
-  "lighting": [],
-  "general_product_information": {
-    "amazon_sku": "B0DQLH4ZTR",
-    "newegg_sku": "N82E16813145553",
-    "walmart_sku": 15073469777
+  "general_product_information": {},
+  "identifiers": {
+    "revision": "2026-12-17T16:12:57.107Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0889523046289",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4719331866846",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "B860 A ELITE WF7 ICE",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "B860 AORUS ELITE WIFI7 ICE",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "889523046289",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0DQLH4ZTR"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0DQLH4ZTR"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0DQLH4ZTR"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0DQLH4ZTR"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0DQLH4ZTR"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0DQLH4ZTR"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0DQLH4ZTR"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0DQLH4ZTR"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0DQLH4ZTR"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0DQLH4ZTR"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0DQLH4ZTR"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0DQLH4ZTR"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0DQLH4ZTR"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0DQLH4ZTR"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0DQLH4ZTR"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "GIB860AEWF7I"
+      },
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "MBD3826"
+      },
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "21881796"
+      },
+      {
+        "source": "gigantec",
+        "channel": "es",
+        "source_product_id": "29945"
+      },
+      {
+        "source": "mwave",
+        "channel": "au",
+        "source_product_id": "AC81413"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813145553"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813145553"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "15073469777"
+      }
+    ]
   }
 }

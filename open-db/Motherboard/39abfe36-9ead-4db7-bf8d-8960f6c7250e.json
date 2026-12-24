@@ -1,26 +1,104 @@
 {
   "opendb_id": "39abfe36-9ead-4db7-bf8d-8960f6c7250e",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM4",
+  "form_factor": "Micro ATX",
+  "chipset": "AMD B550",
   "memory": {
     "max": 128,
     "ram_type": "DDR4",
     "slots": 4
   },
+  "color": ["BLACK", "WHITE"],
+  "lighting": ["ARGB", "RGB"],
+  "pcie_slots": [
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 16
+    },
+    {
+      "gen": "3.0",
+      "quantity": 1,
+      "lanes": 4
+    },
+    {
+      "gen": "3.0",
+      "quantity": 2,
+      "lanes": 1
+    }
+  ],
+  "m2_slots": [
+    {
+      "size": "2242/2260/2280/22110",
+      "key": "M",
+      "interface": "PCIe 4.0/3.0 x4 and SATA"
+    },
+    {
+      "size": "2242/2260/2280",
+      "key": "M",
+      "interface": "PCIe 3.0 x4 and SATA"
+    }
+  ],
   "storage_devices": {
     "sata_6_gb_s": 4,
     "sata_3_gb_s": 0,
     "u2": 0
   },
+  "onboard_ethernet": [
+    {
+      "speed": "1 Gb/s",
+      "controller": "Realtek RTL8111H"
+    }
+  ],
+  "wireless_networking": "None",
   "usb_headers": {
     "usb_2_0": 2,
     "usb_3_2_gen_1": 1,
     "usb_3_2_gen_2": 0,
     "usb_3_2_gen_2x2": 0,
-    "usb_4": 0
+    "usb_4": 0,
+    "usb_4_80g": 0
   },
   "fan_headers": {
-    "cpu_opt": 1,
+    "cpu_fan": 1,
     "case_fan": 2,
-    "cpu_fan": 1
+    "pump": 0,
+    "cpu_opt": 1
   },
   "rgb_headers": {
     "argb_5v": 1,
@@ -33,66 +111,25 @@
     "hdd_led": true
   },
   "other_headers": {
+    "temperature_sensor": 0,
+    "thunderbolt": 0,
     "com_port": 1
   },
   "power_connectors": {
-    "cpu_power": ["8-pin"],
-    "main_power": "24-pin"
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin"]
   },
+  "ecc_support": true,
+  "raid_support": true,
+  "back_connect_connectors": false,
   "bios_features": {
-    "flashback": true,
+    "flashback": false,
     "clear_cmos": false
   },
   "audio": {
-    "chipset": "Realtek ALC887",
+    "chipset": "Realtek ALC887/8977",
     "channels": "7.1"
   },
-  "metadata": {
-    "name": "ASUS PRIME B550M-A",
-    "manufacturer": "ASUS",
-    "part_numbers": ["PRIME B550M-A", "90MB14I0-M0EAY0"],
-    "series": "PRIME",
-    "variant": "B550M-A",
-    "manufacturer_color": "Black/Silver",
-    "releaseYear": 2020
-  },
-  "socket": "AM4",
-  "form_factor": "Micro ATX",
-  "chipset": "AMD B550",
-  "color": ["BLACK", "WHITE"],
-  "pcie_slots": [
-    {
-      "gen": "4.0",
-      "quantity": 1,
-      "lanes": 16
-    },
-    {
-      "gen": "3.0",
-      "quantity": 2,
-      "lanes": 1
-    }
-  ],
-  "m2_slots": [
-    {
-      "size": "2242/2260/2280/22110",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2242/2260/2280/22110",
-      "key": "M",
-      "interface": "PCIe 3.0 x4"
-    }
-  ],
-  "onboard_ethernet": [
-    {
-      "speed": "1 Gb/s",
-      "controller": "Realtek RTL8111H"
-    }
-  ],
-  "ecc_support": false,
-  "raid_support": true,
-  "back_connect_connectors": false,
   "back_panel_ports": [
     "2 x USB 3.2 Gen 2 ports (2 x Type-A)",
     "4 x USB 3.2 Gen 1 ports (4 x Type-A)",
@@ -103,10 +140,305 @@
     "3 x Audio jacks",
     "1 x PS/2 Keyboard/Mouse combo port"
   ],
-  "lighting": ["None"],
+  "display_outputs": [
+    {
+      "id": "420a8867-ef67-4171-a2fc-1ed67339d5ad",
+      "connector": "vga",
+      "count": 1,
+      "video_signal": "vga",
+      "transport": "native",
+      "graphics_route": "integrated"
+    },
+    {
+      "id": "49b86fdb-ee97-4741-997f-b67c9d05d549",
+      "connector": "dvi_d",
+      "count": 1,
+      "transport": "native",
+      "graphics_route": "integrated"
+    },
+    {
+      "id": "bda67f20-e120-4c4e-bfa7-c6f771f00fb7",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "04a1fc08-2425-41cd-95de-1e70bdd4dd86",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires compatible Ryzen processor with integrated graphics"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "ASUS PRIME B550M-A AM4 DDR4 mATX",
+    "manufacturer": "ASUS",
+    "series": "PRIME",
+    "variant": "B550M-A",
+    "releaseYear": 2020,
+    "manufacturer_color": "Black / Silver"
+  },
   "general_product_information": {
-    "amazon_sku": "B089HDHVV6",
-    "walmart_sku": 2268532176,
-    "manufacturer_url": "https://www.asus.com/supportonly/prime%20b550m-a/helpdesk_manual/"
+    "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b550m-a/techspec/"
+  },
+  "identifiers": {
+    "revision": "2026-12-05T20:11:13.054Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0192876755525",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4718017755528",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4718017755528",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "192876755525",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "1647964"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "1647964"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "1647964"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "1647964"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B089HDHVV6"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B089HDHVV6"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B089HDHVV6"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B089HDHVV6"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B089HDHVV6"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B089HDHVV6"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B089HDHVV6"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B089HDHVV6"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B089HDHVV6"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B089HDHVV6"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B089HDHVV6"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B089HDHVV6"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B089HDHVV6"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B089HDHVV6"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B089HDHVV6"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "56788473839998"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "90MB14I0-M0EAY0"
+      },
+      {
+        "source": "caseking",
+        "channel": "es",
+        "source_product_id": "90MB14I0-M0EAY0"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "2295506"
+      },
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "6383584"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2301-9T2"
+      },
+      {
+        "source": "fnac",
+        "channel": "fr",
+        "source_product_id": "1-21856427"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "2295506"
+      },
+      {
+        "source": "gigantec",
+        "channel": "es",
+        "source_product_id": "34338"
+      },
+      {
+        "source": "globaldata",
+        "channel": "pt",
+        "source_product_id": "90MB14I0-M0EAY0"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "162766"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "90MB14I0-M0EAY0"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "194-0408"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "PB02AS82"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "MB-6F4-AS"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21001854"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21001854"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "2858694"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "2858694"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "2858694"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "2858694"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "246216"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202005250074"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "2295506"
+      },
+      {
+        "source": "slg-store",
+        "channel": "it",
+        "source_product_id": "2C9GEARTIC0016814"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "2268532176"
+      }
+    ]
   }
 }

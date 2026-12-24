@@ -1,55 +1,48 @@
 {
   "opendb_id": "aeee49c9-c63c-45fa-b468-43c55571b4ed",
-  "memory": {
-    "ram_type": "DDR5",
-    "slots": 4,
-    "max": 256
-  },
-  "storage_devices": {
-    "sata_6_gb_s": 4
-  },
-  "usb_headers": {
-    "usb_2_0": 3,
-    "usb_3_2_gen_1": 2,
-    "usb_3_2_gen_2": 1
-  },
-  "fan_headers": {
-    "cpu_fan": 1,
-    "pump": 1,
-    "case_fan": 6
-  },
-  "rgb_headers": {
-    "argb_5v": 3,
-    "rgb_12v": 1
-  },
-  "front_panel_headers": {
-    "power_button": true,
-    "reset_button": true,
-    "power_led": true,
-    "hdd_led": true
-  },
-  "power_connectors": {
-    "cpu_power": ["8-pin"],
-    "main_power": "24-pin"
-  },
-  "bios_features": {
-    "clear_cmos": true,
-    "flashback": true
-  },
-  "audio": {
-    "chipset": "Realtek ALC897",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "MSI MAG X870E GAMING PLUS MAX WIFI",
-    "variant": "GAMING PLUS MAX WIFI",
-    "manufacturer_color": "White",
-    "part_numbers": ["MAG X870E GAMING PLUS MAX WIFI"],
-    "manufacturer": "MSI",
-    "releaseYear": 2025
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
   },
   "socket": "AM5",
   "form_factor": "ATX",
+  "chipset": "AMD X870E",
+  "memory": {
+    "max": 256,
+    "ram_type": "DDR5",
+    "slots": 4
+  },
   "color": ["WHITE"],
   "lighting": ["None"],
   "pcie_slots": [
@@ -64,6 +57,11 @@
       "lanes": 8
     },
     {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 4
+    },
+    {
       "gen": "3.0",
       "quantity": 2,
       "lanes": 1
@@ -71,27 +69,65 @@
   ],
   "m2_slots": [
     {
-      "size": "2260/ 2280",
+      "size": "2280/2260",
       "key": "M",
       "interface": "PCIe 5.0 x4"
     },
     {
-      "size": "2260/ 2280",
+      "size": "2280/2260",
       "key": "M",
       "interface": "PCIe 4.0 x4"
     },
     {
-      "size": "2280/ 22110",
+      "size": "22110/2280",
       "key": "M",
       "interface": "PCIe 4.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 4
+  },
   "onboard_ethernet": [
     {
       "speed": "5 Gb/s",
-      "controller": "Realtek"
+      "controller": "Realtek 8126"
     }
   ],
+  "wireless_networking": "Wi-Fi 7",
+  "usb_headers": {
+    "usb_2_0": 3,
+    "usb_3_2_gen_1": 2
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 6,
+    "pump": 1
+  },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 1
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
+  },
+  "ecc_support": false,
+  "raid_support": true,
+  "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": true
+  },
+  "audio": {
+    "chipset": "Realtek ALC897",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
     "1x Clear CMOS button",
     "1x Flash BIOS button",
@@ -106,16 +142,311 @@
     "2x Wi-Fi Antenna connectors",
     "3x audio jacks"
   ],
-  "chipset": "AMD X870E",
-  "ecc_support": false,
-  "back_connect_connectors": false,
-  "raid_support": true,
-  "wireless_networking": "Wi-Fi 7 Bluetooth 5.4",
+  "display_outputs": [
+    {
+      "id": "0c2282fd-9106-4f4c-b501-c0e8372112ca",
+      "connector": "usb_c",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "usb4",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "a5ad7ec2-5190-41c8-bd2b-150e44729413",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires processor with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "88ed10b7-a56a-4fc2-9875-41cffd5d0987",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "54139458-de65-4ff6-804e-3eb15d8b5043",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires processor with integrated graphics"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "MSI MAG X870E GAMING PLUS MAX WIFI",
+    "manufacturer": "MSI",
+    "series": "MAG",
+    "variant": "X870E GAMING PLUS MAX WIFI",
+    "releaseYear": 2025,
+    "manufacturer_color": "White"
+  },
   "general_product_information": {
-    "amazon_sku": "B0GKQMNGWP",
-    "newegg_sku": "N82E16813144740",
-    "bestbuy_sku": 12707292,
-    "walmart_sku": 19606917647,
-    "ibuypower_sku": "32313"
+    "manufacturer_url": "https://www.msi.com/Motherboard/MAG-X870E-GAMING-PLUS-MAX-WIFI/Specification"
+  },
+  "identifiers": {
+    "revision": "2026-12-05T20:19:28.259Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0824142448571",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0824142448571",
+        "region": "us"
+      },
+      {
+        "type": "ean",
+        "value": "4711377406727",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MAG X870E GAMING PLUS MAX WIFI",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142448571",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142448571",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100198553"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100198553"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100198553"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100198553"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0GKQMNGWP"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0GKQMNGWP"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0GKQMNGWP"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0GKQMNGWP"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0GKQMNGWP"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0GKQMNGWP"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0GKQMNGWP"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0GKQMNGWP"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0GKQMNGWP"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0GKQMNGWP"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0GKQMNGWP"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0GKQMNGWP"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0GKQMNGWP"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0GKQMNGWP"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0GKQMNGWP"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "57745042932094"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "12707292"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "MSMX870EGPMW"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "MAG X870E GAMING PLUS MAX WIFI"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3685336"
+      },
+      {
+        "source": "computer-orbit",
+        "channel": "uk",
+        "source_product_id": "MAG X870E GAMING PLUS MAX WIFI"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3685336"
+      },
+      {
+        "source": "ibuypower",
+        "channel": "us",
+        "source_product_id": "32313"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "MAG X870E GAMING PLUS MAX WIFI"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "PB02MS167"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813144740"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813144740"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "MOT-MSI-08564"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21965669"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21965669"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3488398"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3488398"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3488398"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3488398"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "462577"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202604200033"
+      },
+      {
+        "source": "scan-computer",
+        "channel": "uk",
+        "source_product_id": "172396"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3685336"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "19606917647"
+      }
+    ]
   }
 }

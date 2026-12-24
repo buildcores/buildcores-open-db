@@ -1,33 +1,365 @@
 {
   "opendb_id": "44b211fc-c955-4963-aa3b-13536763ae04",
+  "screen_size": 27,
   "resolution": {
     "horizontalRes": 3840,
     "verticalRes": 2160
   },
+  "refresh_rate": 120,
+  "panel_type": "IPS",
+  "response_time": 8,
+  "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
+  "viewing_angle": "178°/178°",
+  "aspect_ratio": "16:9",
+  "video_outputs": {
+    "hdmi_2_1": 2,
+    "usb_c": 2
+  },
+  "connectors": "2x HDMI 2.1 inputs (HDCP 1.4 and HDCP 2.3; support up to 3840 × 2160 at 120 Hz, FRL, HDR, and VRR); 1x USB-C 5 Gbps upstream port (DisplayPort 1.4 Alt Mode, video and data, Power Delivery up to 65 W); 1x USB-A 5 Gbps downstream port with Battery Charging 1.2; 1x USB-C 5 Gbps downstream port (Power Delivery up to 15 W); 1x USB-A 5 Gbps downstream port; built-in speakers; power connector; security-lock slot; stand-lock.",
+  "display_inputs": [
+    {
+      "id": "8ef93d7b-ed4d-44e9-bc7c-31aada612363",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "connector_label": "HDCP 1.4 and HDCP 2.3",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "15050d59-1c4d-4b05-9396-14fd3a8790b0",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "dsc": "not_required",
+          "hdr": "supported",
+          "conditions": "HDMI input supports up to 3840 × 2160 at 120 Hz, FRL, HDR, and VRR."
+        }
+      ]
+    },
+    {
+      "id": "13a0d857-3930-49ff-a56e-75f937b50057",
+      "connector": "usb_c",
+      "count": 1,
+      "version_label": "USB-C 5 Gbps, DisplayPort 1.4 Alt Mode",
+      "video_signal": "displayport",
+      "transport": "dp_alt_mode",
+      "connector_label": "USB data; Power Delivery up to 65 W",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "58c7b449-1e08-4df0-b5cb-0c898bfc719e",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "dsc": "not_required",
+          "hdr": "supported",
+          "conditions": "USB-C upstream video input; DisplayPort 1.4 Alt Mode supports up to 3840 × 2160 at 120 Hz."
+        }
+      ]
+    }
+  ],
+  "vesa_mounting": {
+    "support": "yes",
+    "options": [
+      {
+        "id": "867bf836-1f51-43a4-ab28-02b0ca923356",
+        "pattern": "100x100",
+        "mounted_weight_kg": 4.85,
+        "installation": "separate_manufacturer_attachment",
+        "attachment": {
+          "hardware_description": "100 × 100 mm VESA mounting holes behind the VESA cover; wall-mount kit sold separately"
+        }
+      }
+    ]
+  },
+  "dimensions_with_stand_mm": {
+    "width": 611.54,
+    "height_min": 388.63,
+    "height_max": 518.63,
+    "depth": 200.4
+  },
+  "dimensions_without_stand_mm": {
+    "width": 611.54,
+    "height": 355.98,
+    "depth": 60
+  },
+  "weight": {
+    "with_stand_kg": 6.71,
+    "without_stand_kg": 4.85
+  },
+  "power_consumption": {
+    "typical_w": 25.2,
+    "manufacturer_max_w": 180,
+    "note": "On-mode power consumption is 25.2 W. Maximum power consumption is 180 W at maximum brightness and contrast with maximum power loading on all USB ports; this includes USB power delivery and peripheral loads. Standby: 0.4 W; off mode: 0.3 W. AC input: 100–240 V, 50/60 Hz, 2.3 A typical."
+  },
+  "max_brightness": 350,
+  "hdr": "HDR10 support; HDR signal input supported. Not VESA DisplayHDR certified.",
+  "adaptive_sync": "FreeSync",
   "metadata": {
     "name": "Dell S2725QC 27\" 4K 120Hz IPS Monitor",
     "manufacturer": "Dell",
-    "part_numbers": ["S2725QC", "W2FG2", "210-BRNC", "s2725qcsap"],
     "series": "",
     "variant": "",
     "releaseYear": 2025,
     "manufacturer_color": "Black"
   },
-  "screen_size": 27,
-  "refresh_rate": 120,
-  "panel_type": "IPS",
-  "response_time": 4,
-  "color": ["BLACK"],
-  "viewing_angle": "178° H x 178° V",
-  "aspect_ratio": "16:9",
-  "connectors": "2 x HDMI 2.1                                                    1 x USB Type-C 3.2 Gen 1",
-  "max_brightness": 350,
-  "hdr": "",
-  "adaptive_sync": "FreeSync Premium",
-  "lighting": ["None"],
   "general_product_information": {
-    "amazon_sku": "B0F1GFD44G",
-    "bestbuy_sku": 6619486,
-    "walmart_sku": 15223174578
+    "manufacturer_url": "https://www.dell.com/en-us/shop/monitors/apd/dell-27-plus-4k-usb-c-monitor-s2725qc/s2725qc_monitor/-"
+  },
+  "identifiers": {
+    "revision": "2026-10-28T03:43:17.049Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0884116485124",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0884116485124",
+        "region": "us"
+      },
+      {
+        "type": "ean",
+        "value": "5397184962367",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "210-BRNC",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "S2725QC",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "S2725QC",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "s2725qcsap",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "W2FG2",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "W2FG2",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "884116485124",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "884116485124",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100153607"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100153607"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100153607"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100153607"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0F1GFD44G"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0F1GFD44G"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0F1GFD44G"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0F1GFD44G"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0F1GFD44G"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0F1GFD44G"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0F1GFD44G"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0F1GFD44G"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0F1GFD44G"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0F1GFD44G"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0F1GFD44G"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0F1GFD44G"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0F1GFD44G"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0F1GFD44G"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0F1GFD44G"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "56073786065278"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6619486"
+      },
+      {
+        "source": "caseking",
+        "channel": "es",
+        "source_product_id": "DELL-S2725QC"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3450304"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "6137-033"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3450304"
+      },
+      {
+        "source": "globaldata",
+        "channel": "pt",
+        "source_product_id": "DELL-S2725QC"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21807946"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21807946"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3365108"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3365108"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3365108"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3365108"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "408541"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "MKR00012297214"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3450304"
+      },
+      {
+        "source": "slg-store",
+        "channel": "it",
+        "source_product_id": "7S1PDELL-S2725QC"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "15223174578"
+      }
+    ]
   }
 }

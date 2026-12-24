@@ -1,66 +1,50 @@
 {
   "opendb_id": "6275ae83-7697-4f90-9d82-ff1328b302bb",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM5",
+  "form_factor": "ATX",
+  "chipset": "AMD X870E",
   "memory": {
     "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
-  "storage_devices": {
-    "sata_6_gb_s": 2,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 2,
-    "usb_3_2_gen_1": 2,
-    "usb_3_2_gen_2": 0,
-    "usb_3_2_gen_2x2": 1,
-    "usb_4": 0
-  },
-  "fan_headers": {
-    "cpu_fan": 1,
-    "pump": 1,
-    "case_fan": 4,
-    "cpu_opt": 1
-  },
-  "rgb_headers": {
-    "argb_5v": 4,
-    "rgb_12v": 1
-  },
-  "front_panel_headers": {
-    "power_button": true,
-    "power_led": true,
-    "reset_button": true,
-    "hdd_led": true
-  },
-  "other_headers": {
-    "temperature_sensor": 2
-  },
-  "power_connectors": {
-    "cpu_power": ["8-pin", "8-pin"],
-    "main_power": "24-pin"
-  },
-  "bios_features": {
-    "flashback": true,
-    "clear_cmos": true
-  },
-  "audio": {
-    "chipset": "Realtek ALC1220",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "Gigabyte X870E AORUS MASTER X3D ICE AM5 DDR5 ATX",
-    "manufacturer": "Gigabyte",
-    "part_numbers": ["X870E AORUS MASTER X3D ICE", "X870E A MASTER X3D ICE"],
-    "variant": "X870E MASTER X3D ICE",
-    "series": "AORUS",
-    "manufacturer_color": "White",
-    "last_manually_spec_verified_at": "2025-12-16T13:10:34.827Z"
-  },
-  "socket": "AM5",
-  "form_factor": "ATX",
-  "chipset": "AMD X870E",
   "color": ["WHITE"],
+  "lighting": ["ARGB", "RGB"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -80,7 +64,7 @@
   ],
   "m2_slots": [
     {
-      "size": "2580/2280",
+      "size": "2280/2580",
       "key": "M",
       "interface": "PCIe 5.0 x4"
     },
@@ -105,15 +89,66 @@
       "interface": "PCIe 4.0 x2"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 2,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "5 Gb/s",
       "controller": "Realtek"
+    },
+    {
+      "speed": "10 Gb/s",
+      "controller": "Realtek"
     }
   ],
+  "wireless_networking": "Wi-Fi 7",
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 2,
+    "usb_3_2_gen_2": 0,
+    "usb_3_2_gen_2x2": 1,
+    "usb_4": 0,
+    "usb_4_80g": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 4,
+    "pump": 1,
+    "cpu_opt": 0
+  },
+  "rgb_headers": {
+    "argb_5v": 4,
+    "rgb_12v": 1
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 2,
+    "thunderbolt": 0,
+    "com_port": 0
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
+  },
   "ecc_support": false,
   "raid_support": true,
   "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": true
+  },
+  "audio": {
+    "chipset": "Realtek ALC1220",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
     "1 x Q-Flash Plus button",
     "1 x Clear CMOS button",
@@ -129,13 +164,349 @@
     "2 x audio jacks",
     "1 x optical S/PDIF Out connector"
   ],
-  "wireless_networking": "Wi-Fi 7 Bluetooth 5.4",
-  "lighting": [],
+  "display_outputs": [
+    {
+      "id": "b946b1ba-bfb2-465e-b7cf-d807abb4cac7",
+      "connector": "usb_c",
+      "count": 2,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "usb4",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "4aa90d87-8025-41a4-8796-3f7278900d81",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 240,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Requires compatible CPU with integrated AMD Radeon Graphics"
+        }
+      ]
+    },
+    {
+      "id": "8c779cf7-bc49-4f30-9950-fac25f54a298",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "49278fa4-d1c3-4cd5-89e0-c456694d83d2",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Requires compatible CPU with integrated AMD Radeon Graphics"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "Gigabyte X870E AORUS MASTER X3D ICE AM5 DDR5 ATX",
+    "manufacturer": "Gigabyte",
+    "series": "AORUS",
+    "variant": "X870E MASTER X3D ICE",
+    "releaseYear": 2025,
+    "manufacturer_color": "White",
+    "last_manually_spec_verified_at": "2025-12-16T13:10:34.827Z"
+  },
   "general_product_information": {
-    "amazon_sku": "B0FRV8M4D3",
-    "newegg_sku": "N82E16813145593",
-    "bestbuy_sku": 11334719,
-    "walmart_sku": 17980103665,
-    "manufacturer_url": "https://www.gigabyte.com/Motherboard/X870E-AORUS-MASTER-X3D-ICE/sp"
+    "manufacturer_url": "https://www.gigabyte.com/ph/Motherboard/X870E-AORUS-MASTER-X3D-ICE/sp"
+  },
+  "identifiers": {
+    "revision": "2026-11-26T09:05:13.634Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0889523053089",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0889523053089",
+        "region": "us"
+      },
+      {
+        "type": "ean",
+        "value": "4719331876517",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "X870E A MASTER X3D ICE",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "X870E AORUS MASTER X3D ICE",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "X870E AORUS MASTER X3D ICE",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "889523053089",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "889523053089",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100162099"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100162099"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100162099"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100162099"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0FRV8M4D3"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0FRV8M4D3"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0FRV8M4D3"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0FRV8M4D3"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0FRV8M4D3"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0FRV8M4D3"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0FRV8M4D3"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0FRV8M4D3"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0FRV8M4D3"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0FRV8M4D3"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0FRV8M4D3"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0FRV8M4D3"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0FRV8M4D3"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0FRV8M4D3"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0FRV8M4D3"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "56873024487806"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "11334719"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "X870E AORUS MASTER X3D ICE"
+      },
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "MBD3992"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3590706"
+      },
+      {
+        "source": "computer-orbit",
+        "channel": "uk",
+        "source_product_id": "X870E AORUS MASTER X3D ICE"
+      },
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "24849077"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2305-8RK"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3590706"
+      },
+      {
+        "source": "gigantec",
+        "channel": "es",
+        "source_product_id": "34358"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "213397"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "X870E AORUS MASTER X3D ICE"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3588805"
+      },
+      {
+        "source": "mwave",
+        "channel": "au",
+        "source_product_id": "AC89415"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "PB02GB174"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813145593"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813145593"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "MOT-GIG-07208"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21835466"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21835466"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3437012"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3437012"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3437012"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3437012"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "412742"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202512050097"
+      },
+      {
+        "source": "scan-computer",
+        "channel": "uk",
+        "source_product_id": "174365"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3590706"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "17980103665"
+      }
+    ]
   }
 }

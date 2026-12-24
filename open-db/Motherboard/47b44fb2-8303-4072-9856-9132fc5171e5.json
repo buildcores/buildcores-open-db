@@ -1,58 +1,50 @@
 {
   "opendb_id": "47b44fb2-8303-4072-9856-9132fc5171e5",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "LGA 1700",
+  "form_factor": "ATX",
+  "chipset": "Intel Z690",
   "memory": {
     "max": 128,
     "ram_type": "DDR4",
     "slots": 4
   },
-  "storage_devices": {
-    "sata_6_gb_s": 6,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 2,
-    "usb_3_2_gen_1": 1,
-    "usb_3_2_gen_2": 1,
-    "usb_3_2_gen_2x2": 0,
-    "usb_4": 0
-  },
-  "fan_headers": {
-    "case_fan": 3,
-    "cpu_fan": 1,
-    "cpu_opt": 1,
-    "pump": 1
-  },
-  "rgb_headers": {
-    "argb_5v": 2,
-    "rgb_12v": 2
-  },
-  "other_headers": {
-    "thunderbolt": 2
-  },
-  "power_connectors": {
-    "cpu_power": ["8-pin", "4-pin"],
-    "main_power": "24-pin"
-  },
-  "bios_features": {
-    "flashback": true,
-    "clear_cmos": false
-  },
-  "audio": {
-    "chipset": "Realtek ALC1220-VB",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "Gigabyte Z690 AORUS ELITE DDR4 (rev. 1.x)",
-    "manufacturer": "Gigabyte",
-    "part_numbers": ["Z690 AORUS ELITE DDR4", "Z690AORUSELITEDDR4"],
-    "variant": "",
-    "series": "Z690"
-  },
-  "socket": "LGA 1700",
-  "form_factor": "ATX",
-  "chipset": "Intel Z690",
   "color": ["BLACK", "GREY"],
+  "lighting": ["RGB", "ARGB"],
   "pcie_slots": [
     {
       "gen": "5.0",
@@ -87,15 +79,56 @@
       "interface": "PCIe 4.0 x4/x2"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 6,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "2.5 Gb/s",
       "controller": "Realtek 2.5GbE LAN chip"
     }
   ],
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 1,
+    "usb_3_2_gen_2x2": 0,
+    "usb_4": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 3,
+    "pump": 2
+  },
+  "rgb_headers": {
+    "argb_5v": 2,
+    "rgb_12v": 2
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "thunderbolt": 2
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "4-pin"]
+  },
   "ecc_support": false,
   "raid_support": true,
   "back_connect_connectors": false,
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": false
+  },
+  "audio": {
+    "chipset": "Realtek ALC1220-VB",
+    "channels": "7.1"
+  },
   "back_panel_ports": [
     "1 x USB Type-C port, with USB 3.2 Gen 2x2 support",
     "2 x USB 3.2 Gen 2 Type-A ports",
@@ -107,9 +140,171 @@
     "1 x optical S/PDIF Out connector",
     "2 x audio jacks"
   ],
-  "lighting": [],
+  "display_outputs": [
+    {
+      "id": "82ab197d-d622-4a70-9314-1b13c62a9c0f",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "HDMI 2.1 TMDS Compatible",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "eb143ba1-09bb-4bfb-a663-e97aacb935ad",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Maximum 4096 × 2160 at 60Hz. HDCP 2.3 supported. Requires a processor with integrated graphics."
+        }
+      ]
+    },
+    {
+      "id": "e56efa92-1d59-497d-9fcf-7609180d0a5b",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "DisplayPort 1.2",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "de63be6a-5ecd-44aa-821b-8b1de5b0d22e",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2304
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Maximum 4096 × 2304 at 60Hz. HDCP 2.3 supported. Requires a processor with integrated graphics."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "Gigabyte Z690 AORUS ELITE DDR4 (rev. 1.x)",
+    "manufacturer": "Gigabyte",
+    "series": "AORUS",
+    "variant": "Z890 ELITE",
+    "releaseYear": 2021,
+    "manufacturer_color": "Black / Grey"
+  },
   "general_product_information": {
-    "amazon_sku": "B09KC794XY",
     "manufacturer_url": "https://www.gigabyte.com/Motherboard/Z690-AORUS-ELITE-DDR4-rev-1x/sp"
+  },
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4719331827885",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "Z690 AORUS ELITE DDR4",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "Z690AORUSELITEDDR4",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B09KC794XY"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B09KC794XY"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B09KC794XY"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B09KC794XY"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B09KC794XY"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B09KC794XY"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B09KC794XY"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B09KC794XY"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B09KC794XY"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B09KC794XY"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B09KC794XY"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B09KC794XY"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B09KC794XY"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B09KC794XY"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B09KC794XY"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "2625079"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "2625079"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "2625079"
+      }
+    ]
   }
 }

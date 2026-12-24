@@ -1,40 +1,108 @@
 {
   "opendb_id": "8eca55d2-661d-4c1e-ae76-495eed438642",
-  "video_outputs": {
-    "hdmi_2_1": 2,
-    "displayport_1_4a": 1
-  },
-  "metadata": {
-    "name": "MSI GeForce RTX 3050 LP E 6GB OC",
-    "manufacturer": "MSI",
-    "variant": "LP E OC",
-    "manufacturer_color": "Black",
-    "part_numbers": ["RTX-3050-LP-E-6G-OC", "RTX 3050 LP 6G OC"],
-    "releaseYear": 2022
-  },
+  "weight": 352,
   "chipset_manufacturer": "NVIDIA",
   "chipset": "GeForce RTX 3050 6 GB",
   "core_count": 2304,
   "core_base_clock": 1042,
+  "core_boost_clock": 1492,
   "memory": 6,
   "memory_type": "GDDR6",
+  "effective_memory_clock": 1750,
+  "memory_bus": 96,
   "tdp": 70,
+  "interface": "PCIe 4.0 x8",
+  "frame_sync": "G-Sync",
+  "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
   "length": 174,
   "case_expansion_slot_width": 2,
   "total_slot_width": 2,
-  "color": ["BLACK", "GREY"],
-  "lighting": ["None"],
-  "core_boost_clock": 1492,
-  "effective_memory_clock": 1750,
-  "memory_bus": 96,
-  "frame_sync": "G-Sync",
-  "interface": "PCIe 4.0 x8",
   "cooling": "2 Fans",
+  "video_outputs": {
+    "hdmi_2_1": 2,
+    "displayport_1_4a": 1
+  },
+  "display_outputs": [
+    {
+      "id": "19ef6e84-aeaf-498e-8a5d-4183729b1157",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native"
+    },
+    {
+      "id": "1a30d633-1bdf-483b-89b0-6c8581bdc5e8",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "mode_claims": [
+        {
+          "id": "2a833d28-c169-473d-8818-de27442d82c6",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "MSI GeForce RTX 3050 LP E 6GB OC",
+    "manufacturer": "MSI",
+    "series": "Default",
+    "variant": "LP E OC",
+    "releaseYear": 2022,
+    "manufacturer_color": "Black"
+  },
   "general_product_information": {
-    "amazon_sku": "B0CTJZCJH1",
-    "newegg_sku": "9SIA6KXKRF1829",
-    "bestbuy_sku": 12514760,
-    "walmart_sku": 5409403144,
     "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-3050-LP-E-6G-OC/Gallery"
+  },
+  "identifiers": {
+    "revision": "2026-11-21T16:33:10.284Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4711377265584",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "V812-054R",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0DQD4K81X"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3615951"
+      },
+      {
+        "source": "msi",
+        "channel": "de",
+        "source_product_id": "2138"
+      },
+      {
+        "source": "msi",
+        "channel": "us",
+        "source_product_id": "2138"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "9SIA6KXKRF1829"
+      }
+    ]
   }
 }

@@ -1,15 +1,100 @@
 {
   "opendb_id": "f262fc1a-c7d6-4fa1-945f-805713beb902",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM5",
+  "form_factor": "ATX",
+  "chipset": "AMD B850",
   "memory": {
     "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
+  "color": ["GREY", "BLACK"],
+  "lighting": ["RGB"],
+  "pcie_slots": [
+    {
+      "gen": "5.0",
+      "quantity": 1,
+      "lanes": 16
+    },
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 4
+    }
+  ],
+  "m2_slots": [
+    {
+      "size": "2280",
+      "key": "M",
+      "interface": "PCIe 5.0 x4"
+    },
+    {
+      "size": "2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2230/2242/2260/2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2280",
+      "key": "M",
+      "interface": "PCIe 3.0 x4"
+    },
+    {
+      "size": "2230",
+      "key": "E",
+      "interface": "PCIe"
+    }
+  ],
   "storage_devices": {
-    "sata_6_gb_s": 0,
+    "sata_6_gb_s": 4,
     "sata_3_gb_s": 0,
     "u2": 0
   },
+  "onboard_ethernet": [
+    {
+      "speed": "2.5 Gb/s",
+      "controller": "Realtek Dragon RTL8125BG"
+    }
+  ],
   "usb_headers": {
     "usb_2_0": 2,
     "usb_3_2_gen_1": 2,
@@ -17,88 +102,343 @@
     "usb_3_2_gen_2x2": 1,
     "usb_4": 0
   },
-  "power_connectors": {
-    "cpu_power": []
+  "fan_headers": {
+    "cpu_fan": 2,
+    "case_fan": 4,
+    "pump": 1
   },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 1
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
+  },
+  "ecc_support": true,
+  "raid_support": true,
+  "back_connect_connectors": false,
   "bios_features": {
-    "flashback": false,
+    "flashback": true,
     "clear_cmos": false
   },
   "audio": {
-    "chipset": "Realtek",
+    "chipset": "Realtek ALC897",
     "channels": "7.1"
   },
+  "back_panel_ports": [
+    "2 x Antenna Mounting Points",
+    "1 x HDMI Port",
+    "1 x USB 3.2 Gen2 Type-C Port (10 Gb/s)",
+    "1 x USB 3.2 Gen1 Type-C Port (DP-alt mode supports DP1.4a)",
+    "4 x USB 3.2 Gen1 Type-A Ports",
+    "6 x USB 2.0 Ports",
+    "1 x RJ-45 LAN Port",
+    "1 x BIOS Flashback Button",
+    "HD Audio Jacks: Line in / Front Speaker / Microphone"
+  ],
+  "display_outputs": [
+    {
+      "id": "426fb58b-1312-484c-a846-724f425081d2",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "HDMI 2.1 TMDS/FRL",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "115dfb84-014b-4d70-991c-2186e9cf3eaa",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Requires compatible processor with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "5adc5ae0-2428-4c15-b3f0-f5d863afa837",
+      "connector": "usb_c",
+      "count": 1,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "dp_alt_mode",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "fd7f50ee-2870-4f59-9a6e-be8069ee7ef1",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires compatible processor with integrated graphics; DP 1.4 HBR3"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "ASRock B850 Pro RS AM5 DDR5 ATX",
     "manufacturer": "ASRock",
-    "part_numbers": [
-      "B850 Pro RS",
-      "90-MXBQK0-A0UAYZ",
-      "90-MXBQK-A0UAYZ",
-      "B850 PRO RS",
-      "90-MXBQK0-A0UAYAZ"
-    ],
-    "variant": "B850 RS",
     "series": "PRO",
+    "variant": "B850 RS",
+    "releaseYear": 2025,
     "manufacturer_color": "Black/Silver"
   },
-  "socket": "AM5",
-  "form_factor": "ATX",
-  "chipset": "AMD B850",
-  "color": ["GREY", "BLACK"],
-  "pcie_slots": [
-    {
-      "gen": "4.0",
-      "quantity": 2,
-      "lanes": 16
-    }
-  ],
-  "m2_slots": [
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2230-2242",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
-      "key": "E",
-      "interface": "PCIe 4.0 x4"
-    }
-  ],
-  "onboard_ethernet": [
-    {
-      "speed": "2.5 Gb/s",
-      "controller": "Realtek Dragon RTL8125BG"
-    }
-  ],
-  "ecc_support": false,
-  "raid_support": true,
-  "back_connect_connectors": false,
-  "back_panel_ports": ["1 x 2.5 Gb/s Ports (Realtek Dragon RTL8125BG)"],
-  "lighting": [],
   "general_product_information": {
-    "amazon_sku": "B0DS6LQ8L1",
-    "newegg_sku": "N82E16813162189",
-    "walmart_sku": 15035622584
+    "manufacturer_url": "https://www.asrock.com/MB/AMD/B850%20Pro%20RS/index.asp#Specification"
+  },
+  "identifiers": {
+    "revision": "2026-11-27T13:27:26.056Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4711581490161",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90-MXBQK-A0UAYZ",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90-MXBQK0-A0UAYAZ",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90-MXBQK0-A0UAYZ",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "B850 Pro RS",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "B850 PRO RS",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "4711581490161",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100110404"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100110404"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100110404"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100110404"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0DS6LQ8L1"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0DS6LQ8L1"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0DS6LQ8L1"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0DS6LQ8L1"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0DS6LQ8L1"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0DS6LQ8L1"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0DS6LQ8L1"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0DS6LQ8L1"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0DS6LQ8L1"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0DS6LQ8L1"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0DS6LQ8L1"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0DS6LQ8L1"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0DS6LQ8L1"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0DS6LQ8L1"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0DS6LQ8L1"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55306357145982"
+      },
+      {
+        "source": "caseking",
+        "channel": "de",
+        "source_product_id": "MBAR-507"
+      },
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "MBD3842"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3384146"
+      },
+      {
+        "source": "computer-orbit",
+        "channel": "uk",
+        "source_product_id": "B850 PRO RS"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3384146"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "208307"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3469376"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "PB02AK61"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813162189"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813162189"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21845166"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21845166"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3325866"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3325866"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3325866"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3325866"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "394381"
+      },
+      {
+        "source": "scan-computer",
+        "channel": "uk",
+        "source_product_id": "154835"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3384146"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "15035622584"
+      }
+    ]
   }
 }

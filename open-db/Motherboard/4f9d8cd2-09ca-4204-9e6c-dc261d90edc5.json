@@ -1,45 +1,36 @@
 {
   "opendb_id": "4f9d8cd2-09ca-4204-9e6c-dc261d90edc5",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "LGA 1700",
+  "form_factor": "Micro ATX",
+  "chipset": "Intel B760",
   "memory": {
     "max": 64,
     "ram_type": "DDR4",
     "slots": 2
   },
-  "storage_devices": {
-    "sata_6_gb_s": 0,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 2,
-    "usb_3_2_gen_1": 1,
-    "usb_3_2_gen_2": 0,
-    "usb_3_2_gen_2x2": 0,
-    "usb_4": 0
-  },
-  "power_connectors": {
-    "cpu_power": []
-  },
-  "bios_features": {
-    "flashback": false,
-    "clear_cmos": false
-  },
-  "audio": {
-    "chipset": "Realtek",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "ASUS PRIME B760M-R D4",
-    "manufacturer": "ASUS",
-    "part_numbers": ["PRIME B760M-R D4"],
-    "series": "PRIME",
-    "variant": "B760M-R D4",
-    "manufacturer_color": "Black"
-  },
-  "socket": "LGA 1700",
-  "form_factor": "Micro ATX",
-  "chipset": "Intel B760",
   "color": ["BLACK"],
+  "lighting": ["None"],
   "pcie_slots": [
     {
       "gen": "4.0",
@@ -54,36 +45,156 @@
   ],
   "m2_slots": [
     {
-      "size": "2242-2260",
+      "size": "2242/2260/2280",
       "key": "M",
       "interface": "PCIe 4.0 x4"
     },
     {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2242-2260",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
+      "size": "2242/2260/2280",
       "key": "M",
       "interface": "PCIe 4.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 4,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "2.5 Gb/s",
       "controller": "Realtek"
     }
   ],
+  "wireless_networking": "None",
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 1,
+    "usb_3_2_gen_2": 0,
+    "usb_3_2_gen_2x2": 0,
+    "usb_4": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 2
+  },
+  "rgb_headers": {
+    "argb_5v": 3
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "com_port": 1
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin"]
+  },
   "ecc_support": false,
   "raid_support": true,
   "back_connect_connectors": false,
-  "back_panel_ports": ["1 x 2.5 Gb/s Ports (Realtek)"],
-  "lighting": [],
-  "general_product_information": {}
+  "bios_features": {
+    "flashback": false,
+    "clear_cmos": false
+  },
+  "audio": {
+    "chipset": "Realtek",
+    "channels": "7.1"
+  },
+  "back_panel_ports": [
+    "4 x USB 5Gbps ports (4 x Type-A)",
+    "4 x USB 2.0 ports (4 x Type-A)",
+    "1 x HDMI port",
+    "1 x Realtek 2.5Gb Ethernet port",
+    "3 x Audio jacks"
+  ],
+  "display_outputs": [
+    {
+      "id": "0fb29cf5-ff3b-4e52-9398-0e690701c7cf",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "50434425-09fe-40a2-b3ea-053414ec805f",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "ASUS PRIME B760M-R D4",
+    "manufacturer": "ASUS",
+    "series": "PRIME",
+    "variant": "B760M-R D4",
+    "releaseYear": 2023,
+    "manufacturer_color": "Black"
+  },
+  "general_product_information": {
+    "manufacturer_url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-b760m-r-d4/techspec/"
+  },
+  "identifiers": {
+    "revision": "2026-12-05T20:11:05.174Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4711387423769",
+        "region": "uk"
+      },
+      {
+        "type": "mpn",
+        "value": "PRIME B760M-R D4",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "ae",
+        "source_product_id": "B0CS6TYB1L"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0CS6TYB1L"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55306325950846"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "90MB1HA0-M0EAY0"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "90MB1HA0-M0EAY0"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SICANDMAY7218"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "358307"
+      }
+    ]
+  }
 }

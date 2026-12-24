@@ -1,110 +1,518 @@
 {
   "opendb_id": "93e789e1-2916-454a-a65f-2bb13f18db2e",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM5",
+  "form_factor": "ATX",
+  "chipset": "AMD X870E",
   "memory": {
     "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
-  "storage_devices": {
-    "sata_6_gb_s": 0,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 2,
-    "usb_3_2_gen_1": 2,
-    "usb_3_2_gen_2": 0,
-    "usb_3_2_gen_2x2": 1,
-    "usb_4": 0
-  },
-  "power_connectors": {
-    "cpu_power": []
-  },
-  "bios_features": {
-    "flashback": false,
-    "clear_cmos": false
-  },
-  "audio": {
-    "chipset": "Realtek",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "Gigabyte X870E AORUS ELITE WIFI7 DDR5 ATX",
-    "manufacturer": "Gigabyte",
-    "part_numbers": ["X870E AORUS ELITE WIFI7", "X870E A ELITE WIFI7"],
-    "variant": "X870E ELITE WIFI7",
-    "series": "AORUS",
-    "manufacturer_color": "Black/Grey"
-  },
-  "socket": "AM5",
-  "form_factor": "ATX",
-  "chipset": "AMD X870E",
   "color": ["BLACK"],
+  "lighting": ["ARGB"],
   "pcie_slots": [
     {
-      "gen": "4.0",
-      "quantity": 3,
+      "gen": "5.0",
+      "quantity": 1,
       "lanes": 16
+    },
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 4
+    },
+    {
+      "gen": "3.0",
+      "quantity": 1,
+      "lanes": 4
     }
   ],
   "m2_slots": [
     {
-      "size": "2580-25110",
+      "size": "25110/22110/2580/2280",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 5.0 x4"
     },
     {
-      "size": "2280",
+      "size": "22110/2280",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 5.0 x4"
     },
     {
-      "size": "2280-22110",
+      "size": "22110/2280",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 5.0 x4"
     },
     {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280-22110",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280-22110",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
+      "size": "22110/2280",
       "key": "M",
       "interface": "PCIe 4.0 x4"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 4,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "2.5 Gb/s",
       "controller": "Realtek"
     }
   ],
+  "wireless_networking": "Wifi 7",
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 2,
+    "usb_3_2_gen_2": 0,
+    "usb_3_2_gen_2x2": 1,
+    "usb_4": 0,
+    "usb_4_80g": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 3,
+    "pump": 2,
+    "cpu_opt": 0
+  },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 1
+  },
+  "other_headers": {
+    "temperature_sensor": 0,
+    "thunderbolt": 0,
+    "com_port": 0
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
+  },
   "ecc_support": false,
   "raid_support": true,
   "back_connect_connectors": false,
-  "back_panel_ports": ["1 x 2.5 Gb/s Ports (Realtek)"],
-  "lighting": [],
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": false
+  },
+  "audio": {
+    "chipset": "Realtek ALC1220 CODEC",
+    "channels": "7.1"
+  },
+  "back_panel_ports": [
+    "1 x Q-Flash Plus button",
+    "4 x USB 2.0/1.1 ports",
+    "4 x USB 3.2 Gen 1 ports",
+    "1 x HDMI port (Note)",
+    "2 x USB4® USB Type-C® ports (DisplayPort (Note))",
+    "1 x RJ-45 port",
+    "2 x USB 3.2 Gen 2 Type-A ports (red)",
+    "2 x antenna connectors (2T2R)",
+    "2 x audio jacks",
+    "1 x optical S/PDIF Out connector"
+  ],
+  "display_outputs": [
+    {
+      "id": "a3bfee86-7e03-4246-8b81-7bf9989a8f5e",
+      "connector": "usb_c",
+      "count": 2,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "dp_alt_mode",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "8544522a-6132-45b0-849e-31d39a8fd517",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 240,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Requires compatible CPU with integrated Radeon graphics"
+        }
+      ]
+    },
+    {
+      "id": "71263900-7cc9-4652-ad3f-bedca65643e3",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "831b38b6-ac04-43aa-b618-8ff012d2c1db",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Requires compatible CPU with integrated Radeon graphics"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "Gigabyte X870E AORUS ELITE WIFI7 DDR5 ATX",
+    "manufacturer": "Gigabyte",
+    "series": "AORUS",
+    "variant": "X870E ELITE WIFI7",
+    "releaseYear": 2024,
+    "manufacturer_color": "Black"
+  },
   "general_product_information": {
-    "amazon_sku": "B0DGVBM73J",
-    "newegg_sku": "N82E16813145517",
-    "bestbuy_sku": 6635871,
-    "walmart_sku": 12713954921,
-    "ibuypower_sku": "31923"
+    "manufacturer_url": "https://www.gigabyte.com/ph/Motherboard/X870E-AORUS-ELITE-WIFI7-rev-10-11"
+  },
+  "identifiers": {
+    "revision": "2026-12-04T03:05:00.174Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0889523045237",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0889523045237",
+        "region": "us"
+      },
+      {
+        "type": "ean",
+        "value": "4719331864613",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "X870E A ELITE WIFI7",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "X870E AORUS ELITE WIFI7",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "X870E AORUS ELITE WIFI7",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "889523045237",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "889523045237",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100076457"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100076457"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100076457"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100076457"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0DGVBM73J"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0DGVBM73J"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0DGVBM73J"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0DGVBM73J"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0DGVBM73J"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0DGVBM73J"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0DGVBM73J"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0DGVBM73J"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0DGVBM73J"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0DGVBM73J"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0DGVBM73J"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0DGVBM73J"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0DGVBM73J"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0DGVBM73J"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0DGVBM73J"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55306961060222"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6635871"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "GIX870EAELW7"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "X870 AORUS ELITE WIFI7"
+      },
+      {
+        "source": "caseking",
+        "channel": "de",
+        "source_product_id": "MBGB-619"
+      },
+      {
+        "source": "caseking",
+        "channel": "es",
+        "source_product_id": "X870E-AO-ELITE-W7"
+      },
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "MBD3723"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3286589"
+      },
+      {
+        "source": "computer-orbit",
+        "channel": "uk",
+        "source_product_id": "X870E AORUS ELITE WIFI7"
+      },
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "21581553"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2305-8PD"
+      },
+      {
+        "source": "fnac",
+        "channel": "fr",
+        "source_product_id": "1-21848618"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3286589"
+      },
+      {
+        "source": "gigantec",
+        "channel": "es",
+        "source_product_id": "27862"
+      },
+      {
+        "source": "globaldata",
+        "channel": "pt",
+        "source_product_id": "X870E-AO-ELITE-W7"
+      },
+      {
+        "source": "ibuypower",
+        "channel": "us",
+        "source_product_id": "31923"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "205788"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "X870 AORUS ELITE WIFI7"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3436330"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "PB02GB141"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813145517"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813145517"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "MOT-GIG-03318"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "80067457"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "80067457"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3295154"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3295154"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3295154"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3295154"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "388527"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202409110283"
+      },
+      {
+        "source": "scan-computer",
+        "channel": "uk",
+        "source_product_id": "152094"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3286589"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "12713954921"
+      }
+    ]
   }
 }

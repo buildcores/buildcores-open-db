@@ -1,54 +1,53 @@
 {
   "opendb_id": "d1c260af-50b8-4e0f-84d9-69544a25b2bf",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM5",
+  "form_factor": "Micro ATX",
+  "chipset": "AMD B850",
   "memory": {
     "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
-  "storage_devices": {
-    "sata_6_gb_s": 0,
-    "sata_3_gb_s": 0,
-    "u2": 0
-  },
-  "usb_headers": {
-    "usb_2_0": 2,
-    "usb_3_2_gen_1": 2,
-    "usb_3_2_gen_2": 1,
-    "usb_3_2_gen_2x2": 0,
-    "usb_4": 0
-  },
-  "power_connectors": {
-    "cpu_power": []
-  },
-  "bios_features": {
-    "flashback": false,
-    "clear_cmos": false
-  },
-  "audio": {
-    "chipset": "Realtek",
-    "channels": "7.1"
-  },
-  "metadata": {
-    "name": "ASRock B850M Riptide WiFi AM5 DDR5 Micro ATX",
-    "manufacturer": "ASRock",
-    "part_numbers": [
-      "B850M Riptide WiFi",
-      "90-MXBS3-A0UAYZ",
-      "90-MXBS30-A0UAYZ",
-      "B850M RIPTIDE WIFI",
-      "90-MXBS30-A0UAYAZ"
-    ],
-    "variant": "B850M Riptide WIFI",
-    "manufacturer_color": "Black",
-    "series": "Phantom Gaming"
-  },
-  "socket": "AM5",
-  "form_factor": "Micro ATX",
-  "chipset": "AMD B850",
   "color": ["BLACK"],
+  "lighting": ["None"],
   "pcie_slots": [
     {
-      "gen": "4.0",
+      "gen": "5.0",
       "quantity": 1,
       "lanes": 16
     },
@@ -62,48 +61,403 @@
     {
       "size": "2280",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 5.0 x4"
     },
     {
-      "size": "2260-2280",
+      "size": "2260/2280",
+      "key": "M",
+      "interface": "PCIe 4.0 x2"
+    },
+    {
+      "size": "2260/2280",
       "key": "M",
       "interface": "PCIe 4.0 x4"
     },
     {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2260-2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
+      "size": "2230",
       "key": "E",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe WiFi/BT"
     }
   ],
+  "storage_devices": {
+    "sata_6_gb_s": 4,
+    "sata_3_gb_s": 0,
+    "u2": 0
+  },
   "onboard_ethernet": [
     {
       "speed": "2.5 Gb/s",
       "controller": "Realtek Dragon RTL8125BG"
     }
   ],
-  "ecc_support": false,
+  "wireless_networking": "Wifi 7",
+  "usb_headers": {
+    "usb_2_0": 2,
+    "usb_3_2_gen_1": 3,
+    "usb_3_2_gen_2x2": 0,
+    "usb_4": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 2,
+    "case_fan": 3
+  },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 1
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 1
+  },
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "4-pin"]
+  },
+  "ecc_support": true,
   "raid_support": true,
   "back_connect_connectors": false,
-  "back_panel_ports": ["1 x 2.5 Gb/s Ports (Realtek Dragon RTL8125BG)"],
-  "lighting": [],
+  "bios_features": {
+    "flashback": true,
+    "clear_cmos": false
+  },
+  "audio": {
+    "chipset": "Realtek ALC1220",
+    "channels": "7.1"
+  },
+  "back_panel_ports": [
+    "2 x Antenna Ports",
+    "1 x HDMI Port",
+    "1 x DisplayPort 1.4",
+    "1 x USB 3.2 Gen2 Type-C Port (10 Gb/s)",
+    "1 x USB 3.2 Gen2 Type-A Port (10 Gb/s)",
+    "2 x USB 3.2 Gen1 Ports",
+    "4 x USB 2.0 Ports",
+    "1 x RJ-45 LAN Port",
+    "1 x BIOS Flashback Button",
+    "HD Audio Jacks: Line in / Front Speaker / Microphone"
+  ],
+  "display_outputs": [
+    {
+      "id": "4fe2d162-4a0e-4bb1-bda7-2a980d266666",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "aafbeab0-9316-4e74-aae5-3f9f53b2a5ae",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Requires compatible CPU with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "48c7f43d-9a44-4dfb-829e-892123673d38",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "71773a3e-ee83-4862-a1f5-e5b737c189f1",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "conditions": "Requires compatible CPU with integrated graphics; DSC supported"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "ASRock B850M Riptide WiFi AM5 DDR5 Micro ATX",
+    "manufacturer": "ASRock",
+    "series": "Phantom Gaming",
+    "variant": "B850M Riptide WIFI",
+    "releaseYear": 2025,
+    "manufacturer_color": "Black"
+  },
   "general_product_information": {
-    "amazon_sku": "B0DS6LSJRF",
-    "newegg_sku": "N82E16813162193",
-    "walmart_sku": 15339769176
+    "manufacturer_url": "https://pg.asrock.com/mb/AMD/B850M%20Riptide%20WiFi/index.gr.asp#Specification"
+  },
+  "identifiers": {
+    "revision": "2026-11-27T07:33:57.343Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4711581490482",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90-MXBS3-A0UAYZ",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90-MXBS30-A0UAYAZ",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "90-MXBS30-A0UAYZ",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "B850M Riptide WiFi",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "B850M RIPTIDE WIFI",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "4711581490482",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100110421"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100110421"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100110421"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100110421"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0DS6LSJRF"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0DS6LSJRF"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0DS6LSJRF"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0DS6LSJRF"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0DS6LSJRF"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0DS6LSJRF"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0DS6LSJRF"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0DS6LSJRF"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0DS6LSJRF"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0DS6LSJRF"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0DS6LSJRF"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0DS6LSJRF"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0DS6LSJRF"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0DS6LSJRF"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0DS6LSJRF"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "57137116119422"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "10955087"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "B850M RIPTIDE WIFI"
+      },
+      {
+        "source": "caseking",
+        "channel": "de",
+        "source_product_id": "MBAR-518"
+      },
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "MBD3846"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3384510"
+      },
+      {
+        "source": "computersalg",
+        "channel": "de",
+        "source_product_id": "24003174"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3384510"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "208335"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "B850M RIPTIDE WIFI"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3466525"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813162193"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813162193"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "MOT-ASR-04005"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21754778"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21754778"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3325877"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3325877"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3325877"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3325877"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "396933"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "MKR00023508424"
+      },
+      {
+        "source": "scan-computer",
+        "channel": "uk",
+        "source_product_id": "154831"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3384510"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "15339769176"
+      }
+    ]
   }
 }

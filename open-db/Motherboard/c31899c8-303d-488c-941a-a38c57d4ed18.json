@@ -1,15 +1,101 @@
 {
   "opendb_id": "c31899c8-303d-488c-941a-a38c57d4ed18",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM5",
+  "form_factor": "ATX",
+  "chipset": "AMD X870E",
   "memory": {
     "max": 256,
     "ram_type": "DDR5",
     "slots": 4
   },
+  "color": ["BLACK", "GREEN"],
+  "lighting": ["None"],
+  "pcie_slots": [
+    {
+      "gen": "5.0",
+      "quantity": 1,
+      "lanes": 16
+    },
+    {
+      "gen": "3.0",
+      "quantity": 1,
+      "lanes": 1
+    },
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 4
+    }
+  ],
+  "m2_slots": [
+    {
+      "size": "22110/2280",
+      "key": "M",
+      "interface": "PCIe 5.0 x4"
+    },
+    {
+      "size": "2280/2260",
+      "key": "M",
+      "interface": "PCIe 5.0 x4"
+    },
+    {
+      "size": "2280/2260",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    },
+    {
+      "size": "2280/2260",
+      "key": "M",
+      "interface": "PCIe 4.0 x4"
+    }
+  ],
   "storage_devices": {
     "sata_6_gb_s": 4,
     "sata_3_gb_s": 0,
     "u2": 0
   },
+  "onboard_ethernet": [
+    {
+      "speed": "5 Gb/s",
+      "controller": "Realtek 8126"
+    }
+  ],
+  "wireless_networking": "Wi-Fi 7",
   "usb_headers": {
     "usb_2_0": 2,
     "usb_3_2_gen_1": 2,
@@ -19,10 +105,10 @@
     "usb_4_80g": 0
   },
   "fan_headers": {
-    "cpu_opt": 0,
+    "cpu_fan": 1,
     "case_fan": 6,
     "pump": 1,
-    "cpu_fan": 1
+    "cpu_opt": 0
   },
   "rgb_headers": {
     "argb_5v": 3,
@@ -36,13 +122,16 @@
   },
   "other_headers": {
     "temperature_sensor": 0,
-    "com_port": 0,
-    "thunderbolt": 0
+    "thunderbolt": 0,
+    "com_port": 0
   },
   "power_connectors": {
-    "cpu_power": ["8-pin, 8-pin"],
-    "main_power": "24-pin"
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
   },
+  "ecc_support": false,
+  "raid_support": true,
+  "back_connect_connectors": false,
   "bios_features": {
     "flashback": true,
     "clear_cmos": true
@@ -51,78 +140,6 @@
     "chipset": "Realtek ALC4080",
     "channels": "7.1"
   },
-  "metadata": {
-    "name": "MSI X870E MAG TOMAHAWK WIFI AM5 DDR5 ATX",
-    "manufacturer": "MSI",
-    "part_numbers": [
-      "MAG X870E TOMAHAWK WIFI",
-      "7E59-004R",
-      "MSI MAG X870E Tomahawk WiFi",
-      "MAG X870E Tomahawk WiFi",
-      "911-7E59-06S"
-    ],
-    "series": "MAG",
-    "variant": "X870E TOMAHAWK WIFI",
-    "releaseYear": 2024,
-    "manufacturer_color": "Black"
-  },
-  "socket": "AM5",
-  "form_factor": "ATX",
-  "chipset": "AMD X870E",
-  "color": ["BLACK", "GREEN"],
-  "pcie_slots": [
-    {
-      "gen": "5.0",
-      "quantity": 1,
-      "lanes": 16
-    },
-    {
-      "gen": "4.0",
-      "quantity": 1,
-      "lanes": 4
-    },
-    {
-      "gen": "3.0",
-      "quantity": 1,
-      "lanes": 1
-    }
-  ],
-  "m2_slots": [
-    {
-      "size": "2280-22110",
-      "key": "M",
-      "interface": "PCIe 5.0 x4"
-    },
-    {
-      "size": "2260-2280",
-      "key": "M",
-      "interface": "PCIe 5.0 x4"
-    },
-    {
-      "size": "2260-2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2260-2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2230",
-      "key": "E",
-      "interface": "Wi-Fi Module"
-    }
-  ],
-  "onboard_ethernet": [
-    {
-      "speed": "5 Gb/s",
-      "controller": "Realtek 8126"
-    }
-  ],
-  "ecc_support": false,
-  "raid_support": true,
-  "back_connect_connectors": false,
   "back_panel_ports": [
     "1 x Clear CMOS Button",
     "1 x Flash BIOS Button",
@@ -137,13 +154,387 @@
     "2 x Audio Jacks",
     "1 x Optical S/PDIF Out"
   ],
-  "wireless_networking": "Wi-Fi 7 Bluetooth 5.4",
-  "lighting": [],
+  "display_outputs": [
+    {
+      "id": "916e8cdb-781c-4610-a67f-ee172bc28c1f",
+      "connector": "usb_c",
+      "count": 2,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "usb4",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "69d1709a-7e8f-4d76-9eea-f931ddfa79a8",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Requires processor with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "4bde5cd5-106b-4215-9a37-1b3913f3b881",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "c8dc540e-0ddf-4c0c-a3e0-20abb184b568",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Requires processor with integrated graphics"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "MSI X870E MAG TOMAHAWK WIFI AM5 DDR5 ATX",
+    "manufacturer": "MSI",
+    "series": "MAG",
+    "variant": "X870E TOMAHAWK WIFI",
+    "releaseYear": 2024,
+    "manufacturer_color": "Black"
+  },
   "general_product_information": {
-    "amazon_sku": "B0DT55ZJM7",
-    "newegg_sku": "N82E16813144699",
-    "bestbuy_sku": 6616917,
-    "walmart_sku": 15059172399,
-    "manufacturer_url": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-WIFI"
+    "manufacturer_url": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-WIFI/Specification"
+  },
+  "identifiers": {
+    "revision": "2026-12-05T08:14:02.315Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0824142395660",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4711377291927",
+        "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4711377291927",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "7E59-004R",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "7E59-004R",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "911-7E59-06S",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MAG X870E Tomahawk WiFi",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MAG X870E TOMAHAWK WIFI",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "MSI MAG X870E Tomahawk WiFi",
+        "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142395660",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "alternate",
+        "channel": "de",
+        "source_product_id": "100102384"
+      },
+      {
+        "source": "alternate",
+        "channel": "es",
+        "source_product_id": "100102384"
+      },
+      {
+        "source": "alternate",
+        "channel": "fr",
+        "source_product_id": "100102384"
+      },
+      {
+        "source": "alternate",
+        "channel": "it",
+        "source_product_id": "100102384"
+      },
+      {
+        "source": "amazon",
+        "channel": "au",
+        "source_product_id": "B0BT9Q9KTN"
+      },
+      {
+        "source": "amazon",
+        "channel": "be",
+        "source_product_id": "B0BT9Q9KTN"
+      },
+      {
+        "source": "amazon",
+        "channel": "ca",
+        "source_product_id": "B0BT9Q9KTN"
+      },
+      {
+        "source": "amazon",
+        "channel": "de",
+        "source_product_id": "B0BT9Q9KTN"
+      },
+      {
+        "source": "amazon",
+        "channel": "es",
+        "source_product_id": "B0BT9Q9KTN"
+      },
+      {
+        "source": "amazon",
+        "channel": "fr",
+        "source_product_id": "B0BT9Q9KTN"
+      },
+      {
+        "source": "amazon",
+        "channel": "ie",
+        "source_product_id": "B0BT9Q9KTN"
+      },
+      {
+        "source": "amazon",
+        "channel": "it",
+        "source_product_id": "B0BT9Q9KTN"
+      },
+      {
+        "source": "amazon",
+        "channel": "jp",
+        "source_product_id": "B0BT9Q9KTN"
+      },
+      {
+        "source": "amazon",
+        "channel": "nl",
+        "source_product_id": "B0BT9Q9KTN"
+      },
+      {
+        "source": "amazon",
+        "channel": "pl",
+        "source_product_id": "B0BT9Q9KTN"
+      },
+      {
+        "source": "amazon",
+        "channel": "se",
+        "source_product_id": "B0BT9Q9KTN"
+      },
+      {
+        "source": "amazon",
+        "channel": "sg",
+        "source_product_id": "B0BT9Q9KTN"
+      },
+      {
+        "source": "amazon",
+        "channel": "uk",
+        "source_product_id": "B0BT9Q9KTN"
+      },
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0BT9Q9KTN"
+      },
+      {
+        "source": "back-to-the-office",
+        "channel": "uk",
+        "source_product_id": "55306980196734"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6616917"
+      },
+      {
+        "source": "bhphoto",
+        "channel": "us",
+        "source_product_id": "MSMAGX870ETW"
+      },
+      {
+        "source": "box",
+        "channel": "uk",
+        "source_product_id": "MAG X870E TOMAHAWK WIFI"
+      },
+      {
+        "source": "caseking",
+        "channel": "de",
+        "source_product_id": "MBMC-590"
+      },
+      {
+        "source": "caseking",
+        "channel": "es",
+        "source_product_id": "601-7E59-04S"
+      },
+      {
+        "source": "ccl",
+        "channel": "uk",
+        "source_product_id": "MBD3882"
+      },
+      {
+        "source": "cenowarka",
+        "channel": "pl",
+        "source_product_id": "3383704"
+      },
+      {
+        "source": "computer-orbit",
+        "channel": "uk",
+        "source_product_id": "MAG X870E TOMAHAWK WIFI"
+      },
+      {
+        "source": "cyberport",
+        "channel": "de",
+        "source_product_id": "2303-9HW"
+      },
+      {
+        "source": "fnac",
+        "channel": "fr",
+        "source_product_id": "1-21856220"
+      },
+      {
+        "source": "geizhals",
+        "channel": "de",
+        "source_product_id": "3383704"
+      },
+      {
+        "source": "gigantec",
+        "channel": "es",
+        "source_product_id": "30766"
+      },
+      {
+        "source": "globaldata",
+        "channel": "pt",
+        "source_product_id": "601-7E59-04S"
+      },
+      {
+        "source": "jimms-pc",
+        "channel": "fi",
+        "source_product_id": "208591"
+      },
+      {
+        "source": "laptop-outlet",
+        "channel": "uk",
+        "source_product_id": "MAG X870E TOMAHAWK WIFI"
+      },
+      {
+        "source": "memoryc",
+        "channel": "us",
+        "source_product_id": "FD3457144"
+      },
+      {
+        "source": "msi",
+        "channel": "de",
+        "source_product_id": "2454"
+      },
+      {
+        "source": "msi",
+        "channel": "us",
+        "source_product_id": "2454"
+      },
+      {
+        "source": "neobyte",
+        "channel": "es",
+        "source_product_id": "PB02MS129"
+      },
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "N82E16813144699"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16813144699"
+      },
+      {
+        "source": "overclockers",
+        "channel": "uk",
+        "source_product_id": "MOT-MSI-04361"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21750864"
+      },
+      {
+        "source": "paradigit",
+        "channel": "nl",
+        "source_product_id": "21750864"
+      },
+      {
+        "source": "proshop",
+        "channel": "de",
+        "source_product_id": "3331279"
+      },
+      {
+        "source": "proshop",
+        "channel": "fi",
+        "source_product_id": "3331279"
+      },
+      {
+        "source": "proshop",
+        "channel": "nl",
+        "source_product_id": "3331279"
+      },
+      {
+        "source": "proshop",
+        "channel": "pl",
+        "source_product_id": "3331279"
+      },
+      {
+        "source": "quzo",
+        "channel": "uk",
+        "source_product_id": "394319"
+      },
+      {
+        "source": "ruedecommerce",
+        "channel": "fr",
+        "source_product_id": "AR202412100094"
+      },
+      {
+        "source": "scan-computer",
+        "channel": "uk",
+        "source_product_id": "154199"
+      },
+      {
+        "source": "skinflint",
+        "channel": "uk",
+        "source_product_id": "3383704"
+      },
+      {
+        "source": "slg-store",
+        "channel": "it",
+        "source_product_id": "7S1PX870E-TMHK-WIFI"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "15059172399"
+      }
+    ]
   }
 }

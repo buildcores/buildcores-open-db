@@ -1,41 +1,84 @@
 {
   "opendb_id": "cb730397-00d3-4885-9aeb-e855b3287b56",
+  "weight": 340,
+  "chipset_manufacturer": "NVIDIA",
+  "chipset": "GeForce RTX 5050",
+  "core_count": 2560,
+  "core_base_clock": 2317,
+  "core_boost_clock": 2587,
+  "memory": 8,
+  "memory_type": "GDDR6",
+  "effective_memory_clock": 2500,
+  "memory_bus": 128,
+  "tdp": 120,
+  "interface": "PCIe 5.0 x8",
+  "frame_sync": "G-Sync",
+  "color": ["BLACK"],
+  "lighting": ["None"],
+  "length": 182,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2,
+  "cooling": "3 Fans",
   "power_connectors": {
     "pcie_8_pin": 1
   },
   "video_outputs": {
     "hdmi_2_1b": 1,
-    "displayport_2_1_b": 3
+    "displayport_1_4a": 1,
+    "displayport_2_1_b": 1
   },
+  "display_outputs": [
+    {
+      "id": "97d474c8-7861-4299-846f-6f3d36b011b2",
+      "connector": "hdmi",
+      "count": 2,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "5c254db3-6451-43cd-b178-d672d300c688",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "a968fe37-9ca5-4579-b147-c123aea17f77",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4a",
+      "video_signal": "displayport"
+    }
+  ],
   "metadata": {
     "name": "Gigabyte GeForce RTX 5050 D6 Low Profile 8G",
     "manufacturer": "Gigabyte",
+    "series": "Default",
     "variant": "D6 Low Profile",
-    "manufacturer_color": "Black",
-    "part_numbers": ["GV-N5050D6-8GL", "GV-N5050OC-8GL"],
-    "releaseYear": 2025
+    "releaseYear": 2025,
+    "manufacturer_color": "Black"
   },
-  "chipset_manufacturer": "NVIDIA",
-  "chipset": "GeForce RTX 5050",
-  "memory": 8,
-  "memory_type": "GDDR6",
-  "tdp": 120,
-  "length": 182,
-  "color": ["BLACK"],
-  "lighting": ["None"],
-  "core_count": 2560,
-  "core_base_clock": 2317,
-  "core_boost_clock": 2587,
-  "effective_memory_clock": 2500,
-  "memory_bus": 128,
-  "frame_sync": "G-Sync",
-  "interface": "PCIe 5.0 x8",
-  "total_slot_width": 2,
-  "case_expansion_slot_width": 2,
-  "cooling": "3 Fans",
   "general_product_information": {
-    "amazon_sku": "B0FG8J867N",
-    "newegg_sku": "N82E16814932817",
-    "walmart_sku": 17541618218
+    "manufacturer_url": "https://www.gigabyte.com/in/Graphics-Card/GV-N5050D6-8GL"
+  },
+  "identifiers": {
+    "revision": "2026-12-03T16:21:32.812Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "GV-N5050D6-8GL",
+        "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "GV-N5050OC-8GL",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
   }
 }

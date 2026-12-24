@@ -1,27 +1,59 @@
 {
   "opendb_id": "8fd6eafc-7522-40fa-9025-25917a28d583",
-  "metadata": {
-    "name": "Montech GF120 V2 Black ARGB",
-    "manufacturer": "Montech",
-    "series": "GF120 V2",
-    "manufacturer_color": "Black",
-    "part_numbers": ["gf120r-v2-argb"],
-    "releaseYear": 2025
-  },
   "size": 120,
   "color": ["BLACK"],
   "lighting": ["ARGB"],
   "quantity": 1,
+  "min_airflow": 73.1,
+  "min_noise_level": 25.3,
   "pwm": true,
+  "led": "Addressable RGB",
   "connector": "4-pin PWM + 3-pin 5V Addressable RGB",
-  "static_pressure": 1.5,
+  "controller": "None",
+  "static_pressure": 1.71,
   "flow_direction": "Standard",
   "isOEM": false,
-  "led": "Addressable RGB",
-  "min_airflow": 70.8,
-  "min_noise_level": 27.6,
-  "controller": "None",
+  "metadata": {
+    "name": "Montech GF120 V2 Black ARGB",
+    "manufacturer": "Montech",
+    "series": "GF",
+    "variant": "V2",
+    "releaseYear": 2025,
+    "manufacturer_color": "Black"
+  },
   "general_product_information": {
-    "amazon_sku": "B0FM1YHRNY"
+    "manufacturer_url": "https://www.montechpc.com/gf120-v2-argb"
+  },
+  "identifiers": {
+    "revision": "2026-09-20T06:46:01.414Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4710562741551",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "GF120V2ARGBBlack",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0FM2M9983"
+      },
+      {
+        "source": "paradigit",
+        "channel": "ie",
+        "source_product_id": "21882680"
+      },
+      {
+        "source": "scan-computer",
+        "channel": "uk",
+        "source_product_id": "160451"
+      }
+    ]
   }
 }

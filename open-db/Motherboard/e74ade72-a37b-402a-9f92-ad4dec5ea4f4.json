@@ -1,13 +1,64 @@
 {
   "opendb_id": "e74ade72-a37b-402a-9f92-ad4dec5ea4f4",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR4",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "socket": "AM4",
+  "form_factor": "Micro ATX",
+  "chipset": "AMD A520",
   "memory": {
-    "ram_type": "DDR4",
     "max": 64,
+    "ram_type": "DDR4",
     "slots": 2
   },
+  "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
+  "pcie_slots": [
+    {
+      "gen": "3.0",
+      "quantity": 1,
+      "lanes": 0
+    },
+    {
+      "gen": "3.0",
+      "quantity": 2,
+      "lanes": 1
+    }
+  ],
+  "m2_slots": [
+    {
+      "size": "2242/2260/2280",
+      "key": "M",
+      "interface": "PCIe 3.0 x4"
+    }
+  ],
   "storage_devices": {
     "sata_6_gb_s": 4
   },
+  "onboard_ethernet": [
+    {
+      "speed": "10 Gb/s",
+      "controller": "Realtek GbE"
+    }
+  ],
   "usb_headers": {
     "usb_2_0": 2,
     "usb_3_2_gen_1": 1
@@ -23,9 +74,12 @@
     "hdd_led": true
   },
   "power_connectors": {
-    "cpu_power": ["8-pin"],
-    "main_power": "24-pin"
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin"]
   },
+  "ecc_support": true,
+  "raid_support": true,
+  "back_connect_connectors": false,
   "bios_features": {
     "flashback": true,
     "clear_cmos": false
@@ -34,43 +88,6 @@
     "chipset": "Realtek",
     "channels": "7.1"
   },
-  "metadata": {
-    "name": "Gigabyte A520M H (Rev. 1.x)",
-    "manufacturer": "Gigabyte",
-    "series": "A520M",
-    "variant": "Ultra Durable H Rev(1.x)",
-    "part_numbers": ["A520M H (Rev 1.x)"],
-    "releaseYear": 2021,
-    "manufacturer_color": "Black"
-  },
-  "socket": "AM4",
-  "form_factor": "Micro ATX",
-  "color": ["BLACK", "GREY"],
-  "pcie_slots": [
-    {
-      "gen": "3.0",
-      "quantity": 1,
-      "lanes": 0
-    },
-    {
-      "gen": "3.0",
-      "quantity": 2,
-      "lanes": 1
-    }
-  ],
-  "m2_slots": [
-    {
-      "size": " 2242/2260/2280",
-      "key": "M",
-      "interface": "PCIe 3.0 x4"
-    }
-  ],
-  "onboard_ethernet": [
-    {
-      "speed": "10 Gb/s",
-      "controller": "Realtek GbE"
-    }
-  ],
   "back_panel_ports": [
     "1 x PS/2 keyboard/mouse port",
     "1 x DVI-D port",
@@ -81,12 +98,71 @@
     "1 x RJ-45 port",
     "3 x audio jacks"
   ],
-  "chipset": "AMD A520",
-  "ecc_support": true,
-  "raid_support": true,
-  "back_connect_connectors": false,
-  "lighting": [],
+  "display_outputs": [
+    {
+      "id": "f4be0087-212b-49df-b2d1-76fff3779a85",
+      "connector": "dvi_d",
+      "count": 1,
+      "version_label": "DVI-D",
+      "video_signal": "dvi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "7997a2a2-f60c-4e18-ba85-a4182db7c5e4",
+          "resolution": {
+            "horizontalRes": 1920,
+            "verticalRes": 1200
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "conditions": "Maximum 1920×1200 at 60 Hz; requires compatible AMD processor with integrated graphics"
+        }
+      ]
+    },
+    {
+      "id": "7df424e6-7f4a-4429-beb4-19979c14631b",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "HDMI 2.1",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "integrated",
+      "mode_claims": [
+        {
+          "id": "530501c0-9ab9-480a-90f6-ac6ac9a0ead5",
+          "resolution": {
+            "horizontalRes": 4096,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 60,
+          "claim": "maximum_at_resolution",
+          "hdr": "supported",
+          "conditions": "Maximum 4096×2160 at 60 Hz; HDR supported; requires compatible AMD processor with integrated graphics"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "name": "Gigabyte A520M H (Rev. 1.x)",
+    "manufacturer": "Gigabyte",
+    "series": "Ultra Durable",
+    "variant": "A520 H Rev(1.x)",
+    "releaseYear": 2021,
+    "manufacturer_color": "Black"
+  },
   "general_product_information": {
     "manufacturer_url": "https://www.gigabyte.com/Motherboard/A520M-H-rev-1x"
+  },
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "A520M H (Rev 1.x)",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": []
   }
 }

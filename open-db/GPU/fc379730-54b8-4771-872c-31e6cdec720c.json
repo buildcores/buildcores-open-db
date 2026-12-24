@@ -1,45 +1,104 @@
 {
   "opendb_id": "fc379730-54b8-4771-872c-31e6cdec720c",
+  "weight": 1310,
+  "chipset_manufacturer": "NVIDIA",
+  "chipset": "GeForce RTX 5070 Ti",
+  "core_count": 8960,
+  "core_base_clock": 2295,
+  "core_boost_clock": 2452,
+  "memory": 16,
+  "memory_type": "GDDR7",
+  "effective_memory_clock": 1750,
+  "memory_bus": 256,
+  "tdp": 300,
+  "interface": "PCIe 5.0 x16",
+  "frame_sync": "G-Sync",
+  "color": ["BLACK"],
+  "lighting": ["RGB"],
+  "length": 338,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2.5,
+  "cooling": "3 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 0,
     "pcie_12VHPWR": 0,
-    "pcie_12V_2x6": 0
+    "pcie_12V_2x6": 1
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1b": 1,
     "hdmi_2_0": 0,
-    "displayport_2_1": 3,
     "displayport_2_1a": 0,
     "displayport_1_4a": 0,
+    "displayport_2_1_b": 3,
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "55cf9490-e412-4c99-b1fd-02a83a740d70",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "discrete"
+    },
+    {
+      "id": "deb432ae-afad-4400-84e9-f0e0881f1164",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "graphics_route": "discrete",
+      "mode_claims": [
+        {
+          "id": "59e4d661-4ecd-4301-b11e-865119865ecf",
+          "resolution": {
+            "horizontalRes": 7680,
+            "verticalRes": 4320
+          },
+          "refresh_rate": 120,
+          "claim": "maximum_at_resolution",
+          "dsc": "required",
+          "hdr": "supported",
+          "conditions": "Supports up to 8K 120Hz or 4K 480Hz with DSC, Gaming VRR and HDR"
+        }
+      ]
+    }
+  ],
   "metadata": {
     "name": "MSI GAMING TRIO PLUS GeForce RTX 5070 Ti 16GB GDDR7 Black",
     "manufacturer": "MSI",
-    "part_numbers": [
-      "RTX 5070 Ti 16G GAMING TRIO PLUS",
-      "GEFORCE RTX 5070 Ti 16G GAMING TRIO PLUS"
-    ],
-    "series": "GeForce RTX 5070 Ti",
-    "variant": "MSI"
+    "series": "GAMING",
+    "variant": "TRIO PLUS",
+    "releaseYear": 2025,
+    "manufacturer_color": "Black"
   },
-  "chipset_manufacturer": "NVIDIA",
-  "chipset": "GeForce RTX 5070 Ti",
-  "memory": 16,
-  "memory_type": "GDDR7",
-  "core_base_clock": 2300,
-  "core_boost_clock": 2467,
-  "effective_memory_clock": 28000,
-  "memory_bus": 256,
-  "interface": "PCIe x16",
-  "color": ["BLACK"],
-  "length": 338,
-  "tdp": 300,
-  "total_slot_width": 3,
-  "cooling": "3 Fans",
-  "core_count": 8960,
-  "lighting": [],
-  "general_product_information": {}
+  "general_product_information": {
+    "manufacturer_url": "msi.com/Graphics-Card/GeForce-RTX-5070-Ti-16G-GAMING-TRIO-PLUS"
+  },
+  "identifiers": {
+    "revision": "2026-08-18T00:00:00.000Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "RTX 5070 Ti 16G GAMING TRIO PLUS",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "newegg",
+        "channel": "ca",
+        "source_product_id": "9SIB9ZZKRR2959"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SIB9ZZKRR2959"
+      }
+    ]
+  }
 }

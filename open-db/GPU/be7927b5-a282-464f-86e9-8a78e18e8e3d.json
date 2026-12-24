@@ -1,5 +1,24 @@
 {
   "opendb_id": "be7927b5-a282-464f-86e9-8a78e18e8e3d",
+  "weight": 546,
+  "chipset_manufacturer": "NVIDIA",
+  "chipset": "GeForce RTX 4060",
+  "core_count": 3072,
+  "core_base_clock": 1830,
+  "core_boost_clock": 2475,
+  "memory": 8,
+  "memory_type": "GDDR6",
+  "effective_memory_clock": 2125,
+  "memory_bus": 128,
+  "tdp": 115,
+  "interface": "PCIe 4.0 x8",
+  "frame_sync": "G-Sync",
+  "color": ["BLACK", "GREY"],
+  "lighting": ["None"],
+  "length": 199,
+  "case_expansion_slot_width": 2,
+  "total_slot_width": 2,
+  "cooling": "2 Fans",
   "power_connectors": {
     "pcie_6_pin": 0,
     "pcie_8_pin": 1,
@@ -7,7 +26,7 @@
     "pcie_12V_2x6": 0
   },
   "video_outputs": {
-    "hdmi_2_1": 1,
+    "hdmi_2_1a": 1,
     "hdmi_2_0": 0,
     "displayport_2_1": 0,
     "displayport_2_1a": 0,
@@ -15,28 +34,62 @@
     "dvi_d": 0,
     "vga": 0
   },
+  "display_outputs": [
+    {
+      "id": "c7324b47-09f4-4c87-8349-46f88753112e",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1a",
+      "video_signal": "hdmi",
+      "transport": "native",
+      "mode_claims": [
+        {
+          "id": "bb975ebb-4178-405f-acab-f1472fa19744",
+          "resolution": {
+            "horizontalRes": 3840,
+            "verticalRes": 2160
+          },
+          "refresh_rate": 120,
+          "claim": "supported",
+          "hdr": "supported"
+        }
+      ]
+    },
+    {
+      "id": "c1dbe0f4-a039-4366-a610-d376393cfe0b",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4a",
+      "video_signal": "displayport",
+      "transport": "native"
+    }
+  ],
   "metadata": {
     "name": "MSI VENTUS 2X GeForce RTX 4060 8GB GDDR6 Black",
     "manufacturer": "MSI",
-    "part_numbers": ["RTX 4060 VENTUS 2X BLACK 8G"],
-    "series": "GeForce RTX 4060",
-    "variant": "MSI"
+    "series": "VENTUS",
+    "variant": "2X",
+    "releaseYear": 2023,
+    "manufacturer_color": "Black"
   },
-  "chipset_manufacturer": "NVIDIA",
-  "chipset": "GeForce RTX 4060",
-  "memory": 8,
-  "memory_type": "GDDR6",
-  "core_base_clock": 1830,
-  "core_boost_clock": 2475,
-  "effective_memory_clock": 0,
-  "memory_bus": 0,
-  "interface": "PCIe x16",
-  "color": ["BLACK"],
-  "length": 199,
-  "tdp": 115,
-  "total_slot_width": 2,
-  "cooling": "2 Fans",
-  "core_count": 3072,
-  "lighting": [],
-  "general_product_information": {}
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4060-VENTUS-2X-BLACK-8G"
+  },
+  "identifiers": {
+    "revision": "2026-12-09T07:11:06.113Z",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "RTX 4060 VENTUS 2X BLACK 8G",
+        "region": "all"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16814137809"
+      }
+    ]
+  }
 }
