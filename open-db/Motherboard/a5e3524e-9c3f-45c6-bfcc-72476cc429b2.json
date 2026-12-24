@@ -35,6 +35,110 @@
     "scopeTypes": ["dimm"],
     "completeTypes": ["dimm"]
   },
+  "requirements": {
+    "complete": true,
+    "items": [
+      {
+        "requirementId": "ATX_PWR",
+        "type": "power",
+        "count": 1,
+        "required": true,
+        "connectorTypes": ["ATX_24_PIN"],
+        "targetGroups": ["ATX_POWER"],
+        "providerCategories": ["PSU"],
+        "sourcePath": "/v2Fields/power_connectors/main_power"
+      },
+      {
+        "requirementId": "CPU_12V",
+        "type": "power",
+        "count": 1,
+        "required": true,
+        "connectorTypes": ["EPS_8_PIN"],
+        "targetGroups": ["EPS_POWER"],
+        "providerCategories": ["PSU"],
+        "sourcePath": "/v2Fields/power_connectors/cpu_power/0"
+      }
+    ],
+    "scopeTypes": ["power"],
+    "completeTypes": ["power"]
+  },
+  "displayOutputsComplete": true,
+  "memoryController": [
+    {
+      "source": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1851/B860M_MAX_GAMING_AX/E26925_B860M-MAX_GAMING_AX_EM_V2_WEB.pdf?model=B860M%20MAX%20GAMING%20AX#page=9",
+      "moduleType": "Unbuffered",
+      "supported": true
+    }
+  ],
+  "pcieTopology": {
+    "slotsComplete": true,
+    "slots": [
+      {
+        "slotId": "PCIEX16(G5)",
+        "position": 0,
+        "acceptedPhysicalLanes": [16]
+      },
+      {
+        "slotId": "PCIEX16(G4)_1",
+        "position": 1,
+        "acceptedPhysicalLanes": [16]
+      },
+      {
+        "slotId": "PCIEX16(G4)_2",
+        "position": 2,
+        "acceptedPhysicalLanes": [16]
+      },
+      {
+        "slotId": "PCIEX16(G4)_3",
+        "position": 3,
+        "acceptedPhysicalLanes": [16]
+      }
+    ],
+    "modes": [
+      {
+        "source": "https://www.asus.com/motherboards-components/motherboards/others/b860m-max-gaming-ax/",
+        "links": [
+          {
+            "slotId": "PCIEX16(G5)",
+            "enabled": true,
+            "electricalLanes": 16,
+            "generation": 5
+          },
+          {
+            "slotId": "PCIEX16(G4)_1",
+            "enabled": true,
+            "electricalLanes": 1,
+            "generation": 4
+          },
+          {
+            "slotId": "PCIEX16(G4)_2",
+            "enabled": true,
+            "electricalLanes": 1,
+            "generation": 4
+          },
+          {
+            "slotId": "PCIEX16(G4)_3",
+            "enabled": true,
+            "electricalLanes": 4,
+            "generation": 4
+          }
+        ]
+      }
+    ]
+  },
+  "cpuDependentPorts": [
+    {
+      "portId": "M.2_1",
+      "modes": [
+        {
+          "source": "https://dlcdnets.asus.com/pub/ASUS/mb/LGA1851/B860M_MAX_GAMING_AX/E26925_B860M-MAX_GAMING_AX_EM_V2_WEB.pdf?model=B860M%20MAX%20GAMING%20AX#page=16",
+          "enabled": true,
+          "x4SsdSupported": true,
+          "cpuFamilyNames": ["Intel Core Ultra Processors (Series 2)"]
+        }
+      ]
+    }
+  ],
   "socket": "LGA 1851",
   "form_factor": "Micro ATX",
   "chipset": "Intel B860",
@@ -44,44 +148,39 @@
     "slots": 4
   },
   "color": ["GREY", "BLACK"],
-  "lighting": [],
+  "lighting": ["None"],
   "pcie_slots": [
     {
-      "gen": "4.0",
-      "quantity": 4,
+      "gen": "5.0",
+      "quantity": 1,
       "lanes": 16
+    },
+    {
+      "gen": "4.0",
+      "quantity": 1,
+      "lanes": 4
+    },
+    {
+      "gen": "4.0",
+      "quantity": 2,
+      "lanes": 1
     }
   ],
   "m2_slots": [
     {
-      "size": "2242-2260",
+      "size": "2242/2260/2280",
+      "key": "M",
+      "interface": "PCIe 5.0 x4"
+    },
+    {
+      "size": "2242/2260/2280",
       "key": "M",
       "interface": "PCIe 4.0 x4"
     },
     {
-      "size": "2280",
+      "size": "2242/2260/2280",
       "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2242-2260",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2242-2260",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
-    },
-    {
-      "size": "2280",
-      "key": "M",
-      "interface": "PCIe 4.0 x4"
+      "interface": "PCIe 4.0 x2"
     }
   ],
   "storage_devices": {
@@ -95,15 +194,39 @@
       "controller": "Realtek"
     }
   ],
+  "wireless_networking": "Wi-Fi 6",
   "usb_headers": {
     "usb_2_0": 3,
     "usb_3_2_gen_1": 1,
     "usb_3_2_gen_2": 1,
     "usb_3_2_gen_2x2": 0,
-    "usb_4": 0
+    "usb_4": 0,
+    "usb_4_80g": 0
+  },
+  "fan_headers": {
+    "cpu_fan": 1,
+    "case_fan": 4,
+    "pump": 1,
+    "cpu_opt": 1
+  },
+  "rgb_headers": {
+    "argb_5v": 3,
+    "rgb_12v": 0
+  },
+  "front_panel_headers": {
+    "power_button": true,
+    "reset_button": true,
+    "power_led": true,
+    "hdd_led": true
+  },
+  "other_headers": {
+    "temperature_sensor": 0,
+    "thunderbolt": 0,
+    "com_port": 0
   },
   "power_connectors": {
-    "cpu_power": []
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin"]
   },
   "ecc_support": false,
   "raid_support": true,
@@ -116,12 +239,40 @@
     "chipset": "Realtek",
     "channels": "7.1"
   },
-  "back_panel_ports": ["1 x 2.5 Gb/s (Realtek)"],
+  "back_panel_ports": [
+    "1 x USB 20Gbps port (1 x USB Type-C with DP Alt mode)",
+    "1 x USB 10Gbps port (1 x Type-A)",
+    "4 x USB 5Gbps ports (4 x Type-A)",
+    "4 x USB 2.0 ports (4 x Type-A)",
+    "1 x DisplayPort",
+    "1 x Wi-Fi module",
+    "1 x Realtek 2.5Gb Ethernet port",
+    "3 x Audio jacks"
+  ],
+  "display_outputs": [
+    {
+      "id": "a34bfa56-2db4-4eb7-9bdb-8b44d43bc98f",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "DisplayPort 1.4",
+      "video_signal": "displayport",
+      "transport": "native"
+    },
+    {
+      "id": "491ef89b-e4cf-4e7d-8924-2a3047ded881",
+      "connector": "usb_c",
+      "count": 1,
+      "version_label": "DisplayPort 1.4",
+      "video_signal": "displayport",
+      "transport": "dp_alt_mode"
+    }
+  ],
   "metadata": {
-    "name": "Asus B860 B860M MAX GAMING AX DDR5 Micro ATX",
+    "name": "ASUS B860M MAX GAMING AX",
     "manufacturer": "ASUS",
-    "series": "B860",
-    "variant": ""
+    "series": "MAX GAMING",
+    "variant": "B860M AX",
+    "manufacturer_color": "Black / Silver"
   },
   "general_product_information": {},
   "identifiers": {

@@ -5,6 +5,7 @@
     "horizontalRes": 3440,
     "verticalRes": 1440
   },
+  "refresh_rate": 240,
   "panel_type": "QD-OLED",
   "response_time": 0.03,
   "color": ["BLACK"],
@@ -25,6 +26,23 @@
       "version_label": "2.1",
       "video_signal": "hdmi",
       "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "264391e4-7a80-4fc4-8a25-c8e33979a4ab",
+      "connector": "displayport",
+      "count": 1,
+      "version_label": "1.4",
+      "video_signal": "displayport",
+      "transport": "native",
+      "graphics_route": "switchable"
+    },
+    {
+      "id": "8dc3c2db-76b4-4304-b007-088fe143289a",
+      "connector": "usb_c",
+      "count": 1,
+      "video_signal": "displayport",
+      "transport": "dp_alt_mode",
       "graphics_route": "switchable"
     }
   ],
