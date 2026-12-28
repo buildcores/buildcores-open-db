@@ -3,29 +3,35 @@
   "wattage": 1300,
   "form_factor": "ATX",
   "efficiency_rating": "80+ Platinum",
+  "cybernetics_efficiency_rating": "Cybenetics Platinum",
+  "cybernetics_noise_rating": "Cybenetics Standard++",
   "modular": "Full",
   "color": ["BLACK", "GOLD"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 160,
   "fanless": false,
   "connectors": {
     "atx_24_pin": 1,
-    "eps_8_pin": 0,
-    "pcie_12vhpwr": 0,
-    "pcie_6_plus_2_pin": 0,
+    "eps_8_pin": 2,
+    "pcie_12vhpwr": 1,
+    "pcie_6_plus_2_pin": 10,
     "sata": 16,
-    "molex_4_pin": 0,
-    "floppy_4_pin": 0
+    "molex_4_pin": 4,
+    "floppy_4_pin": 1
   },
   "metadata": {
     "name": "MSI MEG Ai1300P PCIE5 Black / Copper ATX 1300W Fully Modular 80+ Platinum Certified",
     "manufacturer": "MSI",
     "series": "MEG",
-    "variant": "1300W Platinum"
+    "variant": "1300W Platinum",
+    "releaseYear": 2022,
+    "manufacturer_color": "Black"
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://www.msi.com/Power-Supply/MEG-Ai1300P-PCIE5/Specification"
+  },
   "identifiers": {
-    "revision": "2026-11-15T17:06:33.225Z",
+    "revision": "2026-12-28T09:04:11.588Z",
     "identifiers": [
       {
         "type": "ean",
@@ -34,8 +40,18 @@
       },
       {
         "type": "ean",
+        "value": "0824142292259",
+        "region": "us"
+      },
+      {
+        "type": "ean",
         "value": "4711377030458",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "4711377030458",
+        "region": "us"
       },
       {
         "type": "ean",
@@ -43,9 +59,19 @@
         "region": "all"
       },
       {
+        "type": "ean",
+        "value": "4719072970260",
+        "region": "us"
+      },
+      {
         "type": "mpn",
         "value": "306-7ZP4A11-CE0",
         "region": "all"
+      },
+      {
+        "type": "mpn",
+        "value": "306-7ZP4A11-CE0",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -61,6 +87,11 @@
         "type": "upc",
         "value": "824142292259",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "824142292259",
+        "region": "us"
       }
     ],
     "retailer_listings": [
