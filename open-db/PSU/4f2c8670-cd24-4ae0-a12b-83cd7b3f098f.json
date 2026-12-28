@@ -3,34 +3,44 @@
   "wattage": 1300,
   "form_factor": "ATX",
   "efficiency_rating": "80+ Platinum",
+  "cybernetics_efficiency_rating": "Cybenetics Platinum",
+  "cybernetics_noise_rating": "Cybenetics Standard++",
   "modular": "Full",
   "color": ["WHITE"],
-  "lighting": [],
+  "lighting": ["None"],
   "length": 182,
   "fanless": false,
   "connectors": {
     "atx_24_pin": 1,
-    "eps_8_pin": 0,
-    "pcie_12vhpwr": 0,
-    "pcie_6_plus_2_pin": 0,
+    "eps_8_pin": 2,
+    "pcie_12vhpwr": 2,
+    "pcie_6_plus_2_pin": 4,
     "sata": 12,
-    "molex_4_pin": 0,
+    "molex_4_pin": 4,
     "floppy_4_pin": 0
   },
   "metadata": {
     "name": "Lian Li EDGE White 1300W Fully Modular 80+ Platinum Certified",
     "manufacturer": "Lian Li",
     "series": "EDGE",
-    "variant": "1300W Platinum"
+    "variant": "1300W Platinum",
+    "releaseYear": 2024
   },
-  "general_product_information": {},
+  "general_product_information": {
+    "manufacturer_url": "https://lian-li.com/product/edge/"
+  },
   "identifiers": {
-    "revision": "2026-08-18T00:00:00.000Z",
+    "revision": "2026-12-28T12:17:15.932Z",
     "identifiers": [
       {
         "type": "ean",
         "value": "0840353046252",
         "region": "all"
+      },
+      {
+        "type": "ean",
+        "value": "0840353046252",
+        "region": "us"
       },
       {
         "type": "mpn",
@@ -48,9 +58,19 @@
         "region": "all"
       },
       {
+        "type": "mpn",
+        "value": "EG1300WE.US",
+        "region": "us"
+      },
+      {
         "type": "upc",
         "value": "840353046252",
         "region": "all"
+      },
+      {
+        "type": "upc",
+        "value": "840353046252",
+        "region": "us"
       }
     ],
     "retailer_listings": [
