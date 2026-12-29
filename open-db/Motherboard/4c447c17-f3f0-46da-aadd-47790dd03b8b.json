@@ -1,0 +1,202 @@
+{
+  "opendb_id": "4c447c17-f3f0-46da-aadd-47790dd03b8b",
+  "ports": {
+    "complete": false,
+    "items": [
+      {
+        "portId": "dimm-1",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-2",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-3",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-4",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-5",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-6",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-7",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      },
+      {
+        "portId": "dimm-8",
+        "type": "dimm",
+        "disablesPortIds": [],
+        "memoryType": "DDR5",
+        "memoryFormFactor": "DIMM"
+      }
+    ],
+    "scopeTypes": ["dimm"],
+    "completeTypes": ["dimm"]
+  },
+  "cpuSupport": {
+    "isCpuListComplete": false,
+    "biosOrder": [],
+    "entries": [
+      {
+        "cpuPartId": "7c436acd-e411-40a5-9c9d-3c668029996e",
+        "supported": true,
+        "minimumBios": "1106"
+      },
+      {
+        "cpuPartId": "0991a38e-8dca-4222-b693-acffcb1a4a0a",
+        "supported": true,
+        "minimumBios": "1106"
+      },
+      {
+        "cpuPartId": "e36d7473-1150-4097-a96b-3dfd5837ce75",
+        "supported": true,
+        "minimumBios": "1106"
+      },
+      {
+        "cpuPartId": "b5cbaa67-8991-4ab6-9a7c-8fbcb1609861",
+        "supported": true,
+        "minimumBios": "1106"
+      },
+      {
+        "cpuPartId": "a1839f54-8d05-4b94-b1ab-6dcc43705dcd",
+        "supported": true,
+        "minimumBios": "1106"
+      },
+      {
+        "cpuPartId": "b8259316-63cb-41f2-8504-88cd43f69a8e",
+        "supported": true,
+        "allBiosSupported": true
+      },
+      {
+        "cpuPartId": "247c298b-6d94-4740-ac2f-ff7171d70499",
+        "supported": true,
+        "allBiosSupported": true
+      },
+      {
+        "cpuPartId": "92e90c8a-4ba7-4bab-934c-67cc037a9568",
+        "supported": true,
+        "allBiosSupported": true
+      },
+      {
+        "cpuPartId": "7bcf034c-041b-45f1-bbde-9dafc7f0fb8c",
+        "supported": true,
+        "allBiosSupported": true
+      },
+      {
+        "cpuPartId": "b40dd0a7-820e-4e05-b51b-a149e5572ff9",
+        "supported": true,
+        "allBiosSupported": true
+      }
+    ]
+  },
+  "memoryController": [
+    {
+      "source": "https://www.asus.com/ca-en/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/",
+      "moduleType": "Registered",
+      "supported": true
+    }
+  ],
+  "socket": "sTR5",
+  "form_factor": "SSI EEB",
+  "chipset": "AMD WRX90",
+  "memory": {
+    "max": 2048,
+    "ram_type": "DDR5",
+    "slots": 8
+  },
+  "pcie_slots": [
+    {
+      "gen": "5.0",
+      "quantity": 6,
+      "lanes": 16
+    },
+    {
+      "gen": "5.0",
+      "quantity": 1,
+      "lanes": 8
+    }
+  ],
+  "m2_slots": [
+    {
+      "size": "2242/2260/2280/22110",
+      "key": "M",
+      "interface": "PCIe 5.0 x4"
+    },
+    {
+      "size": "2242/2260/2280/22110",
+      "key": "M",
+      "interface": "PCIe 5.0 x4"
+    },
+    {
+      "size": "2242/2260/2280",
+      "key": "M",
+      "interface": "PCIe 5.0 x4"
+    },
+    {
+      "size": "2242/2260/2280",
+      "key": "M",
+      "interface": "PCIe 5.0 x4"
+    }
+  ],
+  "storage_devices": {
+    "sata_6_gb_s": 4
+  },
+  "onboard_ethernet": [
+    {
+      "speed": "10 Gb/s",
+      "controller": "Intel X710-AT2"
+    },
+    {
+      "speed": "10 Gb/s",
+      "controller": "Intel X710-AT2"
+    },
+    {
+      "speed": "1 Gb/s",
+      "controller": "Realtek"
+    }
+  ],
+  "power_connectors": {
+    "main_power": "24-pin",
+    "cpu_power": ["8-pin", "8-pin"]
+  },
+  "raid_support": true,
+  "general_product_information": {
+    "manufacturer_url": "https://www.asus.com/ca-en/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/techspec/"
+  },
+  "metadata": {
+    "name": "ASUS Pro WS WRX90E-SAGE SE",
+    "manufacturer": "ASUS",
+    "series": "PRO WS",
+    "variant": "WRX90E-SAGE SE"
+  }
+}
