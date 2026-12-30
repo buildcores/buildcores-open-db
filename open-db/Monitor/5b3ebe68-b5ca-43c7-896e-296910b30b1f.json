@@ -6,10 +6,11 @@
     "verticalRes": 1440
   },
   "refresh_rate": 240,
+  "native_refresh_activation": "automatic",
   "panel_type": "QD-OLED",
   "response_time": 0.03,
   "color": ["BLACK"],
-  "lighting": ["RGB"],
+  "lighting": ["ARGB"],
   "viewing_angle": "178° H x 178° V",
   "aspect_ratio": "21:9",
   "video_outputs": {
@@ -26,7 +27,17 @@
       "version_label": "2.1",
       "video_signal": "hdmi",
       "transport": "native",
-      "graphics_route": "switchable"
+      "mode_claims": [
+        {
+          "id": "362d8edb-b287-4c6b-94c5-103646513007",
+          "resolution": {
+            "horizontalRes": 3440,
+            "verticalRes": 1440
+          },
+          "refresh_rate": 240,
+          "claim": "maximum_at_resolution"
+        }
+      ]
     },
     {
       "id": "264391e4-7a80-4fc4-8a25-c8e33979a4ab",
@@ -35,7 +46,17 @@
       "version_label": "1.4",
       "video_signal": "displayport",
       "transport": "native",
-      "graphics_route": "switchable"
+      "mode_claims": [
+        {
+          "id": "a3336628-2462-4637-aa0b-8af5106b8ac9",
+          "resolution": {
+            "horizontalRes": 3440,
+            "verticalRes": 1440
+          },
+          "refresh_rate": 240,
+          "claim": "maximum_at_resolution"
+        }
+      ]
     },
     {
       "id": "8dc3c2db-76b4-4304-b007-088fe143289a",
@@ -43,7 +64,17 @@
       "count": 1,
       "video_signal": "displayport",
       "transport": "dp_alt_mode",
-      "graphics_route": "switchable"
+      "mode_claims": [
+        {
+          "id": "0d4ac6fa-f681-40f0-b173-c56870e63c32",
+          "resolution": {
+            "horizontalRes": 3440,
+            "verticalRes": 1440
+          },
+          "refresh_rate": 240,
+          "claim": "maximum_at_resolution"
+        }
+      ]
     }
   ],
   "vesa_mounting": {
@@ -59,12 +90,12 @@
   },
   "dimensions_with_stand_mm": {
     "width": 811.7,
-    "height": 435.2,
-    "depth": 199.2
+    "height": 545.2,
+    "depth": 119.2
   },
   "dimensions_without_stand_mm": {
     "width": 811.7,
-    "height": 435.2,
+    "height": 357.6,
     "depth": 108.4
   },
   "weight": {
@@ -88,13 +119,44 @@
     "manufacturer_url": "https://rog.asus.com/monitors/32-to-34-inches/rog-strix-oled-xg34wcdmtg/"
   },
   "identifiers": {
-    "revision": "2026-12-23T02:11:32.210Z",
-    "identifiers": [],
+    "revision": "2026-12-29T21:56:49.877Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0199291061606",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "XG34WCDMTG",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "199291061606",
+        "region": "us"
+      }
+    ],
     "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0FP14VRGS"
+      },
       {
         "source": "bestbuy",
         "channel": "us",
         "source_product_id": "12826251"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16824281400"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "18094155974"
       }
     ]
   }

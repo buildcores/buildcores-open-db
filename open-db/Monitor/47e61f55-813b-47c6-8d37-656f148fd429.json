@@ -6,6 +6,8 @@
     "verticalRes": 1440
   },
   "refresh_rate": 280,
+  "native_refresh_activation": "automatic",
+  "panel_type": "QD-OLED",
   "response_time": 0.03,
   "color": ["BLACK"],
   "lighting": ["RGB"],
@@ -16,7 +18,7 @@
     "displayport_1_4a": 1,
     "usb_c": 1
   },
-  "connectors": "2 x HDMI 2.1                                                      1 x DisplayPort 1.4                                                    1 x USB Type-C",
+  "connectors": "1x DisplayPort 1.4 DSC, 2x HDMI 2.1 (FRL), 1x USB-C (DP Alt Mode, 15W PD), 3x USB 3.2 Gen 1 Type-A Hub, Earphone Jack",
   "display_inputs": [
     {
       "id": "b17e3579-6194-469e-a18e-840ebf0417c8",
@@ -24,8 +26,7 @@
       "count": 2,
       "version_label": "2.1",
       "video_signal": "hdmi",
-      "transport": "native",
-      "graphics_route": "switchable"
+      "transport": "native"
     },
     {
       "id": "44ed2263-c6e6-4502-b4f4-1b751f0a74c9",
@@ -33,8 +34,7 @@
       "count": 1,
       "version_label": "1.4",
       "video_signal": "displayport",
-      "transport": "native",
-      "graphics_route": "switchable"
+      "transport": "native"
     },
     {
       "id": "ee3926f6-3401-4b7f-bec9-d7a6ca81e05d",
@@ -63,7 +63,7 @@
   },
   "dimensions_without_stand_mm": {
     "width": 812.8,
-    "height": 545.3,
+    "height": 373.3,
     "depth": 107.9
   },
   "weight": {
@@ -72,7 +72,8 @@
   },
   "power_consumption": {
     "typical_w": 34,
-    "manufacturer_max_w": 34
+    "manufacturer_max_w": 34,
+    "note": "Power Saving Mode <0.5W, Power Off Mode <0.3W, Voltage 100-240V 50/60Hz"
   },
   "max_brightness": 1300,
   "hdr": "VESA DisplayHDR 500 True Black",
@@ -80,6 +81,8 @@
   "metadata": {
     "name": "ASUS ROG Strix OLED XG34WCDMS 34-inch 280Hz Eclipse Grey",
     "manufacturer": "ASUS",
+    "series": "ROG",
+    "variant": "Strix OLED XG34WCDMS",
     "releaseYear": 2026,
     "manufacturer_color": "Grey"
   },
@@ -87,13 +90,44 @@
     "manufacturer_url": "https://rog.asus.com/in/monitors/32-to-34-inches/rog-strix-oled-xg34wcdms/spec/"
   },
   "identifiers": {
-    "revision": "2026-12-23T03:09:47.491Z",
-    "identifiers": [],
+    "revision": "2026-12-29T22:22:33.912Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0199291454446",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "XG34WCDMS",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "199291454446",
+        "region": "us"
+      }
+    ],
     "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0H3YKKXYY"
+      },
       {
         "source": "bestbuy",
         "channel": "us",
         "source_product_id": "13435246"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "N82E16824281427"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "20763506438"
       }
     ]
   }
