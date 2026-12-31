@@ -1,5 +1,69 @@
 {
   "opendb_id": "6701c750-602b-4c62-8a2a-8ef170ccd65d",
+  "connectivity_type": ["USB-C", "USB-A"],
+  "on_device_ports": [
+    {
+      "id": "af418e5c-6708-4998-9743-f9899796f136",
+      "connector": "USB-C",
+      "roles": ["Audio to Host"]
+    }
+  ],
+  "polar_pattern": ["Cardioid", "Omnidirectional", "Stereo", "Bidirectional"],
+  "features": ["On-Device Mute Control", "On-Device Gain Control"],
+  "digital_capture_mode_claims": [
+    {
+      "id": "29a169a0-a3b0-4bdb-a559-117210b81ab6",
+      "sample_rate_khz": 44.1,
+      "bit_depth_bits": 16,
+      "digital_output_path": "USB Audio",
+      "claim": "supported"
+    },
+    {
+      "id": "4cedd1d7-0ec8-49a8-8f3d-f07888ac9faf",
+      "sample_rate_khz": 48,
+      "bit_depth_bits": 16,
+      "digital_output_path": "USB Audio",
+      "claim": "maximum"
+    },
+    {
+      "id": "0c184c25-7359-497d-9424-49209d9a963d",
+      "sample_rate_khz": 96,
+      "bit_depth_bits": 16,
+      "digital_output_path": "USB Audio",
+      "claim": "supported"
+    },
+    {
+      "id": "c94bf681-3d58-468f-b80f-8e5c2ff52a49",
+      "sample_rate_khz": 44.1,
+      "bit_depth_bits": 24,
+      "digital_output_path": "USB Audio",
+      "claim": "supported"
+    },
+    {
+      "id": "edf6ff50-703a-453e-b3b7-b72fd06c3ec1",
+      "sample_rate_khz": 48,
+      "bit_depth_bits": 24,
+      "digital_output_path": "USB Audio",
+      "claim": "supported"
+    },
+    {
+      "id": "c0d8b156-9327-4d06-8c75-9fe253cc6eae",
+      "sample_rate_khz": 96,
+      "bit_depth_bits": 24,
+      "digital_output_path": "USB Audio",
+      "claim": "maximum"
+    }
+  ],
+  "physical_dimensions_claims": [
+    {
+      "id": "001d1450-48e7-4330-82db-7ddd4ee0d631",
+      "basis": "Included Stand Assembly",
+      "width_mm": 116,
+      "depth_mm": 156,
+      "height_mm": 268
+    }
+  ],
+  "lighting": ["Fixed"],
   "metadata": {
     "name": "HyperX QuadCast 2 Black USB Microphone",
     "manufacturer": "HyperX",
@@ -11,8 +75,45 @@
     "manufacturer_url": "https://row.hyperx.com/products/hyperx-quadcast-2-usb-microphone"
   },
   "identifiers": {
-    "revision": "2026-12-14T07:33:34.541Z",
-    "identifiers": [],
-    "retailer_listings": []
+    "revision": "2026-12-31T12:09:52.658Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0197497651058",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "872V1AA",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "197497651058",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0D9MCK4R8"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "6581757"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SIC92RMC23589"
+      },
+      {
+        "source": "walmart",
+        "channel": "us",
+        "source_product_id": "6825911410"
+      }
+    ]
   }
 }

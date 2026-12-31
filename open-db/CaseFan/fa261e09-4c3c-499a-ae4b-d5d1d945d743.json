@@ -5,8 +5,8 @@
   "color": ["BLACK"],
   "lighting": ["ARGB"],
   "quantity": 1,
-  "max_airflow": 67.4,
-  "max_noise_level": 29,
+  "min_airflow": 67.4,
+  "min_noise_level": 29,
   "pwm": true,
   "led": "Addressable RGB",
   "connector": "Proprietary 7-pin PWM + ARGB (LUMI HUB)",
@@ -25,8 +25,35 @@
     "manufacturer_url": "https://www.montechpc.com/link-fan-inf-120"
   },
   "identifiers": {
-    "revision": "2026-12-14T07:40:09.760Z",
-    "identifiers": [],
-    "retailer_listings": []
+    "revision": "2026-12-31T12:33:22.492Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "4710562749793",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "LFI120B",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0HLSBLG5D"
+      },
+      {
+        "source": "bestbuy",
+        "channel": "us",
+        "source_product_id": "13264386"
+      },
+      {
+        "source": "newegg",
+        "channel": "us",
+        "source_product_id": "9SIC35VMA31500"
+      }
+    ]
   }
 }
