@@ -16,7 +16,7 @@
   "lighting": ["ARGB"],
   "length": 305,
   "case_expansion_slot_width": 2,
-  "total_slot_width": 2,
+  "total_slot_width": 2.5,
   "cooling": "3 Fans",
   "power_connectors": {
     "pcie_8_pin": 2
@@ -25,6 +25,24 @@
     "hdmi_2_1b": 1,
     "displayport_2_1a": 3
   },
+  "display_outputs": [
+    {
+      "id": "0ff34a9c-ba72-4cc7-acc9-1599780ffacc",
+      "connector": "displayport",
+      "count": 3,
+      "version_label": "2.1b",
+      "video_signal": "displayport",
+      "transport": "native"
+    },
+    {
+      "id": "02eb1850-c2b4-47e1-bbcc-79aed6a4d670",
+      "connector": "hdmi",
+      "count": 1,
+      "version_label": "2.1b",
+      "video_signal": "hdmi",
+      "transport": "native"
+    }
+  ],
   "metadata": {
     "name": "ASUS ATS Radeon RX 9070 GRE OC Edition 12GB GDDR6",
     "manufacturer": "ASUS",
@@ -37,8 +55,30 @@
     "manufacturer_url": "https://www.asus.com/us/motherboards-components/graphics-cards/asus/ats-rx9070gre-o12g/techspec/"
   },
   "identifiers": {
-    "revision": "2026-12-14T07:35:49.394Z",
-    "identifiers": [],
-    "retailer_listings": []
+    "revision": "2026-12-31T11:37:17.069Z",
+    "identifiers": [
+      {
+        "type": "ean",
+        "value": "0199291601406",
+        "region": "us"
+      },
+      {
+        "type": "mpn",
+        "value": "ATS-RX9070GRE-O12G",
+        "region": "us"
+      },
+      {
+        "type": "upc",
+        "value": "199291601406",
+        "region": "us"
+      }
+    ],
+    "retailer_listings": [
+      {
+        "source": "amazon",
+        "channel": "us",
+        "source_product_id": "B0GZPV8T9Q"
+      }
+    ]
   }
 }
